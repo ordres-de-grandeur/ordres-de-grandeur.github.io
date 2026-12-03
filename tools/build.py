@@ -30,9 +30,9 @@ SITE = 'https://ordres-de-grandeur.com'
 # GoatCounter (cookie-free visit statistics); dashboard: https://<code>.goatcounter.com
 GOATCOUNTER = 'ordres-de-grandeur'
 
-NAV_FR = [('', 'Accueil'), ('livre', 'Le livre'), ('a-propos', 'À propos'), ('videos', 'Vidéos'), ('collaboration', 'Collaboration'),
+NAV_FR = [('', 'Accueil'), ('a-propos', 'À propos'), ('videos', 'Vidéos'), ('livre', 'Le livre'), ('collaboration', 'Collaboration'),
           ('articles', 'Articles'), ('sources', 'Sources'), ('on-parle-de-nous', 'On parle de nous')]
-NAV_EN = [('', 'Home'), ('livre', 'The book'), ('a-propos', 'About'), ('videos', 'Videos'), ('collaboration', 'Work with us'),
+NAV_EN = [('', 'Home'), ('a-propos', 'About'), ('videos', 'Videos'), ('livre', 'The book'), ('collaboration', 'Work with us'),
           ('articles', 'Articles'), ('sources', 'Sources'), ('on-parle-de-nous', 'Press')]
 
 
