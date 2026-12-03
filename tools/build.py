@@ -44,7 +44,14 @@ BOOK = {
                  ("La science de l'imaginaire", 7)],
 }
 # --- Flux Instagram : coller ici le code d'intégration fourni par le widget (Behold, LightWidget...) ---
-INSTAGRAM_EMBED = None
+INSTAGRAM_EMBED = """<behold-widget feed-id="sE7i8T8kX2m4leKUIHVF"></behold-widget>
+<script>
+  (() => {
+    if(window.__bhldScript)return;window.__bhldScript=true;
+    const d=document,s=d.createElement("script");s.type="module";
+    s.src="https://w.behold.so/widget.js";setTimeout(()=>{d.head.append(s);},0);
+  })();
+</script>"""
 
 
 def insta_feed():
