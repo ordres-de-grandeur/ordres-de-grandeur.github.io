@@ -296,3 +296,6 @@ img.book-cover { aspect-ratio: auto; height: auto; object-fit: contain; border-r
 
 /* text sections use the full content width, like the rest of the page */
 .flow, .mission, .press-hero, .collab-hero { max-width: none; }
+
+/* real superscripts in the scale strip */
+.scale sup { font-size: .55em; vertical-align: super; line-height: 0; margin-left: 1px; }

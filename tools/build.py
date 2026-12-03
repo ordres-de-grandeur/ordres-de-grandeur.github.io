@@ -64,8 +64,8 @@ def insta_feed():
     return ''
 
 
-SCALE = [('10⁻⁶ m', 'une bactérie'), ('10⁰ m', 'un humain'), ('10⁷ m', 'la Terre'),
-         ('10¹¹ m', 'Terre - Soleil'), ('10²⁶ m', "l'univers observable")]
+SCALE = [('10<sup>-6</sup> m', 'une bactérie'), ('10<sup>0</sup> m', 'un humain'), ('10<sup>7</sup> m', 'la Terre'),
+         ('10<sup>11</sup> m', 'Terre - Soleil'), ('10<sup>26</sup> m', "l'univers observable")]
 PRESS = ['La Recherche', 'Le Point', 'Bayard Jeunesse', 'Phosphore', 'Notre Temps', 'Allociné']
 LOGO_SRC = 'https://assets.zyrosite.com/meP3a61oBWIyQl9p/whatsapp-image-2023-01-31-at-10.35.51-YleL0pw0q9SBkorN.jpeg'
 SOURCES_DOC = 'https://docs.google.com/document/d/e/2PACX-1vQot8qYcPAcYWUf3gUIaQooRFd7RmAEP6KBMfOSjPEj6OJC6y1B7Q5NKpHoOvOLBLPQKV4SYFPJ-J-7/pub?embedded=true'
