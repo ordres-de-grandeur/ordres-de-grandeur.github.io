@@ -26,7 +26,7 @@ EMAIL = 'ordresdegrandeur@gmail.com'
 
 # --- Le livre : à compléter (les valeurs None affichent un texte provisoire) ---
 BOOK = {
-    'title': None,          # ex. 'Ordres de grandeur'
+    'title': 'De la fourmi à la galaxie',
     'subtitle': None,       # ex. 'Le monde raconté par les nombres'
     'publisher': None,      # ex. 'Éditions ...'
     'date': None,           # ex. 'Sortie le 15 octobre 2026'
@@ -288,7 +288,7 @@ def book_val(key, placeholder):
 def book_cover():
     if BOOK.get('cover'):
         return f'<img class="book-cover" src="{BOOK["cover"]}" alt="Couverture du livre">'
-    return '<div class="book-cover book-cover--placeholder"><span>Ordres<br>de<br>grandeur</span><small>couverture à venir</small></div>'
+    return '<div class="book-cover book-cover--placeholder"><span>De la fourmi<br>à la galaxie</span><small>couverture à venir</small></div>'
 
 
 def book_buttons():
