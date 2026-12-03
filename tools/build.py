@@ -177,10 +177,15 @@ def parse_article(name, d):
     read = next((p for p in rest if 'min' in p), '')
     date = datetime.date.fromisoformat(d['ld']['datePublished'][:10])
     body_blocks = [b for b in d['blocks'] if b['items'] and not is_footer_block(b)]
+    # author sidebar = narrow column(s) holding an author name (<h6>)
+    items = [it for b in body_blocks for it in b['items']]
+    side_cols = {colspan(i)[0] for i in items
+                 if i['type'] == 'text' and colspan(i)[1] == 1 and i['html'].startswith('<h6>')}
+    # a column holding most of the content is the article body, not a sidebar
+    side_cols = {c for c in side_cols if sum(colspan(i)[0] == c for i in items) < 0.4 * len(items)}
     side, main = [], []
-    for b in body_blocks:
-        for it in b['items']:
-            (side if colspan(it)[1] == 1 and it['type'] in ('image', 'text') else main).append(it)
+    for it in items:
+        (side if colspan(it)[1] == 1 and colspan(it)[0] in side_cols and it['type'] in ('image', 'text') else main).append(it)
     # drop trailing "Nos derniers articles" heading (we render our own list)
     main = [i for i in main if not (i['type'] == 'text' and 'derniers articles' in i['html'])]
     cover = d.get('og_image') or d['ld'].get('image')
