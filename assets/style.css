@@ -139,7 +139,7 @@ section { margin: 0 auto 72px; }
 .post-head .cat a { color: var(--green); text-decoration: none; text-transform: uppercase; font-size: 13px; font-weight: 700; letter-spacing: .12em; }
 .post-head .meta { color: var(--ink-soft); font-size: 16px; }
 .post-layout { display: grid; grid-template-columns: minmax(0, var(--read)) 230px; gap: 64px; justify-content: center; align-items: start; }
-.post-body { min-width: 0; font-size: 20px; }
+.post-body { min-width: 0; font-size: 18px; }
 .post-body .text h2, .post-body .text h3 { margin-top: 1.6em; }
 .post-side { position: sticky; top: 100px; text-align: center; background: var(--paper); border-radius: var(--radius); padding: 22px 18px; }
 .author-card { margin-bottom: 20px; font-size: 15px; }
@@ -188,7 +188,7 @@ section { margin: 0 auto 72px; }
   .book-inner, .book-hero { grid-template-columns: 1fr; }
   .book-cover { max-width: 200px; }
   .videos-cta { padding: 32px 20px; }
-  .post-body { font-size: 18px; }
+  .post-body { font-size: 17px; }
   .post-layout { grid-template-columns: 1fr; }
   .post-side { position: static; order: -1; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 24px; padding: 14px; }
   .post-side .side-label { width: 100%; margin: 0; }
@@ -238,7 +238,7 @@ u:has(a) { text-decoration: none; }
 a u { text-decoration: none; }
 
 /* article: justified text, author sidebar */
-.post-body .text p, .post-body .text li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+
 .side-label { text-transform: uppercase; letter-spacing: .12em; font-size: 12px; font-weight: 700; color: var(--green); margin: 0 0 14px; }
 .avatar { width: 96px; height: 96px; border-radius: 50%; margin: 0 auto 8px; display: flex; align-items: center; justify-content: center; background: var(--blue); color: #fff; font-weight: 700; font-size: 30px; }
 
@@ -276,3 +276,13 @@ a u { text-decoration: none; }
 .press-year h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
 .collab-cta a:not(.btn) { color: #fff; }
 @media (max-width: 760px) { .press-featured { padding: 36px 22px 28px; } }
+
+/* justified text across the site */
+main p, main li, main blockquote { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+main .btn-row, main .cta, main .post-head p, main .author-card p, main .side-label, main .post-card *,
+main .chapters li, main .scale li, main .press li, main .press p, main .videos-cta p, main .collab-cta p,
+main .home-videos p, main .eyebrow, main .book-meta, main .book-sub, main .press-date, main .press-featured blockquote,
+main .press-featured-src, main .collab-facts span, main .chips, main .card .links, main .card h6 + p strong { text-align: inherit; hyphens: manual; }
+
+/* zoomable images */
+.zoomable, main figure img:not(a img), .post-body img:not(a img) { cursor: zoom-in; }

@@ -166,7 +166,9 @@ def page(slug, title, description, body, image=None, active=None):
   const box = document.querySelector('.lightbox'), big = box.querySelector('img');
   const open = img => {{ big.src = img.currentSrc || img.src; big.alt = img.alt; box.hidden = false; document.body.style.overflow = 'hidden'; }};
   const close = () => {{ box.hidden = true; document.body.style.overflow = ''; }};
-  document.querySelectorAll('img.zoomable').forEach(img => {{
+  document.querySelectorAll('img.zoomable, main figure img').forEach(img => {{
+    if (img.closest('a')) return;
+    img.tabIndex = 0;
     img.addEventListener('click', () => open(img));
     img.addEventListener('keydown', e => {{ if (e.key === 'Enter' || e.key === ' ') {{ e.preventDefault(); open(img); }} }});
   }});

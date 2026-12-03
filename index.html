@@ -15,7 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=2447b527">
+<link rel="stylesheet" href="/assets/style.css?v=627b2458">
 </head>
 <body>
 <header class="site-header">
@@ -60,7 +60,7 @@
 </section>
 <section class="mission">
   <h2>Notre démarche</h2>
-  <p>Du nombre de bactéries dans une goutte d’eau à la masse de l’univers, de l’énergie contenue dans un grain d’uranium à l’empreinte carbone d’un steak, nous explorons avec nos communautés<strong> les nombres </strong>qui nous entourent au quotidien.</p><p>À travers des exemples concrets, des comparaisons frappantes et l’histoire scientifique qui les accompagne, nous voulons éveiller la curiosité et offrir des clés pour mieux comprendre le monde : grâce aux ordres de grandeur, on peut distinguer ce qui est négligeable de ce qui est essentiel.</p><p>Notre objectif est simple :<strong> diffuser la science</strong> avec un mélange d’apprentissage et de divertissement. Nous cherchons à stimuler l’esprit critique et apporter un point de vue important sur des enjeux majeurs — énergie, santé, climat. </p>
+  <p>Du nombre de bactéries dans une goutte d’eau à la masse de l’univers, de l’énergie contenue dans un grain d’uranium à l’empreinte carbone d’un steak, nous explorons avec nos communautés<strong> les nombres </strong>qui nous entourent au quotidien.</p><p>À travers des exemples concrets, des comparaisons frappantes et l’histoire scientifique qui les accompagne, nous voulons éveiller la curiosité et offrir des clés pour mieux comprendre le monde : grâce aux ordres de grandeur, on peut distinguer ce qui est négligeable de ce qui est essentiel.</p><p>Notre objectif est simple :<strong> diffuser la science</strong> avec un mélange d’apprentissage et de divertissement. Nous cherchons à stimuler l’esprit critique et apporter un point de vue important sur des enjeux majeurs - énergie, santé, climat. </p>
 </section>
 <section class="home-articles wide">
   <div class="section-head"><h2>Derniers articles</h2><a href="/articles/">Tous les articles &rarr;</a></div>
@@ -160,7 +160,9 @@
   const box = document.querySelector('.lightbox'), big = box.querySelector('img');
   const open = img => { big.src = img.currentSrc || img.src; big.alt = img.alt; box.hidden = false; document.body.style.overflow = 'hidden'; };
   const close = () => { box.hidden = true; document.body.style.overflow = ''; };
-  document.querySelectorAll('img.zoomable').forEach(img => {
+  document.querySelectorAll('img.zoomable, main figure img').forEach(img => {
+    if (img.closest('a')) return;
+    img.tabIndex = 0;
     img.addEventListener('click', () => open(img));
     img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
   });
