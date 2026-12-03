@@ -3,6 +3,11 @@
 Usage: python3 tools/build.py   (run from the repo root)
 """
 import json, glob, os, re, html, urllib.request, datetime, shutil
+from bs4 import BeautifulSoup
+
+AUTHORS = {}
+import hashlib
+CSS_VERSION = hashlib.md5(open(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'assets', 'style.css'), 'rb').read()).hexdigest()[:8]
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CONTENT = os.path.join(ROOT, 'content')
@@ -90,7 +95,7 @@ def local_img(url):
 
 
 def fix_links(h):
-    h = re.sub(r'<u>\s*(<a [^>]*>.*?</a>)\s*</u>', r'\1', h, flags=re.S)
+    h = re.sub(r'<u>\s*(<a [^>]*>(?:(?!</a>|<u>|</u>).)*</a>)\s*</u>', r'\1', h, flags=re.S)
     h = re.sub(r'href="https?://(?:www\.)?ordres-de-grandeur\.com/?([^"#?]*)', lambda m: 'href="/' + (m.group(1).strip('/') + '/' if m.group(1).strip('/') else ''), h)
     h = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', h)
     h = re.sub(r'src="(https://assets\.zyrosite\.com/[^"]+)"', lambda m: 'src="' + local_img(m.group(1)) + '"', h)
@@ -123,7 +128,7 @@ def page(slug, title, description, body, image=None, active=None):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v={CSS_VERSION}">
 </head>
 <body>
 <header class="site-header">
@@ -280,22 +285,55 @@ def card_list(arts):
     return '<div class="post-grid">' + '\n'.join(out) + '</div>'
 
 
-def render_article(a, latest):
-    # sidebar: group author photo / name / role by row order
+def side_groups(a):
+    """Author sidebar of one article -> [{'name', 'role', 'img'}]."""
     side = sorted(a['side'], key=lambda i: int((i.get('row') or '0/0').split('/')[0]))
-    authors, cur = [], None
+    groups, cur = [], None
     for it in side:
+        if it['type'] == 'image' or cur is None:
+            cur = {'name': '', 'role': '', 'img': None}
+            groups.append(cur)
         if it['type'] == 'image':
-            cur = {'img': local_img(it['src']), 'text': []}
-            authors.append(cur)
+            cur['img'] = local_img(it['src'])
+            continue
+        txt = BeautifulSoup(it['html'], 'html.parser')
+        h6 = txt.find('h6')
+        if h6:
+            cur['name'] = h6.get_text(strip=True)
         else:
-            if cur is None:
-                cur = {'img': None, 'text': []}
-                authors.append(cur)
-            cur['text'].append(fix_links(it['html']))
-    aside = ''.join(
-        f'<div class="author-card">{f"<img src=\"{x["img"]}\" alt=\"\">" if x["img"] else ""}{"".join(x["text"])}</div>'
-        for x in authors)
+            cur['role'] = (cur['role'] + ' ' + txt.get_text(' ', strip=True)).strip()
+    return [g for g in groups if g['name']]
+
+
+def build_authors(arts, about):
+    """name -> {'img', 'role'} from article sidebars and the team page."""
+    authors = {}
+    for a in arts:
+        for g in side_groups(a):
+            authors.setdefault(g['name'], g)
+    for b in about['blocks']:
+        items = b['items']
+        for i, it in enumerate(items):
+            if it['type'] != 'text' or not it['html'].startswith('<h6>'):
+                continue
+            t = BeautifulSoup(it['html'], 'html.parser')
+            name = t.find('h6').get_text(strip=True)
+            role = t.find('strong').get_text(strip=True) if t.find('strong') else ''
+            col = colspan(it)[0]
+            img = next((x for x in items if x['type'] == 'image' and colspan(x)[0] == col), None)
+            authors[name] = {'name': name, 'role': role, 'img': local_img(img['src']) if img else None}
+    return authors
+
+
+def render_article(a, latest):
+    names = [n.strip() for n in re.split(r'\s*&\s*', a['author']) if n.strip()]
+    cards = []
+    for n in names:
+        x = AUTHORS.get(n, {'img': None, 'role': ''})
+        photo = f'<img src="{x["img"]}" alt="{html.escape(n)}">' if x.get('img') else f'<span class="avatar">{"".join(w[0] for w in n.split()[:2])}</span>'
+        role = f'<p>{html.escape(x["role"])}</p>' if x.get('role') else ''
+        cards.append(f'<div class="author-card">{photo}<h6>{html.escape(n)}</h6>{role}</div>')
+    aside = '<p class="side-label">Écrit par</p>' + ''.join(cards)
     main = [i for i in a['main'] if not (i['type'] == 'button' and 'Soutenir' in i.get('text', ''))]
     cats = ' · '.join(f'<a href="/{CAT_BY_LABEL[re.sub(r"[^A-Z]", "", c.upper().replace("É", "E"))]}/">{c}</a>' for c in a['cats'])
     body = f'''<article class="post">
@@ -318,29 +356,107 @@ def render_article(a, latest):
     return page(a['slug'], f'{a["title"]} | Ordres de grandeur', a['description'], body, local_img(a['cover']), 'articles')
 
 
+# ---------------------------------------------------------------- collaboration
+COLLAB_PARTNERS = [
+    {'name': 'Lumni (France TV)', 'what': '80 vidéos pour vulgariser la science auprès des plus jeunes.',
+     'examples': [('La force de traînée : explication', None),
+                  ('Une super Terre découverte par le télescope James Webb', 'https://www.tiktok.com/@lumnifr/video/7382602879338663201'),
+                  ('La taille du noyau atomique', None)]},
+    {'name': 'CEA', 'what': "Commissariat à l'énergie atomique et aux énergies alternatives.",
+     'examples': [('Les panneaux solaires à haut rendement', None)]},
+]
+
+
+def collab_page():
+    partners = []
+    for p_ in COLLAB_PARTNERS:
+        ex = ''.join(
+            f'<li><a href="{u}" target="_blank" rel="noopener">{html.escape(t)}</a></li>' if u else f'<li>{html.escape(t)}</li>'
+            for t, u in p_['examples'])
+        partners.append(f'<article class="partner"><h3>{html.escape(p_["name"])}</h3><p>{html.escape(p_["what"])}</p><ul>{ex}</ul></article>')
+    return f'''<section class="collab-hero">
+  <p class="eyebrow">Travaillons ensemble</p>
+  <h1>Collaboration</h1>
+  <p class="lead">Institutions, médias, laboratoires, entreprises : nous créons avec vous des contenus scientifiques rigoureux, chiffrés et accessibles au plus grand nombre.</p>
+  <p class="cta"><a class="btn" href="mailto:{EMAIL}">Nous écrire</a><a class="btn btn-ghost" href="{INSTAGRAM}" target="_blank" rel="noopener">Nous contacter sur Instagram</a></p>
+</section>
+<section class="collab-facts wide">
+  <div><b>80</b><span>vidéos réalisées pour Lumni (France TV)</span></div>
+  <div><b>100</b><span>questions dans notre livre <a href="/livre/">De la fourmi à la galaxie</a></span></div>
+  <div><b>3</b><span>scientifiques pour écrire, tourner et monter</span></div>
+</section>
+<section class="offers wide">
+  <h2>Ce que nous proposons</h2>
+  <div class="offer-grid">
+    <article class="offer">
+      <span class="offer-num">01</span>
+      <h3>Création de vidéos</h3>
+      <p>Des vidéos de vulgarisation pour mettre en valeur la science, la recherche, l'industrie, ou pour expliquer un concept. Nous prenons en charge toute la production pour les réseaux sociaux : écriture, tournage, montage, sous-titrage et animation si besoin.</p>
+    </article>
+    <article class="offer">
+      <span class="offer-num">02</span>
+      <h3>Diffusion sur nos réseaux</h3>
+      <p>Selon les projets, nous pouvons publier sur nos comptes (Instagram, TikTok, Facebook, YouTube) ou co-publier avec le partenaire.</p>
+    </article>
+  </div>
+</section>
+<section class="partners wide">
+  <h2>Ils nous ont fait confiance</h2>
+  <div class="partner-grid">{''.join(partners)}</div>
+</section>
+<section class="collab-cta wide">
+  <h2>Un projet en tête ?</h2>
+  <p>Écrivez-nous de préférence par e-mail : nous vous répondons rapidement.</p>
+  <p class="cta"><a class="btn btn-light" href="mailto:{EMAIL}">{EMAIL}</a></p>
+</section>'''
+
+
 # ---------------------------------------------------------------- press
 def press_page():
     with open(os.path.join(CONTENT, 'presse.json'), encoding='utf-8') as f:
         items = json.load(f)
-    cards = []
-    for it in items:
-        meta = ' · '.join(x for x in (it.get('date'), ) if x)
+
+    def card(it):
         quote = f'<blockquote>« {html.escape(it["extrait"])} »</blockquote>' if it.get('extrait') else ''
         link = (f'<a class="press-link" href="{it["lien"]}" target="_blank" rel="noopener">Lire l\'article &rarr;</a>'
-                if it.get('lien') else '<span class="press-link press-link--off">Article papier</span>')
-        cards.append(f'''<article class="press-card">
-  <header><span class="press-media">{html.escape(it["media"])}</span><span class="press-date">{html.escape(meta)}</span></header>
+                if it.get('lien') else '<span class="press-link press-link--off">Édition papier</span>')
+        return f'''<article class="press-card">
+  <header><span class="press-media">{html.escape(it["media"])}</span><span class="press-date">{html.escape(it.get("date") or "")}</span></header>
   <h3>{html.escape(it.get("titre") or "")}</h3>
   {quote}
   {link}
-</article>''')
+</article>'''
+
+    featured = next((it for it in items if it.get('une')), None)
+    feat = ''
+    if featured:
+        feat = f'''<section class="press-featured wide">
+  <blockquote>« {html.escape(featured["extrait"])} »</blockquote>
+  <p class="press-featured-src"><b>{html.escape(featured["media"])}</b>, {html.escape(featured.get("date") or "")}
+  {f'· <a href="{featured["lien"]}" target="_blank" rel="noopener">lire l\'article</a>' if featured.get("lien") else ''}</p>
+</section>'''
+    years = {}
+    for it in items:
+        m = re.search(r'(20\d\d)', it.get('date') or '')
+        years.setdefault(m.group(1) if m else 'Et aussi', []).append(it)
+    order = sorted([y for y in years if y != 'Et aussi'], reverse=True) + (['Et aussi'] if 'Et aussi' in years else [])
+    groups = ''.join(
+        f'<section class="press-year wide"><h2>{y}</h2><div class="press-grid">{"".join(card(it) for it in years[y])}</div></section>'
+        for y in order)
+    logos = ''.join(f'<li>{html.escape(it["media"])}</li>' for it in items)
     return f'''<section class="press-hero">
   <p class="eyebrow">Revue de presse</p>
   <h1>On parle de nous</h1>
-  <p class="lead">Magazines, médias jeunesse et sites d'actualité ont parlé d'Ordres de grandeur. Merci à eux !</p>
-  <p>Journaliste ? Écrivez-nous à <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+  <p class="lead">Magazines scientifiques, presse jeunesse, médias d'actualité : ils ont parlé d'Ordres de grandeur. Merci à eux !</p>
 </section>
-<section class="press-grid">{''.join(cards)}</section>'''
+<section class="press wide"><ul>{logos}</ul></section>
+{feat}
+{groups}
+<section class="collab-cta wide">
+  <h2>Vous êtes journaliste ?</h2>
+  <p>Pour une interview, un portrait ou un exemplaire presse du livre <a href="/livre/">De la fourmi à la galaxie</a>, écrivez-nous.</p>
+  <p class="cta"><a class="btn btn-light" href="mailto:{EMAIL}">{EMAIL}</a></p>
+</section>'''
 
 
 # ---------------------------------------------------------------- book
@@ -408,6 +524,7 @@ def main():
     data = {n: load(n) for n in names}
     arts = sorted(filter(None, (parse_article(n, d) for n, d in data.items())), key=lambda a: a['date'], reverse=True)
     art_slugs = {a['slug'] for a in arts}
+    AUTHORS.update(build_authors(arts, data['a-propos']))
 
 
     for a in arts:
@@ -472,6 +589,8 @@ def main():
             sel = [a for a in arts if any(re.sub(r'[^A-Z]', '', c.upper().replace('É', 'E')) == key for c in a['cats'])]
             chips = ''.join(f'<a class="chip"{" aria-current=\"page\"" if s == n else ""} href="/{s}/">{l}</a>' for s, l in CATEGORIES)
             body = ''.join(render_block(b) for b in blocks) + f'<nav class="chips">{chips}</nav>' + card_list(sel)
+        elif n == 'collaboration':
+            body = collab_page()
         elif n == 'on-parle-de-nous':
             body = press_page()
         elif n == 'sources':
@@ -479,6 +598,8 @@ def main():
         else:
             body = ''.join(render_block(b) for b in blocks)
         title = d['title'] or 'Ordres de grandeur'
+        if n == 'on-parle-de-nous':
+            title = 'On parle de nous | Ordres de grandeur'
         active = slug if slug in dict(NAV) else ('articles' if n in cat_slugs else None)
         write(slug, page(slug, title, d.get('description', ''), body, None, active))
 
