@@ -39,7 +39,6 @@ em { font-style: normal; color: var(--blue); }
 .site-header nav a { color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; padding: 6px 0; border-bottom: 2px solid transparent; }
 .site-header nav a:hover { color: var(--blue); }
 .site-header nav a[aria-current="page"] { border-bottom-color: var(--blue); color: var(--blue); }
-.site-header nav a[href="/livre/"] { color: #fff; background: var(--blue); padding: 6px 14px; border-radius: 999px; border: 0; }
 .burger { display: none; }
 
 main { max-width: var(--max); margin: 0 auto; padding: 32px 20px 80px; }
