@@ -486,8 +486,8 @@ def collab_page():
     <article class="offer">
       <span class="offer-num">03</span>
       <h3>{t("Accompagnement de projets de recherche", "Support for research projects")}</h3>
-      <p>{t("Vous menez un projet de recherche et souhaitez le faire connaître au grand public ? Nous vous accompagnons dans la création de son volet vulgarisation : choix des messages et des formats, écriture, réalisation des contenus et stratégie de diffusion.",
-            "Running a research project and want to share it with the general public? We help you build its outreach side: choosing the key messages and formats, writing, producing the content and planning how to share it.")}</p>
+      <p>{t("Vous menez un projet de recherche et souhaitez le faire connaître au grand public ? Nous vous accompagnons dans la création et la structuration de son volet vulgarisation : choix des messages et des formats, écriture, réalisation des contenus et stratégie de diffusion.",
+            "Running a research project and want to share it with the general public? We help you build and structure its outreach side: choosing the key messages and formats, writing, producing the content and planning how to share it.")}</p>
     </article>
   </div>
 </section>
