@@ -27,6 +27,8 @@ CONTENT = os.path.join(ROOT, 'content')
 CONTENT_EN = os.path.join(ROOT, 'content_en')
 IMG_DIR = os.path.join(ROOT, 'assets', 'img')
 SITE = 'https://ordres-de-grandeur.com'
+# GoatCounter (cookie-free visit statistics); dashboard: https://<code>.goatcounter.com
+GOATCOUNTER = 'ordres-de-grandeur'
 
 NAV_FR = [('', 'Accueil'), ('livre', 'Le livre'), ('a-propos', 'À propos'), ('videos', 'Vidéos'), ('collaboration', 'Collaboration'),
           ('articles', 'Articles'), ('sources', 'Sources'), ('on-parle-de-nous', 'On parle de nous')]
@@ -195,6 +197,7 @@ def page(slug, title, description, body, image=None, active=None):
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/style.css?v={CSS_VERSION}">
+<script data-goatcounter="https://{GOATCOUNTER}.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <header class="site-header">
