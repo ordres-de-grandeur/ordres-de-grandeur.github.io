@@ -1,0 +1,52 @@
+[
+ {
+  "media": "La Recherche",
+  "date": "April-June 2025",
+  "titre": "Quarterly issue no. 581, \"On social media\" section",
+  "extrait": "Niels Dutrievoz, Arthur Gublin and Baptiste Arnaud [...] are three PhD students passionate about science, who like to bring key figures that shed light on our everyday lives.",
+  "lien": null
+ },
+ {
+  "media": "Bayard Jeunesse",
+  "date": "18 September 2024",
+  "titre": "The Intello agency: smart and useful content creators on social media",
+  "extrait": "Niels, Arthur and Baptiste popularise science on their site Ordres.de.grandeur",
+  "lien": "https://www.bayard-jeunesse.com/infos/pour-apprendre-et-creer/agence-intello-contenus-utiles-pour-ados-reseaux-sociaux/"
+ },
+ {
+  "media": "Phosphore",
+  "date": "1 September 2024",
+  "titre": "The dream team for your back-to-school season (magazine)",
+  "extrait": "",
+  "lien": "https://www.phosphore.com/actu/decouvre-le-numero-du-1er-septembre-2024/"
+ },
+ {
+  "media": "Le Point",
+  "date": "2 May 2024",
+  "titre": "Fighting disinformation",
+  "extrait": "Accounts such as [...] @ordresdegrandeur, where maths enthusiasts [...] express themselves, should be given more prominence.",
+  "lien": "https://www.lepoint.fr/high-tech-internet/doit-on-couper-tiktok-a-son-milliard-d-utilisateurs-02-05-2024-2559229_47.php#11",
+  "une": true
+ },
+ {
+  "media": "Notre Temps",
+  "date": "1 November 2023",
+  "titre": "General knowledge, science, French language... 6 TikTok accounts to follow to brush up on your knowledge",
+  "extrait": "Baptiste, Arthur and Niels are students fascinated by orders of magnitude. On their account @ordresdegrandeur , they have made it their mission to help us understand the complex concepts of the world around us in a fun and visual way",
+  "lien": "https://www.notretemps.com/high-tech/internet/sciences-langue-francaise-maths-comptes-tiktok-pour-reviser-ses-connaissances-en-video-80146"
+ },
+ {
+  "media": "Allociné",
+  "date": "2 June 2023",
+  "titre": "A lightsaber as powerful as a nuclear power plant? Science answers thanks to a Star Wars scene",
+  "extrait": "By analysing a sequence from the Star Wars prequel trilogy, a science student found the answer! [...] According to three university students [...] on their account [...] ordresdegrandeur, the answer is yes!",
+  "lien": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000026233.html"
+ },
+ {
+  "media": "Intello",
+  "date": "",
+  "titre": "Talent profile: Ordres de grandeur",
+  "extrait": "Niels, Arthur and Baptiste have nothing but numbers in their heads.  Every phenomenon is decoded and summed up through an order of magnitude.",
+  "lien": "https://intello.co/talent/ordres-de-grandeur/"
+ }
+]

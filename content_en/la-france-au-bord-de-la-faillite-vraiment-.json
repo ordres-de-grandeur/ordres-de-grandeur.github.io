@@ -1,0 +1,149 @@
+{
+ "title": "France on the Brink of Bankruptcy, Really? | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zzGGA-",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "La France au bord de la faillite, vraiment ? | ÉCONOMIE | Antoine Le Vilain | 4/20/2024 | 8 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zLH22i",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/img_9294-AoP4Gv68qVI4zp6B.jpg",
+     "alt": "",
+     "href": null,
+     "col": "10/11",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Antoine Le Vilain</h6>",
+     "col": "10/11",
+     "row": "4/6"
+    },
+    {
+     "type": "text",
+     "html": "<p>PhD in ecology</p>",
+     "col": "10/11",
+     "row": "5/7"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/finance_pub-AoPe1RP44kHKL249.jpeg",
+     "alt": "",
+     "href": null,
+     "col": "2/8",
+     "row": "1/10"
+    },
+    {
+     "type": "text",
+     "html": "<p>The announcement by <u>INSEE</u>* that the public deficit had slipped to 5.5% of <u>gross domestic product</u>* (GDP), instead of the 4.9% forecast in the government's budget bill, landed like a bombshell in political and media circles <u><a href=\"https://www.insee.fr/fr/statistiques/8061907\">[1]</a></u>. The topic made headlines across all the media and forced politicians of all stripes to take a stand, as shown by Prime Minister Gabriel Attal's hastily arranged appearance on the TF1 evening news the day after the announcement to offer reassurance about the trajectory of public finances <u><a href=\"https://www.lemonde.fr/politique/article/2024/03/27/gabriel-attal-au-20-heures-de-tf1-ce-qu-il-faut-retenir-de-l-interview-du-premier-ministre_6224523_823448.html\">[2]</a></u>. This came on the heels of the 10 billion euros in savings announced by Economy Minister Bruno Le Maire in February after the government revised its 2024 growth estimate downward <u><a href=\"https://www.lemonde.fr/politique/article/2024/02/18/bruno-le-maire-annonce-10-milliards-d-euros-d-economies-supplementaires-des-cette-annee_6217223_823448.html\">[3]</a></u>. As a focus of media and political attention, public finances and their state therefore seem to play a leading role in the current public debate, after a period of relative calm following the Covid-19 crisis and the <u>\"whatever it takes\"</u>* policy.</p><p>To be able to take a position in this major debate of general interest, which seems very abstract, or at the very least to try to grasp it, it is essential to first understand what we are talking about. So let's take the time to define the vocabulary and try to picture what it corresponds to in terms of orders of magnitude.</p><h6>Definitions: public administrations, balance, deficit and debt</h6><p>To tackle the concept of \"public finances\" or \"public deficit\", it is essential to clarify what we mean by \"public\". This term refers to \"public administrations\", which include the State but, contrary to what one might think, not only the State. Public administrations also include local authorities, that is, municipalities, departments and regions, as well as social security (family allowances, health insurance, pensions, etc.) <u><a href=\"https://www.fipeco.fr/fiche/Les-administrations-publiques-de-la-comptabilit%C3%A9-nationale\">[4]</a></u>. So when we talk about public debt, we are not only talking about the State!</p><p>Next, we need to define the notion of \"balance\", on which the deficit directly depends. The balance is the difference between public revenue (mainly taxes and social contributions) and public spending (civil servants' salaries, social benefits, etc.). When the balance is negative, that is, when revenue is lower than spending, the administrations are in deficit (the opposite situation being a surplus) and France must borrow to fill the gap. It is the accumulation of these loans over time that makes up what we call the debt.</p><p>In fact, you have to think of the deficit as a flow, that is, a quantity measured over a given period of time, like water running from a tap. Each year, if public administrations spend more than they receive, they create a negative flow called the deficit. Debt, on the other hand, is a stock, which means it represents the total amount accumulated so far, a bit like a bathtub filling up over time. Each year of deficit adds more water to this bathtub, in other words, increases the debt.</p><h6>How debt and deficit have changed</h6><p>At the end of 2023, France's public debt stood at 110.6% of GDP, or 3,101.2 billion euros. The debt has risen gradually since the early 1980s, with two notable jumps following the <u>subprime crisis</u>* in 2008 and the Covid-19 pandemic. The public deficit, for its part, was 154 billion euros in 2023, or 5.5% of GDP <u><a href=\"https://www.insee.fr/fr/statistiques/8061907\">[1]</a></u>. The last budget surplus dates back to 1974 <u><a href=\"https://www.francetvinfo.fr/replay-radio/le-vrai-du-faux/la-france-est-elle-vraiment-en-deficit-depuis-plus-de-40-ans_3605507.html\">[5]</a></u>!</p><p>If public administrations have not run a surplus for so long, how can they repay the loans they have taken out? Unlike a household, which has a limited lifespan, public administrations are considered \"immortal\". This means they can keep borrowing money indefinitely to repay the initial amount of their past debts (the principal), while only paying the additional costs of borrowing (the interest). In other words, they never fully repay their debts but constantly renew them. This is called \"rolling over the debt\".</p><p>The debt burden refers to the annual cost France has to pay for its debt. Because of the practice of rolling over the debt, this amount corresponds to the interest payments. Thanks to more favorable borrowing conditions than in the past, that is, lower rates explained by the global economic context, the debt burden borne by France has decreased over the last 30 years, even though debt as a % of GDP has kept rising! It went from more than 3% of GDP in the 1990s to 1.8% of GDP in 2023 <u><a href=\"https://www.fipeco.fr/fiche/La-charge-dint%C3%A9r%C3%AAts-de-la-dette-publique#:~:text=2\">[6]</a></u>. This means that, relative to our national wealth, the debt costs us almost half as much to service as it did 30 years ago.</p>",
+     "col": "2/8",
+     "row": "11/12"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/screenshot-2024-04-04-at-23.22.42-mp8nNRMe26sZqGke.png",
+     "alt": "",
+     "href": null,
+     "col": "4/6",
+     "row": "13/14"
+    },
+    {
+     "type": "text",
+     "html": "<p>Evolution of the debt over time. Source: INSEE.</p>",
+     "col": "5/9",
+     "row": "14/15"
+    },
+    {
+     "type": "text",
+     "html": "<h6>France, an over-indebted household?</h6><p>The so-called need to manage public finances the way a family would often comes up in the debate, even though administrations are intrinsically different from households, notably because they can roll over their debt indefinitely.</p><p>Even so, let's play the comparison game. For households, it is common to express debt in terms of monthly repayments and compare them with income: this is called the debt-to-income ratio. In general, this ratio is considered not to exceed 35%, otherwise the risk of default is too high, which allows banks to calculate the maximum borrowing capacity of households. A household indebted at the maximum rate, that is, 35%, over 20 years, roughly the average length of a mortgage <u><a href=\"https://www.lobservatoirecreditlogement.fr/derniere-publication-trimestrielle#:~:text=Au%204%C3%A8me%20trimestre%202023%2C%20la,stable%20depuis%20le%20printemps%20dernier.\">[7]</a></u>, would have a total debt of 700% of its annual income! Relating total debt, a stock, to annual income, a flow, is exactly what we do when we compare France's debt to its GDP. Our debt of 110.6% of GDP looks quite meager next to that 700%.</p><p>Still not convinced? We can do the calculation the other way around, and determine France's debt-to-income ratio as if it were a household. By dividing France's total debt by the average maturity of its loans, 8.5 years <u><a href=\"https://www.fipeco.fr/fiche/La-charge-dint%C3%A9r%C3%AAts-de-la-dette-publique#:~:text=2\">[6]</a></u>, we get the share of GDP that would go to theoretical repayment installments, about 13%. This means that if France decided to stop borrowing to roll over its debt and focused solely on paying it off, it would have to allocate 13% of its national wealth (GDP) to this every year. This rate is much lower than the 35% threshold considered the maximum for households. So we can clearly see that the comparison between a household and a country does not hold when it comes to public finances.</p><h6>France's debt decreased as a % of GDP in 2023</h6><p>Despite a deficit higher than expected and the prevailing doom-laden climate, France's debt decreased in 2023 relative to its GDP, notably thanks to <u>inflation</u>*. This is because the debt ratio is defined as the total amount borrowed divided by the GDP of a given year. During periods of inflation, the value of the euro falls, which leads to an increase in the value of things, and therefore to an overall increase in the value of French production, that is, GDP. Since the sums borrowed previously keep the same value in euros, the ratio of the total amount borrowed to GDP decreases. This loss in relative value of past loans compared with GDP, combined with GDP <u>growth</u>*, more than offset the new borrowing in 2023 to cover the deficits. In light of these figures, the announced bankruptcy of France is therefore open to question.</p>",
+     "col": "2/8",
+     "row": "16/17"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/screenshot-2024-04-04-at-23.18.07-YleM0R59wMh62X3p.png",
+     "alt": "",
+     "href": null,
+     "col": "3/7",
+     "row": "18/19"
+    },
+    {
+     "type": "text",
+     "html": "<p>Evolution of the public deficit and public debt since 2019. Despite a deficit of 5.5% of GDP in 2023, public debt decreased from 111.9% to 110.6% of GDP. Source: Insee, DGFIP, DGTrésor, March 2024 notification.</p>",
+     "col": "2/8",
+     "row": "19/20"
+    },
+    {
+     "type": "text",
+     "html": "<p>Nevertheless, the topic of public finances is complex and involves many other factors. It is still important to have these notions and orders of magnitude in mind in order to engage in the debate.</p><p>The orders of magnitude to remember are: </p><ul><li><p>France's public deficit stood at 5.5% of GDP in 2023;</p></li><li><p>Public debt amounts to 110.6% of GDP, or 3,101.2 billion euros;</p></li><li><p>The current annual cost of the debt is 1.8% of GDP, almost half as much as 30 years ago;</p></li><li><p>If France's debt-to-income ratio were calculated like a household's, it would be about 13%, far from the maximum rate of 35%.</p></li></ul><p><u>Glossary</u>:</p><p><u>INSEE</u>: National Institute of Statistics and Economic Studies. The body responsible for producing, analyzing and publishing official statistics in France.</p><p><u>Gross domestic product (GDP)</u>: economic indicator quantifying the total value of annual wealth production within a territory.</p><p><u>\"Whatever it takes\"</u>: expression referring to the State's financial support for the French economy during the Covid-19 crisis.</p><p><u>Subprime crisis</u>: global financial crisis of 2007-2008 that originated in the mortgage lending sector in the United States.</p><p><u>Inflation</u>: loss of purchasing power of a currency, reflected in a general and lasting rise in prices.</p><p><u>Growth</u>: increase in gross domestic product (GDP) between two periods.</p><p><u>Sources:</u></p><p><u><a href=\"https://www.insee.fr/fr/statistiques/8061907\">[1]</a></u> https://www.insee.fr/fr/statistiques/8061907</p><p><u><a href=\"https://www.lemonde.fr/politique/article/2024/03/27/gabriel-attal-au-20-heures-de-tf1-ce-qu-il-faut-retenir-de-l-interview-du-premier-ministre_6224523_823448.html\">[2]</a></u> <u><a href=\"https://www.lemonde.fr/politique/article/2024/03/27/gabriel-attal-au-20-heures-de-tf1-ce-qu-il-faut-retenir-de-l-interview-du-premier-ministre_6224523_823448.html\">https://www.lemonde.fr/politique/article/2024/03/27/gabriel-attal-au-20-heures-de-tf1-ce-qu-il-faut-retenir-de-l-interview-du-premier-ministre_6224523_823448.html</a></u></p><p><u><a href=\"https://www.lemonde.fr/politique/article/2024/02/18/bruno-le-maire-annonce-10-milliards-d-euros-d-economies-supplementaires-des-cette-annee_6217223_823448.html\">[3]</a></u> <u><a href=\"https://www.lemonde.fr/politique/article/2024/02/18/bruno-le-maire-annonce-10-milliards-d-euros-d-economies-supplementaires-des-cette-annee_6217223_823448.html\">https://www.lemonde.fr/politique/article/2024/02/18/bruno-le-maire-annonce-10-milliards-d-euros-d-economies-supplementaires-des-cette-annee_6217223_823448.html</a></u></p><p><u><a href=\"https://www.fipeco.fr/fiche/Les-administrations-publiques-de-la-comptabilit%C3%A9-nationale\">[4]</a></u> <u><a href=\"https://www.fipeco.fr/fiche/Les-administrations-publiques-de-la-comptabilit%C3%A9-nationale\">https://www.fipeco.fr/fiche/Les-administrations-publiques-de-la-comptabilit%C3%A9-nationale</a></u></p><p><u><a href=\"https://www.francetvinfo.fr/replay-radio/le-vrai-du-faux/la-france-est-elle-vraiment-en-deficit-depuis-plus-de-40-ans_3605507.html\">[5]</a></u> <u><a href=\"https://www.francetvinfo.fr/replay-radio/le-vrai-du-faux/la-france-est-elle-vraiment-en-deficit-depuis-plus-de-40-ans_3605507.html\">https://www.francetvinfo.fr/replay-radio/le-vrai-du-faux/la-france-est-elle-vraiment-en-deficit-depuis-plus-de-40-ans_3605507.html</a></u></p><p><u><a href=\"https://www.fipeco.fr/fiche/La-charge-dint%C3%A9r%C3%AAts-de-la-dette-publique#:~:text=2\">[6]</a></u> https://www.fipeco.fr/fiche/La-charge-dint%C3%A9r%C3%AAts-de-la-dette-publique#:~:text=2</p><p><u><a href=\"https://www.lobservatoirecreditlogement.fr/derniere-publication-trimestrielle#:~:text=Au%204%C3%A8me%20trimestre%202023%2C%20la,stable%20depuis%20le%20printemps%20dernier.\">[7]</a></u> <u><a href=\"https://www.lobservatoirecreditlogement.fr/derniere-publication-trimestrielle#:~:text=Au%204%C3%A8me%20trimestre%202023%2C%20la,stable%20depuis%20le%20printemps%20dernier\">https://www.lobservatoirecreditlogement.fr/derniere-publication-trimestrielle#:~:text=Au%204%C3%A8me%20trimestre%202023%2C%20la,stable%20depuis%20le%20printemps%20dernier</a></u>.</p>",
+     "col": "2/8",
+     "row": "21/22"
+    },
+    {
+     "type": "button",
+     "text": "Support ODG",
+     "href": "https://fr.tipeee.com/ordres-de-grandeur",
+     "col": "10/11",
+     "row": "8/9"
+    },
+    {
+     "type": "text",
+     "html": "<h3>Our latest articles</h3>",
+     "col": "1/12",
+     "row": "23/24"
+    }
+   ]
+  },
+  {
+   "id": "z4GF3h",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden"
+   ],
+   "items": [],
+   "raw_text": "1 | 2 | 3 | 4 | 5",
+   "links": [],
+   "imgs": []
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "La France au bord de la faillite, vraiment ?",
+  "url": "https://ordres-de-grandeur.com/la-france-au-bord-de-la-faillite-vraiment-",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/finance_pub-AoPe1RP44kHKL249.jpeg",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-04-20T00:00:00.000Z",
+  "dateModified": "2024-04-20T00:00:00.000Z",
+  "timeRequired": "PT8M",
+  "articleSection": [
+   "économie"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/finance_pub-AoPe1RP44kHKL249.jpeg",
+ "en_title": "France on the brink of bankruptcy, really?"
+}

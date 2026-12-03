@@ -1,0 +1,240 @@
+{
+ "title": "Climates Through Time: How Have They Shaped Humanity? | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zvJq77",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "Au Fil des Climats : comment ont-ils sculpté l'humanité ? | CLIMAT | Niels Dutrievoz & Marie Bouchet | 3/10/2024 | 11 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zi53mf",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/niels-Aq2NjWaa4Liw17Oj.jpg",
+     "alt": "",
+     "href": null,
+     "col": "1/2",
+     "row": "6/7"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/candidat-dWx0EyZgPjsnb5lz.jpg",
+     "alt": "",
+     "href": null,
+     "col": "1/2",
+     "row": "1/2"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Niels Dutrievoz</h6>",
+     "col": "1/2",
+     "row": "7/9"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Marie Bouchet</h6>",
+     "col": "1/2",
+     "row": "2/4"
+    },
+    {
+     "type": "text",
+     "html": "<p>PhD student in climate modeling</p>",
+     "col": "1/2",
+     "row": "9/11"
+    },
+    {
+     "type": "text",
+     "html": "<p>PhD student in paleoclimate</p>",
+     "col": "1/2",
+     "row": "3/5"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/hommes-et-climats-bandeau-Yyv263WW4GsBQbDo.png",
+     "alt": "",
+     "href": null,
+     "col": "3/10",
+     "row": "1/8"
+    },
+    {
+     "type": "text",
+     "html": "<p>Today, the Earth's temperature is rising by +0.3 to 0.4°C every 10 years. That is a change at least 15 times faster than anything observed over the last few million years.</p><p>In response to climate change, our planet and our environment are being transformed. Will we be able to cope with these changes? To answer this question, we invite you to travel back in time in this series of articles, Climates Through Time. We will see that the history of climate and the history of humans have always been closely linked.</p><p>Since the Earth formed 4.6 billion years ago, <strong>the climate has swung between cold and warm</strong>. These fluctuations can be caused by the movement of tectonic plates, volcanic activity, the distance and position of the Earth relative to the Sun, or even by us. We can see this by looking at how the global average temperature has changed over the last 500 million years.</p>",
+     "col": "3/10",
+     "row": "10/14"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/frise-eocene-AVLN5q5V7auVJPa0.png",
+     "alt": "",
+     "href": null,
+     "col": "3/10",
+     "row": "15/16"
+    },
+    {
+     "type": "text",
+     "html": "<p>Change in temperature on Earth over the last 500 million years relative to the average temperature between 1960 and 1990 (source<u>: <a href=\"https://upload.wikimedia.org/wikipedia/commons/f/f5/All_palaeotemps.png\">https://upload.wikimedia.org/wikipedia/commons/f/f5/All_palaeotemps.png</a></u>)</p>",
+     "col": "3/10",
+     "row": "16/17"
+    },
+    {
+     "type": "text",
+     "html": "<p>During the <strong><u>Eocene climatic optimum*</u></strong><u>,</u> about 50 million years ago, the average temperature at the Earth's surface may have reached 32°C. If you had wanted to swim in the ocean in the tropics, you would have found the water very warm, since it was at 40°C. Even in Greenland, crocodiles were lazing in the sun. For the past 35 million years, we have been in a glaciation period, meaning it is cold enough for water to be naturally present as ice in some regions of the globe; first at the South Pole and, for the past 2.6 million years, at the North Pole <u><a href=\"https://www.climate.gov/news-features/climate-qa/whats-hottest-earths-ever-been\">[1]</a></u>! For the past 2.6 million years, the climate has regularly alternated between rather cold periods, called <strong><u><a href=\"https://ordres-de-grandeur.com/a-quand-la-prochaine-ere-glaciaire-\">glacial</a></u></strong> periods, and warmer periods, like the current one, called <strong>interglacials</strong>.</p><p><u><a href=\"https://ordres-de-grandeur.com/sur-les-traces-des-premiers-humains\">The first humans</a></u> are thought to have appeared about 2.8 million years ago. They therefore lived through these climate swings between glacial and interglacial periods<strong> </strong>and paleoanthropologists wonder how the history of these first humans is linked to climate.</p><p><em>\"Is physical [climate] change the necessary pacemaker, or do living entities push themselves to evolve and go extinct?\" </em></p><p>Elizabeth Vbra, paleontologist, 1995.</p><p>To explore possible answers to this open question, we will move forward chronologically in time and look at different examples that illustrate<strong> the influence of climate on humankind</strong>. In this article we will focus on the period stretching from 3 million years ago to the Last Glacial Maximum, 20,000 years ago. The last 20,000 years will be covered in upcoming articles.</p><p>First, climate has had an impact on human evolution</p><p>Let's begin our journey 3 million years ago</p>",
+     "col": "3/10",
+     "row": "18/20"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/article-au-fil-des-climats-comment-ont-ils-sculpta-c-l-humanita-c-frise-3ma-bp-dWx0EOZ2aVf9JbeY.png",
+     "alt": "",
+     "href": null,
+     "col": "3/10",
+     "row": "19/21"
+    },
+    {
+     "type": "text",
+     "html": "<p>At the beginning of the Pleistocene, <strong>many human species lived side by side in Africa. </strong>Among them, Homo habilis moved around just as well by walking on the plains as by climbing in wooded environments. Two million years ago a new species appeared: Homo erectus, the \"upright man\", which gradually gave up climbing in favor of walking on the ground. This transition coincides with a shift in climate conditions toward colder temperatures and a drier atmosphere. As a result, wooded areas shrank and gave way to more grasslands. It is thought that <strong>this change of habitat may have pushed the Homo erectus species to give up climbing and devote itself to life on the ground</strong> <u><a href=\"https://www.jstor.org/stable/2400815%20,%20https://www.ncbi.nlm.nih.gov/books/NBK208097\">[2</a>, <a href=\"https://www.ncbi.nlm.nih.gov/books/NBK208097\">3</a>]</u>. According to some paleoanthropologists, the expansion and contraction of grasslands played a major role in the emergence of new hominid species within the Homo and Paranthropus lineages (which we discuss <u><a href=\"https://ordres-de-grandeur.com/sur-les-traces-des-premiers-humains\">here</a></u>). Grasslands successively expanded and contracted across Africa over the last 5 million years <u><a href=\"https://www.nature.com/articles/nature10306\">[4]</a></u>. It remains to be determined to what extent these changes affected human evolution.</p><p><strong>Climate has shaped the human nose </strong></p><p>A recently published study showed that populations living in <strong>conditions</strong> <strong>that are hot and humid </strong>develop <strong>wider nostrils</strong>, while those living in colder, drier climates, such as Northern Europe, have adapted by developing narrower nostrils [<u><a href=\"https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1006616\">5</a></u>]. Biologists point out, however, that human evolutionary history is complex, and natural selection resulting from one sex's preference for certain characteristics in individuals of the other sex could also explain the size and shape of each individual's nose.</p><h5>Climate has also had an impact on past migrations</h5><p><strong>The migration of our species out of Africa</strong></p><p><u><a href=\"https://ordres-de-grandeur.com/sur-les-traces-des-premiers-humains\">The oldest hominid fossils</a></u> have been discovered in Africa, establishing our origin on this continent, at least until proven otherwise. This African perspective raises a series of fascinating questions about the routes our ancestors took to leave this ancestral cradle and spread across Asia and Europe. Indeed, the departures of the first members of the genus Homo from the African continent seem to have resulted from several distinct waves of migration. It is estimated that <strong>Homo erectus</strong> set out on this adventure nearly two million years ago, while <strong>Homo sapiens</strong>, <strong>our species</strong><strong>, is thought to have migrated much more recently, about 100,000 to 150,000 years ago.</strong></p>",
+     "col": "3/10",
+     "row": "22/24"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/article-au-fil-des-climats-comment-ont-ils-sculpta-c-l-humanita-c-frise-150ka-bp-YanzwqwybeSpWMJr.png",
+     "alt": "",
+     "href": null,
+     "col": "3/10",
+     "row": "23/25"
+    },
+    {
+     "type": "text",
+     "html": "<p>With the context set, let's look at the impact of climate on these migrations by focusing on the departures of Homo sapiens from Africa. To leave Africa, our ancestors needed land that could be crossed on foot or possibly by raft. The key region is thought to be the north of the Red Sea, connecting East Africa to the Arabian Peninsula [<u><a href=\"https://link.springer.com/article/10.1007/s10963-006-9002-z\">6</a></u>,<u><a href=\"https://www.cambridge.org/core/journals/antiquity/article/tectonics-and-human-evolution/AF6B1BF7C87788247318AC8CDFFB6B0F\">7</a></u>]. Some researchers also suggest that our ancestors could have crossed the Bab-el-Mandeb strait, south of the Red Sea <u><a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0047248402905841\">[8]</a></u>, when sea level was considerably lower than today. This suggests that our ancestors already had rudimentary navigation skills. Yet these regions were often arid, which raises the question of what prompted our ancestors to venture into such hostile territories.</p><p>Now that we have traced the route out of Africa, it is important to remember that our ancestors were hunter-gatherers. This means that to migrate out of Africa, they had to cross regions suited to their way of life, following herds for example. However, the regions of East Africa and the Arabian Peninsula were often parched. One of the main reasons explaining the departure of Homo sapiens from Africa may be the occurrence of wet periods that made the regions passable all the way to the Arabian Peninsula. These wet periods, called \"Green Sahara periods\", have been identified from indirect climate markers and numerical models <u><a href=\"https://www.nature.com/articles/s41467-021-24779-1\">[9</a></u><u><a href=\"https://www.nature.com/articles/s41467-021-24779-1\">]</a></u> . These studies suggest that these Green Sahara periods occurred repeatedly: during the late Pleistocene, up to the beginning of the last interglacial. This does not necessarily mean that Homo sapiens left Africa during every wet period, but rather indicates that <strong>a series of successive wet episodes probably opened periodic migration windows</strong>, as if a door were opening and closing at regular intervals.</p><p><strong>Were our ancestors seasoned divers?</strong></p><p>Later, during the last glacial period, some of our ancestors lived in the Lascaux cave in Dordogne and the Cosquer cave in Bouches-du-Rhône, in southern France (to find out what the Earth looked like during a glacial period, our article on the subject is available <u><a href=\"https://ordres-de-grandeur.com/a-quand-la-prochaine-ere-glaciaire-\">here</a></u>). </p>",
+     "col": "3/10",
+     "row": "25/26"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/article-au-fil-des-climats-comment-ont-ils-sculpta-c-l-humanita-c-frise-20ka-bp-A1ar3BOVbvU94W0N.png",
+     "alt": "",
+     "href": null,
+     "col": "3/10",
+     "row": "27/28"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong><u>Cave</u></strong><u> </u><u>paintings*</u> show that these people shared their daily lives with reindeer and great auks, which reflects the colder climate that characterized Europe at that time. The Cosquer cave is particularly interesting because to reach it you have to go through a tunnel that is now completely submerged below sea level.</p><p>To explain how prehistoric humans managed to paint auks on the walls of the cave, you have to imagine that sea level was lower than it is today. Because it was colder (-8°C on global average), there was more ice on Earth and less water in liquid form. <strong>Sea level was about 130 to 140 m lower than today</strong> and the French coastline<strong> </strong>lay about 8 km further out than today in southeastern France, so <strong>some humans were able to reach the cave</strong> in the calanques near Marseille.</p>",
+     "col": "3/10",
+     "row": "29/30"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/peintures-rupestres-mjE5e7BDOoc75a5e.png",
+     "alt": "",
+     "href": null,
+     "col": "4/9",
+     "row": "31/32"
+    },
+    {
+     "type": "text",
+     "html": "<p>Antlered elk (-18,000 years, Lascaux, Dordogne), great auk (-27,000 to -19,000 years, Cosquer, Bouches-du-Rhône)</p>",
+     "col": "3/10",
+     "row": "32/33"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/floodmap-ALpbZPLBjzFVaeEl.JPG",
+     "alt": "",
+     "href": null,
+     "col": "6/9",
+     "row": "34/35"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/plan-grotte-cosquer-rogna-c-AR0VO1MD9PipM1og.png",
+     "alt": "",
+     "href": null,
+     "col": "4/7",
+     "row": "34/36"
+    },
+    {
+     "type": "text",
+     "html": "<p>Left: access map of the Cosquer cave today (Source: <u><a href=\"https://plongerdubord.com/la-grotte-cosquer/\">https://plongerdubord.com/la-grotte-cosquer/</a></u>). Right: sea level 20,000 years ago, at the Last Glacial Maximum (Source: <u><a href=\"https://www.floodmap.net/\">https://www.floodmap.net/</a></u>).</p>",
+     "col": "3/10",
+     "row": "36/37"
+    },
+    {
+     "type": "text",
+     "html": "<p>In this landscape where sea level was lower, Homo sapiens took advantage of newly opened passages to colonize the Americas </p><p>Between 20,000 and 15,000 years before present, Homo sapiens is thought to have used the Beringia land bridge, located where the Bering Strait is today, to cross from Siberia to Alaska. Paleoanthropologists imagine that human populations of hunter-gatherers followed the herds of reindeer and mammoths that must have used this passage, then settled North America and gradually moved south to colonize the rest of the continent.</p>",
+     "col": "3/10",
+     "row": "38/39"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/beringia-walking-woman-mePG2Jyr0qIE93lD.png",
+     "alt": "",
+     "href": null,
+     "col": "5/8",
+     "row": "40/41"
+    },
+    {
+     "type": "text",
+     "html": "<p>The Beringia passage between Siberia and Alaska <u><a href=\"https://data.geology.gov.yk.ca/Reference/81642#InfoTab\">[10]</a></u></p>",
+     "col": "3/10",
+     "row": "42/43"
+    },
+    {
+     "type": "text",
+     "html": "<p>Even though archaeological, linguistic and genetic data suggest <strong>movements of human populations across Beringia during the Last Glacial Maximum</strong>, this hypothesis is not a consensus (be careful not to confuse research with consensus, see our video on this topic <u><a href=\"https://www.instagram.com/reel/C4Qx-MhIqaR/?utm_source=ig_web_copy_link\">here</a></u>) and scientists are still studying the question [<u><a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000829#s3\">11</a></u>, <u><a href=\"https://onlinelibrary.wiley.com/doi/10.1002/evan.21478\">12</a></u>].</p><p>Climate variations have also influenced the emergence, development and collapse of civilizations</p><p>In this first article, we looked at <strong>the influence of climate on humanity</strong>, <strong>from its beginnings 3 million years ago up to 20,000 years ago</strong>. However, there is no doubt that even on a more recent timescale, climate has played a crucial role in t<strong>he shaping</strong>, <strong>the adaptation</strong>, and even <strong>the fall of our societies</strong>. From the dawn of the first civilizations to today's migrations, including episodes of civilizational collapse such as that of the Vikings,<strong> the imprint of climate on our evolution remains undeniable.</strong></p><p>If these topics interest you, keep an eye out for the next articles in the Climates Through Time series. In them, we will examine the dependence, vulnerability and resilience of societies in the face of climate change and its consequences.<br/></p>",
+     "col": "3/10",
+     "row": "44/45"
+    },
+    {
+     "type": "text",
+     "html": "<p>The orders of magnitude to remember are: </p><ul><li><p><strong>Today, the Earth's temperature is rising by 0.3 to 0.4°C every 10 years. That is a change at least 15 times faster than anything observed over the last few million years.</strong></p></li><li><p><strong>This warming is causing sea levels to rise by </strong>3 to 4 mm every year.</p></li></ul><p><u>Glossary</u>:</p><p><u>Eocene climatic optimum: </u>one of the warmest climate episodes in geological time. It took place between 56 and 48 million years before present, when the Earth's temperature was about 29°C. </p><p><u>Cave paintings</u><u>:</u> paintings made by humans on a wall inside a cave. This art form is sometimes contrasted with rock art, which is also made by humans but on outdoor rock faces.</p><p><u>Sources:</u></p><p>[<u><a href=\"https://www.climate.gov/news-features/climate-qa/whats-hottest-earths-ever-been\">1</a></u>] <a href=\"https://www.climate.gov/news-features/climate-qa/whats-hottest-earths-ever-been\">https://www.climate.gov/news-features/climate-qa/whats-hottest-earths-ever-been</a> </p><p>[<u><a href=\"https://www.jstor.org/stable/2400815\">2</a></u>] Stanley, S. M. (1992). An Ecological Theory for the Origin of Homo. <em>Paleobiology</em>, <em>18</em>(3), 237-257. <a href=\"http://www.jstor.org/stable/2400815\">http://www.jstor.org/stable/2400815</a> </p><p>[<u><a href=\"https://www.ncbi.nlm.nih.gov/books/NBK208097\">3</a></u>] National Research Council (US) Committee on the Earth system Context for Hominin Evolution (2010). Understanding Climate’s Influence on Human Evolution. <em>Washington (DC): National Academies Press</em> <em>(US)</em> <a href=\"https://www.ncbi.nlm.nih.gov/books/NBK208097/\">https://www.ncbi.nlm.nih.gov/books/NBK208097/</a></p><p><u>[<a href=\"https://doi.org/10.1038/nature10306\">4</a>]</u> Cerling et al. (2011). Woody cover and hominin environments in the past 6 million years. <em>Nature</em> 476, 51-56. <a href=\"https://doi.org/10.1038/nature10306\">https://doi.org/10.1038/nature10306</a></p><p>[<u><a href=\"https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1006616\">5</a></u>]  Zaidi, AA et al. (2017). Investigating the case of human nose shape and climate adaptation.<em> PLoS Genet </em>13(3): e1006616. <a href=\"https://doi.org/10.1371/journal.pgen.1006616\">https://doi.org/10.1371/journal.pgen.1006616</a></p><p>[<u><a href=\"https://link.springer.com/article/10.1007/s10963-006-9002-z\">6</a></u>] Derricourt, R. (2005). Getting “Out of Africa”: Sea Crossings, Land Crossings and Culture in the Hominin Migrations. <em>J World Prehist</em> <strong>19</strong>, 119-13. <a href=\"https://link.springer.com/article/10.1007/s10963-006-9002-z\">https://link.springer.com/article/10.1007/s10963-006-9002-z</a></p><p>[<u><a href=\"https://www.cambridge.org/core/journals/antiquity/article/tectonics-and-human-evolution/AF6B1BF7C87788247318AC8CDFFB6B0F\">7</a></u>] King G and Bailey G. (2006). Tectonics and human evolution. <em>Antiquity</em>, 80(308):265-286. doi:10.1017/S0003598X00093613</p><p>[<u><a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0047248402905841\">8</a></u>] Mithen, S., &amp; Reed, M. (2002). Stepping out: a computer simulation of hominid dispersal from Africa. <em>Journal of human evolution</em>, <em>43 </em>(4), 433-462. <a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0047248402905841\">https://www.sciencedirect.com/science/article/abs/pii/S0047248402905841</a></p><p><u><a href=\"https://www.nature.com/articles/s41467-021-24779-1\">[9]</a></u> Beyer, R.M.et al<em>.</em> (2021). Climatic windows for human migration out of Africa in the past 300,000 years. <em>Nat Commun</em>, 4889. <a href=\"https://doi.org/10.1038/s41467-021-24779-1\">https://doi.org/10.1038/s41467-021-24779-1</a></p><p><u><a href=\"https://data.geology.gov.yk.ca/Reference/81642#InfoTab\">[10]</a></u><a href=\"https://data.geology.gov.yk.ca/Reference/81642#InfoTab\"> </a>Bond, J.D. (2019). Paleodrainage map of Beringia. <em>Yukon Geological Survey</em>, Open File 2019-2</p><p><u><a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000829\">[11]</a></u> Tamm, E. et al. (2007). Beringian Standstill and Spread of Native American Founders. PLoS ONE 2(9): e829.<em> </em><a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000829\">https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0000829</a></p><p><u><a href=\"https://onlinelibrary.wiley.com/doi/10.1002/evan.21478\">[12]</a></u><a href=\"https://onlinelibrary.wiley.com/doi/10.1002/evan.21478\"> </a> Hoffecker, J.F. et al. (2016). Beringia and the global dispersal of modern humans. <em>Evol. Anthropol</em>., 25: 64-78. <a href=\"https://doi.org/10.1002/evan.21478\">https://doi.org/10.1002/evan.21478</a></p>",
+     "col": "3/10",
+     "row": "46/47"
+    },
+    {
+     "type": "button",
+     "text": "Support ODG",
+     "href": "https://fr.tipeee.com/ordres-de-grandeur",
+     "col": "1/2",
+     "row": "12/13"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Au Fil des Climats : comment ont-ils sculpté l'humanité ?",
+  "url": "https://ordres-de-grandeur.com/au-fil-des-climats-comment-ont-ils-sculpte-lhumanite-",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/hommes-et-climats-mePG2v2504cXLKD7.png",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-03-10T00:00:00.000Z",
+  "dateModified": "2024-03-10T00:00:00.000Z",
+  "timeRequired": "PT11M",
+  "articleSection": [
+   "climat"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/hommes-et-climats-mePG2v2504cXLKD7.png",
+ "en_title": "Climates through time: how have they shaped humanity?"
+}

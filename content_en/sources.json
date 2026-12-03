@@ -1,0 +1,96 @@
+{
+ "title": "Ordres de grandeur - our sources | Ordres de grandeur",
+ "description": "Discover the sources our videos are based on. You will find scientific articles, reports, calculations, books and academic theses, among others.",
+ "blocks": [
+  {
+   "id": "zwScb2",
+   "cls": [
+    "block",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h1>Our sources</h1>",
+     "col": "1/2",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<p>Here you will find a Google Doc, updated with each episode, listing our sources and the additional reading we recommend in our videos.</p>",
+     "col": "1/3",
+     "row": "4/5"
+    }
+   ]
+  },
+  {
+   "id": "zVIKZu",
+   "cls": [
+    "block"
+   ],
+   "items": [],
+   "background": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/reliure_bibliotha-que_de_la_pla-c-iade-AQEXXjxoOxhvEE10.jpg",
+   "raw_text": "",
+   "links": [],
+   "imgs": [
+    "https://assets.zyrosite.com/meP3a61oBWIyQl9p/reliure_bibliotha-que_de_la_pla-c-iade-AQEXXjxoOxhvEE10.jpg"
+   ]
+  },
+  {
+   "id": "zFQz3S",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "embed",
+     "src": null,
+     "raw": "<div class=\"layout-element layout-element--layout layout-element\" data-v-862b8f16=\"\" style=\"--height:4804;--z-index:1;--grid-row:2/3;--grid-column:2/3;--m-grid-row:2/3;--m-grid-column:1/2;--556236e0:4809px;--6114ddae:4809px;\"><!--[--><!-- --><!-- --><!-- --><!-- --><!-- --><!-- --><!-- --><!-- --><!-- --><!-- --><!-- --><div class=\"grid-embed layout-element__component layout-element__component--GridEmbed\" data-v-10b15f82=\"\" data-v-862b8f16=\"\" height=\"4804\" id=\"zGmfIA\" style=\"--2a636e7b:auto;\"><!",
+     "col": "2/3",
+     "row": "2/3"
+    }
+   ]
+  },
+  {
+   "id": "z4tXrK",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4>Follow us on social media</h4>",
+     "col": "1/4",
+     "row": "2/3"
+    },
+    {
+     "type": "social",
+     "col": "2/3",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>contact: <u><a href=\"mailto:ordresdegrandeur@gmail.com\">ordresdegrandeur@gmail.com</a></u></h6>",
+     "col": "1/4",
+     "row": "6/7"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Ordres de grandeur - nos sources",
+  "url": "https://ordres-de-grandeur.com/sources",
+  "description": "Découvrez les sources sur lesquelles s'appuient nos vidéos. Vous y trouverez  notamment des articles scientifiques, rapports, calculs, livres et thèses académiques.",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png",
+  "inLanguage": "fr",
+  "keywords": [
+   "articles scientifiques",
+   "rapports",
+   "sources"
+  ],
+  "@type": "WebPage"
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png"
+}

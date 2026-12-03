@@ -1,0 +1,112 @@
+{
+ "title": "Ordres de grandeur - popular science by Arthur, Niels and Baptiste | Ordres de grandeur",
+ "description": "Arthur Gublin, Niels Dutrievoz and Baptiste Arnaud: we are 3 scientists who create popular science videos on social media, and together we founded the Ordres de grandeur association.",
+ "blocks": [
+  {
+   "id": "zArYgo",
+   "cls": [
+    "block",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h1>Who are we?</h1>",
+     "col": "1/2",
+     "row": "2/3"
+    }
+   ]
+  },
+  {
+   "id": "zzAd_8",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/img_3590-3-Yan09yB8a6hNLOWg.jpg",
+     "alt": "",
+     "href": null,
+     "col": "1/2",
+     "row": "2/4"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Baptiste Arnaud</h6><p><strong>PhD student at the Institut Pasteur</strong></p><p>Background: ENS Paris-Saclay, Agrégation in Biology, Master's in Immunology</p><p>I love science and poetry. I also enjoy photography, handball, drums and CS2.</p><p><u><a href=\"https://www.linkedin.com/in/baptiste-arnaud-4b7865177/\">Linkedin</a></u></p>",
+     "col": "1/2",
+     "row": "6/8"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/img_1671-YBgo8qV21ECXl6kZ.jpg",
+     "alt": "",
+     "href": null,
+     "col": "3/4",
+     "row": "3/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Niels Dutrievoz</h6><p><strong>Postdoctoral researcher in polar climate modelling at the SLF (Davos)</strong></p><p>Background: ENS Paris-Saclay, Master's in Climatology, PhD at the LSCE</p><p>Passionate about polar regions and science, I love making videos to explain science and tell stories. I also co-organised the Antarctica 2.0°C expedition. I love the mountains, cinema and fondue.</p><p class=\"links\"><a href=\"https://nielsdutrievoz.github.io\">Personal website</a> · <a href=\"https://www.linkedin.com/in/niels-dutrievoz/\">LinkedIn</a></p>",
+     "col": "3/4",
+     "row": "6/10"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/unnamed-m7V31ZD1Eetylex0.jpg",
+     "alt": "",
+     "href": null,
+     "col": "5/6",
+     "row": "3/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Arthur Gublin</h6><p><strong>Engineer doing a PhD in physics at the CEA</strong></p><p>Background: ENS Paris Saclay, Master's in Physics</p><p>I love hiking, mountaineering, caving and adventure in general. And of course I spend my time telling scientific anecdotes and calculating useless things.</p><p><u><a href=\"https://www.linkedin.com/in/arthur-gublin-909198119/?originalSubdomain=fr\">Linkedin</a></u></p>",
+     "col": "5/6",
+     "row": "7/9"
+    }
+   ]
+  },
+  {
+   "id": "zI40iK",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4>Follow us on social media</h4>",
+     "col": "1/4",
+     "row": "2/3"
+    },
+    {
+     "type": "social",
+     "col": "2/3",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>contact: <u><a href=\"mailto:ordresdegrandeur@gmail.com\">ordresdegrandeur@gmail.com</a></u></h6>",
+     "col": "1/4",
+     "row": "6/7"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Ordres de grandeur - vulgarisation scientifique par Arthur, Niels et Baptiste",
+  "url": "https://ordres-de-grandeur.com/a-propos",
+  "description": "Arthur Gublin, Niels Dutrievoz et Baptiste Arnaud : Nous sommes 3 doctorants qui créent des vidéos de vulgarisation scientifique sur les réseaux sociaux et nous avons fondé ensemble l'association Ordres de grandeur.",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png",
+  "inLanguage": "fr",
+  "keywords": [
+   "ordres de grandeur",
+   "association",
+   "vulgarisation"
+  ],
+  "@type": "WebPage"
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png"
+}

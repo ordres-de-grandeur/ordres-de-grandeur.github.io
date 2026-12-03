@@ -1,0 +1,159 @@
+{
+ "title": "How much does a black hole weigh? | Ordres de grandeur",
+ "en_title": "How much does a black hole weigh?",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zaR41B",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "Combien ça pèse un trou noir ? | PHYSIQUE | Mathis Gublin | 4/6/2024 | 8 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zziOJG",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/500597-m6LrblvWvKhrqeMD.JPG",
+     "alt": "",
+     "href": null,
+     "col": "11/12",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Mathis Gublin</h6>",
+     "col": "11/12",
+     "row": "3/5"
+    },
+    {
+     "type": "text",
+     "html": "<p>Engineering student</p>",
+     "col": "11/12",
+     "row": "4/6"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/black-hole-4092609_1280-Yyv2wZngj2c5eN8P.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/10",
+     "row": "1/9"
+    },
+    {
+     "type": "text",
+     "html": "<p>Black holes are celestial objects found all over the universe, and they puzzle scientists around the world. They are one of the greatest mysteries of the universe.</p><p>In this article, we will dive into the complex world of black holes to look at the notion of mass, uncovering other interesting features and concepts related to black holes along the way.</p><p>First of all, what is a black hole?</p><p>The definition of a black hole</p><p>How do we define black holes?</p><p>To answer this, we will talk about the escape velocity (or second cosmic velocity) of a <u>celestial body*</u>. This is the speed an object needs in order to escape the <u>gravitation*</u> of that body.</p><p>Let's take the example of a team of astronauts who want to explore space. Their first rocket is not very powerful and can only travel at 5 km/s. During the test, the rocket falls back to Earth and crashes. They try again with a rocket that can reach 7.9 km/s (the first cosmic velocity). This time, the rocket and its crew manage not to crash. However, they end up stuck in <u>orbit*</u> around the Earth. Disappointed at not being able to explore any further, they make one last attempt with a rocket that can reach 11.2 km/s (the second cosmic velocity, or escape velocity). This time, the rocket is able to head off freely into space. <u><a href=\"https://www.planetastronomy.com/presentations/vitesse-liberation.pdf\">[1]</a></u></p><p>In reality, the rocket needs an even higher speed, since it is slowed down by air friction.</p>",
+     "col": "2/10",
+     "row": "10/11"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/capture-20d-e2-80-99-c3-a9cran-202024-03-26-20-c3-a0-2016.16.03-Y4Lp7xgPrPI4jDq5.png",
+     "alt": "",
+     "href": null,
+     "col": "4/8",
+     "row": "12/13"
+    },
+    {
+     "type": "text",
+     "html": "<p>Looking more closely at the formula for escape velocity, we can see that the larger the mass/radius ratio (M/R), the higher the escape velocity. This speed therefore depends on the body the object is leaving from. For example, the escape velocity is 59.5 km/s for Jupiter and 617.5 km/s for the Sun. <u><a href=\"https://www.planetastronomy.com/presentations/vitesse-liberation.pdf\">[1]</a></u></p><p>What's more, it is interesting to note that this speed does not depend on the mass of the object trying to escape: an ocean liner and a golf ball need the same speed to escape into space.</p><p>This ties in with Galileo's experiment, carried out on the Moon in 1971 by astronaut David Scott: during the Apollo 15 mission, Scott filmed himself holding a feather and a hammer, which he dropped at the same time from the same height. And to everyone's surprise, both fell at the same speed. <u><a href=\"https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html\">[2]</a></u></p><p>So if we imagine a body with an M/R ratio so large that its theoretical escape velocity exceeds the speed of light (300,000 km/s), then it becomes completely impossible to escape from it, because nothing travels faster than light. Well, that is exactly what a black hole is: not even light can escape it, which is where its name comes from. This is why we can't really see a black hole.</p><p>Now that we know what it is, let's go a little further and ask: are they all the same? The answer is no.</p><h6>The different types of black holes</h6><p>But if there are different types of black holes, how do we tell them apart?</p><p>There are in fact two classifications that let us tell them apart: the no-hair theorem and a classification by mass.</p><ul><li><p>The no-hair theorem:</p></li></ul><p>The no-hair theorem states that a black hole is described by three parameters: its mass, its <u>electric charge*</u> and its rotation speed. <u><a href=\"https://books.google.fr/books/about/%C3%80_la_d%C3%A9couverte_de_l_Univers.html?id=qWFBDQAAQBAJ&amp;redir_esc=y\">[3]</a></u></p><p>This classification is purely theoretical and follows from Einstein's 1915 equation. The theorem is quite impressive, because it shows that three parameters are enough to describe one of the most mysterious things in the universe; even a pair of jeans takes more parameters to describe (size, cut, colour and fabric)</p><p>So there is a first classification based on these parameters:</p>",
+     "col": "2/10",
+     "row": "14/15"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/capture-daa-c-cran-2024-04-04-a-18.46.49-mnl5MqnvB6ie7XEx.png",
+     "alt": "",
+     "href": null,
+     "col": "3/9",
+     "row": "16/17"
+    },
+    {
+     "type": "text",
+     "html": "<p>However, of all these black holes, only Kerr black holes have been observed. Indeed, in almost every case, the electric charge of the black holes we have been able to observe is zero. <u><a href=\"https://books.google.fr/books/about/%C3%80_la_d%C3%A9couverte_de_l_Univers.html?id=qWFBDQAAQBAJ&amp;redir_esc=y\">[3]</a></u></p><p>And yet many of the black holes observed by astronomers are different from one another. So what sets them apart?</p><ul><li><p>Classification by mass:</p></li></ul><p>Astrophysicists answered this question by creating another classification that fits better with what we can observe in space. This classification is based on the mass of black holes.</p><ul><li><p>Stellar black holes, with a mass of a few times the mass of the Sun, that is, from 10^30 kg to 10^32 kg.</p></li><li><p>Supermassive black holes, 1 million to 10 billion times the mass of the Sun, that is, from 10^36 to 10^40 kg.</p></li><li><p>Intermediate black holes: in between the two. <u><a href=\"https://arxiv.org/abs/1106.3689#:~:text=Cygnus%20X%2D1%20is%20a,star%20in%20a%20tight%20orbit.\">[4]</a></u></p></li></ul><p>But you might ask: how do we observe a black hole? Because if you've been following closely, we can't see them.</p><p>Well, we infer it: we observe stars orbiting around an object that we can't see, and with a few calculations we can work out the mass of that object. That's when we find <strong>gigantic masses that can only correspond to black holes</strong>. <u><a href=\"https://books.google.fr/books/about/%C3%80_la_d%C3%A9couverte_de_l_Univers.html?id=qWFBDQAAQBAJ&amp;redir_esc=y\">[3]</a></u></p><p>Now other questions may come to mind, in particular about the origin of black holes. Why black holes? Where do they come from?</p><p>How black holes form</p><p>The formation of black holes is a complex phenomenon that is still debated. Indeed, the existence of some black holes has never been proven, even though they have been observed.</p><p>The formation of stellar and intermediate black holes is explained by the collapse of a star in on itself. When a star dies, that is, when it has no more gas to burn (like a fire in a fireplace), gravitation, which pulls inwards, becomes stronger than the <u>fusion pressure*</u>, which pushes outwards. The star then collapses in on itself and produces a huge explosion called a supernova. If the star's initial mass is large enough, a black hole forms.</p><p>Lighter stars do not collapse because a fundamental force at the core of the star prevents them from doing so.</p><p>Finally, the formation of supermassive black holes is not so simple. One might think that these black holes formed at the beginning of the universe and grew by <u>accretion*</u>, by \"eating\" matter. According to historians of the universe, it seems impossible that there was enough matter for black holes to grow so large. And yet we have observed very old supermassive black holes (dating from the early Universe). <u><a href=\"https://books.google.fr/books/about/Les_trous_noirs.html?id=SHqkGwAACAAJ&amp;redir_esc=y\">[5]</a></u></p><p>The merging of two small black holes to form a supermassive black hole is another hypothesis, but it has never been fully proven. <u><a href=\"https://books.google.fr/books/about/Les_trous_noirs.html?id=SHqkGwAACAAJ&amp;redir_esc=y\">[5]</a></u></p><p>Event horizon, Schwarzschild radius, accretion disk: what's the difference?</p><p>These terms are often used when talking about black holes. But what do they actually mean?</p><p>The event horizon</p><p>The event horizon is the theoretical boundary beyond which nothing can escape from the black hole. It is fixed for a given black hole: outside the horizon you can, in theory, still get away from the black hole, but between the centre of the black hole and the horizon, it's game over, there's no way out. However, the black hole itself (its matter) is smaller, highly concentrated and very dense towards its centre.</p><p>The Schwarzschild radius</p><p>The Schwarzschild radius is the hypothetical radius a celestial body would need to have in order to become a black hole.</p><p>For example, since escape velocity depends on the ratio between mass and radius, we can have some fun calculating the radius the Earth would need to have to become a black hole while keeping its current mass. Doing the calculation, we find 8.9 mm, the size of a sugar cube!</p><p>The accretion disk</p><p>A black hole's accretion disk is the disk formed by matter that is in the process of being swallowed by the black hole. It is the same phenomenon as when you drain a bathtub full of water: a whirlpool forms as the water falls into the plughole.</p>",
+     "col": "2/10",
+     "row": "18/19"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/whirlpool-883755_1280-Y4Lp7xVxNkc59pel.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/5",
+     "row": "20/21"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/arriere-plan-galaxie-style-fantastique-YrDXxql4ROiw7KJ4.jpg",
+     "alt": "",
+     "href": null,
+     "col": "6/10",
+     "row": "20/22"
+    },
+    {
+     "type": "text",
+     "html": "<p>The orders of magnitude to remember are: </p><ul><li><p>The speed needed to leave the Earth and no longer be pulled back by it is 11.2 km/s, or 40,320 km/h, whether for a rocket, a bird or the <em>Eiffel Tower</em></p></li><li><p>The mass of a black hole ranges from 10^<strong>30</strong> kg to 10^<strong>40</strong> kg</p></li><li><p>To become a black hole while keeping its mass, the Earth would have to be a sphere with a radius of 8.9 mm</p></li></ul><p><u>Glossary</u>:</p><p><u>Celestial body</u>: any object in the Universe, also called a celestial object.</p><p><u>Gravitation</u>: fundamental interaction referring to the mutual attraction between two bodies that have mass.</p><p><u>Orbit</u>: path followed by an object revolving around another object because of gravitation.</p><p><u>Electric charge</u>: fundamental property of all particles; depending on its sign, particles repel or attract each other.</p><p><u>Fusion pressure</u>: very powerful force at the core of a star, created by the energy of the reaction between atomic nuclei.</p><p><u>Accretion</u>: formation and growth of an object through the addition of matter.</p><p><u>Sources</u>:</p><p><u><a href=\"https://www.planetastronomy.com/presentations/vitesse-liberation.pdf\">[1]</a></u> Jean-Pierre Martin, <em>L’astro.. mais c’est très simple</em> </p><p>https://www.planetastronomy.com/presentations/vitesse-liberation.pdf</p><p><u><a href=\"https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html\">[2]</a></u> https://nssdc.gsfc.nasa.gov/planetary/lunar/apollo_15_feather_drop.html</p><p><u><a href=\"https://books.google.fr/books/about/%C3%80_la_d%C3%A9couverte_de_l_Univers.html?id=qWFBDQAAQBAJ&amp;redir_esc=y\">[3]</a></u> Neil F.Comins, <em>À la découverte de l’univers</em> <em>Introduction à l’astronomie et à l’astrophysique</em>, Deboeck, 2016, p 374-375-376</p><p><u><a href=\"https://arxiv.org/abs/1106.3689#:~:text=Cygnus%20X%2D1%20is%20a,star%20in%20a%20tight%20orbit.\">[4]</a></u><u><a href=\"https://arxiv.org/abs/1106.3689#:~:text=Cygnus%20X%2D1%20is%20a,star%20in%20a%20tight%20orbit.\"> </a></u>J.A. Orosz, <em>The Mass of the Black Hole in Cygnus X-1</em>, Arxiv 2011</p><p><u><a href=\"https://www.asc-csa.gc.ca/fra/astronomie/fiches-information/trous-noirs.asp#\">https://www.asc-csa.gc.ca/fra/astronomie/fiches-information/trous-noirs.asp#</a></u></p><p><u><a href=\"https://books.google.fr/books/about/Les_trous_noirs.html?id=SHqkGwAACAAJ&amp;redir_esc=y\">[5]</a></u> Luminet Jean-Pierre, <em>Les trous noirs</em>, Belfond, 1987</p>",
+     "col": "2/10",
+     "row": "23/24"
+    },
+    {
+     "type": "button",
+     "text": "Support ODG",
+     "href": "https://fr.tipeee.com/ordres-de-grandeur",
+     "col": "11/12",
+     "row": "7/8"
+    },
+    {
+     "type": "text",
+     "html": "<h3>Our latest articles</h3>",
+     "col": "2/7",
+     "row": "25/26"
+    }
+   ]
+  },
+  {
+   "id": "zvQv2N",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden"
+   ],
+   "items": [],
+   "raw_text": "1 | 2 | 3 | 4 | 9",
+   "links": [],
+   "imgs": []
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Combien ça pèse un trou noir ?",
+  "url": "https://ordres-de-grandeur.com/combien-ca-pese-un-trou-noir-",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/black-hole-4092609_1280-Yyv2wZngj2c5eN8P.jpg",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-04-06T00:00:00.000Z",
+  "dateModified": "2024-04-06T00:00:00.000Z",
+  "timeRequired": "PT8M",
+  "articleSection": [
+   "physique"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/black-hole-4092609_1280-Yyv2wZngj2c5eN8P.jpg"
+}

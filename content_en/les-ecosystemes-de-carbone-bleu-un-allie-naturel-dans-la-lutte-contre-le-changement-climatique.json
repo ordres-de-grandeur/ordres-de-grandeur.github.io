@@ -1,0 +1,105 @@
+{
+ "title": "Blue carbon ecosystems: a natural ally in the fight against climate change | Ordres de grandeur",
+ "en_title": "Blue carbon ecosystems: a natural ally in the fight against climate change",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zrc7X7",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "Les écosystèmes de carbone bleu : un allié naturel dans la lutte contre le changement climatique | BIODIVERSITÉ | CLIMAT | ENVIRONNEMENT | Antoine Le Vilain | 12/9/2023 | 6 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "z2GmHn",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/screenshot-2023-11-27-at-15.21.59-mk3yw2jg1ZSvBebv.png",
+     "alt": "",
+     "href": null,
+     "col": "2/3",
+     "row": "1/2"
+    },
+    {
+     "type": "text",
+     "html": "<p>When we talk about fighting climate change and carbon sequestration, that is, storing carbon over the long term outside the atmosphere, we very often think of forests, as shown by the media coverage of their destruction. Yet there is another type of <strong><u>ecosystem</u></strong>*, less well known but just as crucial and just as threatened: blue carbon ecosystems. These <strong>coastal marine ecosystems</strong>, namely <strong>mangroves</strong>, <strong>salt marshes</strong> and <strong>seagrass meadows</strong>, are true champions of carbon storage, often outperforming forests at it. Despite their vital importance, they remain underestimated and receive very little media attention.</p><h6>A new perspective on carbon: green and blue</h6><p>The concept of \"<strong>blue carbon</strong>\" was first introduced in 2009 in a <strong>report by the UN Environment Programme </strong>with the aim of highlighting the significant role played by these coastal ecosystems, in addition to forests, in storing carbon <u><a href=\"https://wedocs.unep.org/handle/20.500.11822/7772;jsessionid=2F9375CB4C3BA03A43D02228F0E4096A\">[1]</a></u>. The carbon stored by forests is described as \"<strong>green</strong>\". By extension, the term \"blue carbon\" can now refer more broadly to <strong>all the carbon stored by marine ecosystems</strong>. The orders of magnitude and facts presented throughout this article are limited to the strict definition of \"blue carbon\", that is, the carbon stored in mangroves, salt marshes and seagrass meadows. The figures are even more impressive when you consider the ocean as a whole!</p><h6>Blue carbon ecosystems provide many ecosystem services around the world</h6><p>Blue carbon ecosystems are found <strong>along coastlines all over the world</strong>. In particular, seagrass meadows grow from cold polar waters to the tropics, mangroves are confined to tropical and subtropical areas, while salt marshes are found mainly in temperate regions.</p><p>As well as being major carbon stores, blue carbon ecosystems provide many other <strong><u>ecosystem services</u></strong>*, and so affect the livelihoods of millions of people <u><a href=\"https://www.nature.com/articles/s43017-021-00224-1\">[2]</a></u>. These coastal marine ecosystems are home to a multitude of species of animals, plants and microorganisms. This rich <strong>biodiversity</strong> is not only valuable in itself, but also supports <strong>fishing</strong> and <strong>tourism</strong>. They also act as a <strong>natural barrier</strong> that limits the effects of storms, flooding, erosion and sea level rise.<br/></p>",
+     "col": "2/3",
+     "row": "3/4"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/screenshot-2023-11-27-at-16.00.39-d953GWK8n0UKDEpb.png",
+     "alt": "",
+     "href": null,
+     "col": "2/3",
+     "row": "5/6"
+    },
+    {
+     "type": "text",
+     "html": "<p>Global distribution of mangroves (\"Mangroves\"), salt marshes (\"Salt Marsh\") and seagrass meadows (\"Seagrass\"). These ecosystems are found along coastlines. Source: Pendleton et al. 2021.</p>",
+     "col": "2/3",
+     "row": "6/7"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Colossal carbon sinks: the weight of blue carbon ecosystems</h6><p>Globally, blue carbon ecosystems bury every year an amount of carbon in their marine <strong><u>sediments</u></strong>* (which play a role comparable to forest soils) similar to the amount forests bury in their <strong><u>soils</u></strong>*, even though their area is less than 3% of that of forests. What's more, they cover only <strong>0.2% of the ocean surface</strong>, yet account for <strong>more than 50% of the carbon buried in marine sediments</strong> <u><a href=\"https://www.nature.com/articles/nclimate1970\">[3]</a></u>.</p><p>In fact, much of the carbon stored in forests is found in plant tissue (<u><a href=\"https://www.instagram.com/p/Cmo6XhIvyJO/\">see our video on this topic</a></u>) and  will therefore be released back into the atmosphere when the trees die, whereas in mangroves, salt marshes and seagrass meadows, solid carbon is mostly <strong>buried in the sediments for hundreds or even thousands of years</strong>.</p><p>These large amounts of stored carbon are explained by the <strong>high productivity</strong> of these ecosystems, that is, their exceptional ability to absorb CO2 from the atmosphere and convert it into <strong><u>biomass</u></strong>*. These ecosystems also <strong>trap carbon particles suspended in the water</strong>, which, thanks to their position at the land-ocean interface, allows them to accumulate carbon produced in other ecosystems. All this carbon is then buried in the sediments under conditions that limit its breakdown and therefore, <em>in fine</em>, its release into the atmosphere as CO2 <u><a href=\"https://www.nature.com/articles/s43017-021-00224-1\">[2]</a></u>.</p>",
+     "col": "2/3",
+     "row": "8/9"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/screenshot-2023-11-27-at-16.05.41-YBg8GL98WGUxM5za.png",
+     "alt": "",
+     "href": null,
+     "col": "2/3",
+     "row": "10/11"
+    },
+    {
+     "type": "text",
+     "html": "<p>Blue carbon ecosystems sit at the land-ocean interface, which partly explains their strong ability to store carbon. Carbon (in blue) coming from upstream land ecosystems, such as forests, gets trapped downstream by salt marshes (\"Tidal marshes\"), mangroves (\"Mangroves\") or seagrass meadows (\"Seagrass\"). Once trapped, the carbon is buried in the sediments and protected for hundreds or even thousands of years. Source: Macreadie et al. 2021.</p>",
+     "col": "2/3",
+     "row": "11/12"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Blue carbon ecosystems are declining all over the world</h6><p>Unfortunately, blue carbon ecosystems have been <strong>disappearing rapidly</strong> around the world for centuries because of <strong><u>human activities</u></strong>*. The main drivers of this decline are changes in land and sea use (mainly for agriculture and aquaculture), pollution, invasive species and climate change. These are estimated to have caused the loss<strong> </strong>of<strong> 25 to 50% of the area covered by these ecosystems</strong>. This decline is continuing today at a breakneck pace, with losses estimated at 0.5 - 3% of the total area per year. At this rate, 30 to 40% of salt marshes and seagrass meadows and nearly 100% of mangroves could disappear over the next 100 years <u><a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0043542\">[4]</a></u>. Despite these alarming facts, <strong>only 1.5% of blue carbon ecosystems were included in marine protected areas in 2018</strong> <u><a href=\"https://www.nature.com/articles/nclimate1970\">[2]</a></u>.</p><h6>Blue carbon ecosystems are a natural lever for action against climate change</h6><p>Based on the current rate of decline of blue carbon ecosystems, the CO2 fluxes associated with their degradation and the area potentially available for restoring them, it has been estimated that <strong>protecting</strong> existing ecosystems and <strong>restoring</strong> them on a large scale could allow us to avoid the equivalent of <strong>3% of global annual greenhouse gas emissions by 2030</strong> <u><a href=\"https://www.nature.com/articles/nclimate1970\">[2]</a></u>, roughly the global emissions of air transport.</p><p>Blue carbon ecosystems could therefore be a <strong>natural lever for action</strong> against climate change, on top of providing many other ecosystem services. The figures on their decline are alarming: the disappearance of these marine ecosystems would not only be a loss for biodiversity, but also a heavy blow to reaching our climate goals.</p><p><strong>The order of magnitude to remember is that protecting existing blue carbon ecosystems, and restoring them on a large scale, could allow us to avoid the equivalent of 3% of global annual greenhouse gas emissions by 2030, roughly the global emissions of air transport. Despite this, because of human activities, 30 to 40% of salt marshes and seagrass meadows and nearly 100% of mangroves could disappear over the next 100 years.</strong></p><p><em>Antoine, PhD student specialising in blue carbon dynamics in seagrass ecosystems</em></p><p><u>Glossary</u>:</p><p><strong><u>Human (anthropogenic) activities</u></strong>: Human actions and interventions that have an impact on the natural environment.</p><p><strong><u>Biomass</u></strong>: Organic matter that comes from living things. Put simply, it is anything that was alive or was part of a living thing.</p><p><strong><u>Ecosystem</u></strong>: All the living things in an environment that interact with each other and with that environment.</p><p><strong><u>Ecosystem services</u></strong>: All the services that ecosystems provide to society, such as pollination.</p><p><strong><u>Soils/Sediments</u></strong>: The substrate of forests is soil, whereas for blue carbon ecosystems it is sediments, the layers of particles at the bottom of the water, that serve as their base.</p><p><u>Sources:</u></p><p><u><a href=\"https://wedocs.unep.org/handle/20.500.11822/7772;jsessionid=2F9375CB4C3BA03A43D02228F0E4096A\">[1]</a></u> Nellemann C., et al. (eds) Blue Carbon. A Rapid Response Assessment. United Nations Environment Programme (GRID-Arendal, 2009).</p><p><u><a href=\"https://www.nature.com/articles/nclimate1970\">[2]</a></u> Macreadie, P. I. et al. Blue carbon as a natural climate solution. Nat Rev Earth Environ 2, 826-839 (2021).</p><p><u><a href=\"https://www.nature.com/articles/nclimate1970\">[3]</a></u> Duarte, C. M., Losada, I. J., Hendriks, I. E., Mazarrasa, I. &amp; Marbà, N. The role of coastal plant communities for climate change mitigation and adaptation. Nature Clim Change 3, 961-968 (2013).</p><p><u><a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0043542\">[4]</a></u> Pendleton, L. et al. Estimating Global “Blue Carbon” Emissions from Conversion and Degradation of Vegetated Coastal Ecosystems. PLoS ONE 7, e43542 (2012).</p>",
+     "col": "2/3",
+     "row": "13/14"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Les écosystèmes de carbone bleu : un allié naturel dans la lutte contre le changement climatique",
+  "url": "https://ordres-de-grandeur.com/les-ecosystemes-de-carbone-bleu-un-allie-naturel-dans-la-lutte-contre-le-changement-climatique",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/screenshot-2023-11-27-at-15.21.59-AoP6wDzr66f8vEzL.png",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2023-12-09T16:06:06.732Z",
+  "dateModified": "2023-12-09T16:06:06.732Z",
+  "timeRequired": "PT6M",
+  "articleSection": [
+   "biodiversité",
+   "climat",
+   "environnement"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/screenshot-2023-11-27-at-15.21.59-AoP6wDzr66f8vEzL.png"
+}

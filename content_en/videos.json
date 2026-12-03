@@ -1,0 +1,98 @@
+{
+ "title": "Ordres de grandeur - popular science videos | Ordres de grandeur",
+ "description": "Discover short science videos about the orders of magnitude of the world around us with Arthur Gublin, Baptiste Arnaud and Niels Dutrievoz.  Physics, climate, biology, ... there is something for every interest.",
+ "blocks": [
+  {
+   "id": "zAMVub",
+   "cls": [
+    "block",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h1>Our videos</h1>",
+     "col": "1/2",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<p>Welcome to the space dedicated to our videos. With a single click, you will be taken to our Instagram page, where you can explore our captivating reels. Whether you are a science enthusiast or simply curious, our videos are here to enlighten, inspire and spark your curiosity. So don't hesitate: click and let yourself be guided through the magic of orders of magnitude!</p>",
+     "col": "1/3",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h4>Follow us on social media</h4>",
+     "col": "1/3",
+     "row": "6/7"
+    }
+   ]
+  },
+  {
+   "id": "zegqHd",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "other",
+     "comp": "instagram-feed layout-element__component layout-element__component--GridInstagramFeed",
+     "text": "",
+     "links": [],
+     "imgs": [],
+     "col": "1/2",
+     "row": "1/3"
+    },
+    {
+     "type": "text",
+     "html": "<h4>Follow us on social media</h4>",
+     "col": "1/2",
+     "row": "1/2"
+    }
+   ],
+   "background": ""
+  },
+  {
+   "id": "z8TG50",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4>Follow us on social media</h4>",
+     "col": "1/4",
+     "row": "2/3"
+    },
+    {
+     "type": "social",
+     "col": "2/3",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>contact: <u><a href=\"mailto:ordresdegrandeur@gmail.com\">ordresdegrandeur@gmail.com</a></u></h6>",
+     "col": "1/4",
+     "row": "6/7"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Ordres de grandeur - vidéos de vulgarisation scientifique",
+  "url": "https://ordres-de-grandeur.com/videos",
+  "description": "Découvrez des vidéos courtes scientifique sur les ordres de grandeur du monde qui nous entoure avec Arthur Gublin, Baptiste Arnaud et Niels Dutrievoz.  Physique, climat, biologie, ... il y en a pour toutes les affinités.",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png",
+  "inLanguage": "fr",
+  "keywords": [
+   "réseaux sociaux",
+   "ordres de grandeur",
+   "vidéos"
+  ],
+  "@type": "WebPage"
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png"
+}

@@ -1,0 +1,130 @@
+{
+ "title": "When Nature Plays with Lego: DNA | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "znB-wN",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "Quand la Nature joue aux Lego: l'ADN | SANTÉ | BIODIVERSITÉ | Elliot Lopez | 2/25/2024 | 11 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "z1bBaX",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://images.unsplash.com/photo-1681911046053-1d2fdce39ea0?auto=format&fit=crop&w=812&h=457",
+     "alt": "a close up of a structure with a blue background",
+     "href": null,
+     "col": "2/9",
+     "row": "1/2"
+    },
+    {
+     "type": "text",
+     "html": "<p>Everyone has heard of it, but do we really know the secrets of DNA, this molecule so essential to life and present in every living thing, plants and animals alike? What makes this molecule so special, when was it discovered, and how has it changed our understanding of our species and our bodies?</p><h6>A decisive and controversial discovery</h6><p>The DNA molecule was discovered in the 19th century by a young Swiss scientist named Friedrich Miescher [<u><a href=\"https://www.sciencedirect.com/science/article/pii/S0012160604008231?via%3Dihub\">1</a></u>]. While studying the inside of certain cells he was working on, he noticed a molecule with surprising properties that did not resemble other <strong><u>proteins*</u></strong>. By trying to recover only the nuclei of the cells, he managed in 1869 to isolate a substance he called \"nuclein\". His work has since been recognized as foundational for the field, and this substance was later renamed DNA, for DeoxyriboNucleic Acid. Other scientists then helped to better understand the composition of this molecule by identifying different parts that repeated themselves. Later, researchers showed that this molecule was responsible for <strong><u>heredity*</u></strong>, and that it was located in a very specific part of the cell, the nucleus, where it was protected.</p><p>This progress led to a major breakthrough in <strong>1953</strong>, the date now considered to be that of the discovery of DNA, when <strong>Francis Crick and James Watson</strong> revealed the double helix structure of DNA in a landmark article published in the prestigious journal <em>Nature </em>[<u><a href=\"https://www.nature.com/articles/171737a0\">2</a></u>]. In this article, they describe the geometry of the DNA molecule and officially mention the double helix shape. This discovery, however, caused a great deal of controversy, since the duo was accused of having used the work carried out by Rosalind Franklin and her student, Raymond Gosling [<u><a href=\"https://www-nature-com.proxy.insermbiblio.inist.fr/articles/172156a0#article-info\">3</a></u>]. The reality is probably more nuanced. While Crick and Watson were working on the theory of this miracle molecule, the chemists Franklin and Gosling were studying the molecule and its shape in space using a technique called <strong><u>X-ray diffraction*</u></strong>, which consists of bombarding a structure with X-rays and studying how they bounce off to deduce information about the shape of the structure being studied. In 1951, they took a photograph of the molecule that has since become famous.</p>",
+     "col": "2/9",
+     "row": "3/5"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/photograph-51-ALpbPEOZDghVbrnn.jpg",
+     "alt": "",
+     "href": null,
+     "col": "5/6",
+     "row": "4/6"
+    },
+    {
+     "type": "text",
+     "html": "<p><em>Photograph 51 is the image taken by Raymond Gosling in 1951 using the X-ray diffraction technique. It shows a characteristic cross pattern that scientists know how to recognize and that points to a double helix structure. It is considered to be at the origin of the discovery of DNA as we know it today.</em></p>",
+     "col": "2/9",
+     "row": "7/8"
+    },
+    {
+     "type": "text",
+     "html": "<p>Watson and Crick are suspected of having repeatedly gained access to information about Franklin's work, through informal discussions with colleagues from Cambridge or elsewhere, and through Gosling, when he started working with Watson [<u><a href=\"https://www.nature.com/articles/d41586-023-01313-5\">4</a></u>]. However, although they only hint at it in their original 1953 article, they mention it clearly in the following articles. Moreover, they were the first to conclude that DNA has a double helix structure, something Franklin had probably rejected until then, using the same data. Today, it is therefore rather considered that <strong>Franklin was a contributor to this discovery, on an equal footing with Watson, Crick, and Wilkins</strong>, who led the research in the same laboratory. Watson and Crick's main fault would rather be that they used data produced by Franklin to validate their theory without informing her and without asking for her consent. Furthermore, they remained vague in their acknowledgements after receiving their <strong>Nobel Prize in 1962 together with Wilkins</strong>. The awarding of this prize continued to fuel the controversy by rewarding only Watson, Crick and Wilkins, since it is only given to living scientists and Franklin died of ovarian cancer in 1958.</p><p>A double helix chemical structure</p><p>DNA. Inside this complex molecule, several components can be identified: the outer backbone of the molecule, which protects it, is made of sugars called \"deoxyribose\", and of phosphate groups, a mineral essential to life that carries electrical charges inside the human body. The inside of the molecule contains <strong>\"nitrogenous bases\". These are the most important parts, since their sequence</strong> makes it possible to store genetic information, a bit like the strings of 0s and 1s in computers. There are four of them, called \"adenine\", \"cytosine\", \"guanine\" and \"thymine\", or A, C, G, and T for short. They work in pairs, meaning that adenine (in orange) always binds to thymine (in green). Cytosine (in blue), on the other hand, always pairs with guanine (in yellow). These pairs form the rungs of the double helix, which can be assembled and taken apart reversibly, like Lego bricks. When DNA is in its double helix form, it is protected so that the sequence of nitrogenous bases is not damaged by an outside attack (viruses, sunlight...), but DNA can easily separate into two strands so that the sequence can be read.</p>",
+     "col": "2/9",
+     "row": "9/11"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/scha-c-ma-dna-YbNyJoZl4EIgQQ3W.png",
+     "alt": "",
+     "href": null,
+     "col": "3/8",
+     "row": "10/12"
+    },
+    {
+     "type": "text",
+     "html": "<p><em>DNA is the largest known molecule in the human body, made up of a chain of nitrogenous bases. These nitrogenous bases form the rungs of the double helix, and are protected by an outer backbone of sugars linked by phosphates. With only four nitrogenous bases, the DNA of all living things can be built. Based on reference [</em><em><u><a href=\"https://www.theses.fr/2014PA112028\">5</a></u></em><em>].</em></p>",
+     "col": "2/9",
+     "row": "13/14"
+    },
+    {
+     "type": "text",
+     "html": "<h6>DNA as the basic building block for writing genes</h6><p>DNA is present inside all our cells, and more precisely in their nucleus. There, the molecule is protected, and it will never leave. Yet the cell still needs to be able to use its DNA. DNA works like a gigantic library, gathering all the knowledge and skills that the cells of our body need to acquire. In total, if the DNA molecule were fully unfolded, it is estimated that it would measure nearly 2 meters for a single cell, and if we put together all the DNA from all the cells in our body, we get nearly 70 billion kilometers, or <strong>about 450 times the Earth-Sun distance</strong>. But each cell only needs a few books from this library. The hundreds of different kinds of cells in our body all have the same DNA, but each of them only uses part of it. So cells send proteins, the workers of our body, to read the DNA for them. Even better, these workers rewrite part of the library as RNA, a lighter, condensed version of DNA that only contains the information useful to the cell in question. This RNA is able to leave the nucleus and bring the information into the <strong><u>cytoplasm*</u> </strong>of the cell, that is, outside the nucleus. There, the cell can finally read the RNA sequence, which it will use as a manual to build... proteins. All kinds of proteins that will help cells move, produce resources or substances, consume energy, in short, all the processes that govern the life of a cell,</p><p>The chain of events that leads from DNA to RNA inside the nucleus is called <strong><u>transcription*</u></strong>. In reality, this very complex process involves a huge number of proteins: some are in charge of separating the two helices of DNA, the two \"strands\", so that others can read the sequence of bases. Other proteins then copy this sequence to form a strand of RNA. And in fact, <strong>not all of the DNA is useful.</strong> Or rather, we do not know exactly what all of the DNA is for. It has been observed that the long DNA sequence in our body can be represented as a series of useful sequences, called genes, and intermediate sequences. Genes allow cells to do everything they need to do, and in particular they determine most of our physical characteristics. For example, the gene that determines the color of your skin, of your eyes, or even the tone of your voice. In total, it is estimated that <strong>the human DNA molecule contains about 20,000 useful genes</strong>. For each gene, there is a multitude of variants, which appeared over time and now coexist. This is why there is variability between humans, for example different hair colors, being able to digest milk or not, or blood groups. But <strong>this variability represents only 0.1%</strong> of all our genes, the rest being completely identical in all humans, which gives us two arms, a face, the ability to speak...</p><p>Proteins copy the parts of the DNA that are useful to the cell and transcribe them into RNA, which leaves the cell and is then read by other proteins that use it to build further proteins. This step is called <strong><u>translation*</u></strong>. In this way, the cell carries out its life cycle, replaces damaged proteins, or produces more substances, such as melanin in skin cells for example.</p>",
+     "col": "2/9",
+     "row": "14/16"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/artboard-1-4x-YKbNl5aMrzTv6W6D.png",
+     "alt": "",
+     "href": null,
+     "col": "4/7",
+     "row": "15/18"
+    },
+    {
+     "type": "text",
+     "html": "<p><em>In a cell (light blue), DNA is stored in the nucleus (dark blue), which protects the molecule from outside attacks. To access it, the cell first converts DNA into RNA in the nucleus: this is transcription. RNA is smaller because it only contains the useful information, and it consists of a single strand. This RNA then leaves the nucleus, where it in turn will be transformed. The cell's proteins read it like an instruction manual to build lots of new proteins with various functions. This step is called translation. During each of these two steps, if a reading or copying error occurs, error-removal mechanisms exist that allow the cell to avoid problems. </em></p>",
+     "col": "2/9",
+     "row": "17/19"
+    },
+    {
+     "type": "text",
+     "html": "<h6>What is a mutation?</h6><p>During the process of copying DNA, no copying error must be made, or the meaning of what the proteins copy could be greatly altered. Thanks to the expertise of the proteins in charge, this error rate is only about 1 in every 10,000 copies. That may seem small, but in reality it is huge. Every second, a multitude of cells in our body are copying their DNA. So the body has deployed error-removal mechanisms. An error in copying is what we call a genetic mutation. Most of the time, the body eliminates it without us even knowing. But sometimes the error remains. In that case, the RNA leaving the nucleus will be imperfect, and may be eliminated. If it also goes unnoticed, it will be used to build proteins, but it will provide an incomplete instruction manual, and the proteins will probably be unable to perform their function and will eventually be eliminated. Thanks to all these defense mechanisms, the number of errors not handled by the body drops to about 1 in every hundred billion copies.</p><p>Every now and then, the incorrectly produced protein will still be able to perform its function, but in a different way. Either it will do it less well, as is the case for example with a mutation that affects the shape of the red blood cells that carry oxygen in your blood: this mutation causes a well-known disease, sickle cell disease, in which patients have problems supplying their blood with oxygen. In other, less dramatic cases, the protein does not have an essential function, and so a small variation appears, for example a change in eye color. The person carrying this \"copying error\", this mutation, can then pass it on to their children, and so a new eye color has appeared!</p>",
+     "col": "2/9",
+     "row": "19/20"
+    },
+    {
+     "type": "text",
+     "html": "<p>The orders of magnitude to remember are: </p><ul><li><p>Only 4 different molecules are used to write the DNA of all living things.</p></li><li><p>Unfolded, the DNA contained in a human cell measures about 2 meters, and all the DNA in our body is as long as 450 Earth-Sun trips.</p></li><li><p>The DNA in our cells codes for about 20,000 genes, only 0.1% of which vary from one person to another.</p></li><li><p>A mutation occurs with a probability of 1 in 10,000 each time DNA is copied in our cells.</p></li></ul><p><em>Elliot, PhD student at the chemistry-biology interface</em></p><p><u>Glossary</u>:</p><p><u>Protein:</u> Molecule present in all living things. Made of amino acids chained together as a polymer, it has a very specific function within the cell.</p><p><u>Heredity:</u> Within a species, the transmission of characteristics from one generation to the next. It can involve physical traits, for example, and is associated with the genes present in our DNA, in our cells.</p><p><u>X-ray diffraction:</u> Crystallography technique that provides information about a chemical species by bombarding it with X-rays and observing the pattern produced on a screen by their reflection. Depending on the atoms contained in the chemical species, the pattern obtained will be different, and the chemical structure of the molecule can be worked out.</p><p><u>Cytoplasm:</u> Liquid present in the cell outside the nucleus, in which the nucleus is immersed, along with a multitude of other components and proteins present in the cell.</p><p><u>Transcription:</u> Step in which a strand of RNA is created from the reading of DNA by proteins in the nucleus.</p><p><u>Translation </u>: Step in which proteins are created from the RNA that has left the cell nucleus.</p><p><u>Sources:</u></p><p>[1]  Dahm, R. Friedrich Miescher and the discovery of DNA. <em>Developmental Biol.</em> 278(2) 274-288 (<strong>2005</strong>) <a href=\"https://doi.org/10.1016/j.ydbio.2004.11.028\">https://doi.org/10.1016/j.ydbio.2004.11.028</a>.</p><p>[2] Watson, J. &amp; Crick, F. Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid. <em>Nature</em> 171, 737-738 (<strong>1953</strong>). <u><a href=\"https://doi.org/10.1038/171737a0\">https://doi.org/10.1038/171737a0</a></u></p><p>[3] Franklin, R. &amp; Gosling, R. Evidence for 2-Chain Helix in Crystalline Structure of Sodium Deoxyribonucleate. <em>Nature</em> 172, 156-157 (<strong>1953</strong>). <u><a href=\"https://doi-org.proxy.insermbiblio.inist.fr/10.1038/172156a0\">https://doi-org.proxy.insermbiblio.inist.fr/10.1038/172156a0</a></u></p><p>[4] Cobb, M. &amp; Comfort, N. What Watson and Crick really took from Franklin. <em>Nature </em>616, 657-660 (<strong>2023</strong>). doi: 10.1038/d41586-023-01313-5.</p><p>[5] Douat, C. Etude d’un micro-jet de plasma à pression atmosphérique. Thèse de doctorat scientifique (<strong>2014</strong>) https://www.theses.fr/2014PA112028</p>",
+     "col": "2/9",
+     "row": "21/22"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Quand la Nature joue aux Lego: l'ADN",
+  "url": "https://ordres-de-grandeur.com/quand-la-nature-joue-aux-lego-ladn",
+  "image": "https://images.unsplash.com/photo-1681911046053-1d2fdce39ea0?auto=jpeg&fit=crop&w=1200&h=630",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-02-25T00:00:00.000Z",
+  "dateModified": "2024-02-25T00:00:00.000Z",
+  "timeRequired": "PT11M",
+  "articleSection": [
+   "santé",
+   "biodiversité"
+  ]
+ },
+ "og_image": "https://images.unsplash.com/photo-1681911046053-1d2fdce39ea0?auto=jpeg&fit=crop&w=1200&h=630",
+ "en_title": "When nature plays with Lego: DNA"
+}

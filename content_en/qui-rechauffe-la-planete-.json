@@ -1,0 +1,118 @@
+{
+ "title": "Who is warming the planet? | Ordres de grandeur",
+ "en_title": "Who is warming the planet?",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zAROmx",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "Qui réchauffe la planète ? | CLIMAT | ÉCONOMIE | ENVIRONNEMENT | SOCIOLOGIE | Charlotte Janson | 10/7/2023 | 5 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zLhl36",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://images.unsplash.com/photo-1534184436842-911d14a8b7e1?auto=format&fit=crop&w=812&h=344",
+     "alt": "green leaf tree under cloudy sky",
+     "href": null,
+     "col": "3/4",
+     "row": "1/2"
+    },
+    {
+     "type": "text",
+     "html": "<p>Human activities are artificially speeding up global warming. But are we all equally responsible for it?</p><h6>Which countries emit the most?</h6><p>Whenever we produce goods, travel or heat our homes, for example, we contribute to polluting the planet. These activities release carbon dioxide (CO2) and many other greenhouse gases. The unit \"CO2 equivalent (CO2eq or CO2e)\" gives us a common unit for all these gases, taking into account their different effects. It also makes it possible to compare countries with one another!</p><p>China, which emits about <strong>31% of global CO2e</strong>, is by far the largest emitter on the planet. However, it is important to put this figure in perspective: China is the second most populous country in the world, and a large share of its emissions comes from exports, that is, from other countries consuming Chinese products, the famous \"made in China\". </p><p>The carbon footprint is therefore a useful indicator, since it measures each country's emissions while taking <strong>imports and exports</strong> into account. In 2019, China's carbon footprint was 8 tonnes of CO2e per person, compared with 10 in Europe, 21 in the United States, but also just 1 tonne in Ethiopia or Haiti. The global average is about 6.6 tonnes. For a world at +1.5°C, we would need to be at 1 tonne on average by 2050, and 3 tonnes for a world at +2°C <u><a href=\"https://wir2022.wid.world/\">[1]</a></u>. Following the 2015 Paris Agreement and the IPCC reports, <strong>the target that has been adopted is 2 tonnes per person by 2050</strong>. We are therefore very far off the mark, including in France, where we emit 5 times too much per person per year.</p><p>Here are the average carbon footprints per person by world region: </p>",
+     "col": "2/5",
+     "row": "3/4"
+    }
+   ]
+  },
+  {
+   "id": "zdVwwS",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/carte-empreinte-a-c-cologique-AE02DgXpq4uPqR52.jpeg",
+     "alt": "",
+     "href": null,
+     "col": "5/6",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<p>How can we explain such differences in emissions between regions of the world?<strong> There is a direct relationship between carbon footprint and a country's level of wealth</strong>, as measured by GDP. For example, Qatar has the highest GDP per capita in the world, and it is also the country that emits the most per person. However, we also need to look at what happens within countries, because inequalities between people in the same country are growing, while inequalities between countries are shrinking <u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=W71CXSbh918C&amp;oi=fnd&amp;pg=PT12&amp;dq=bourguignon+mondialisation+in%C3%A9galit%C3%A9s&amp;ots=yZMydz5o3m&amp;sig=3kbe-HghU7x0QGF0_IOF8zhj6iA#v=onepage&amp;q=bourguignon%20mondialisation%20in%C3%A9galit%C3%A9s&amp;f=false\">[2]</a></u>.</p>",
+     "col": "2/9",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>The richest individuals emit the most greenhouse gases</h6><p>In every country, it is the people with the highest standard of living who pollute the most. In France, the carbon footprint of the richest 10% of households is three times higher than that of the poorest 10% of households <u><a href=\"https://www.ofce.sciences-po.fr/pdf/revue/3-165OFCE.pdf\">[3]</a></u>. Globally, the gap is even more striking. The top 1% of emitters (notably people living in the United States, Luxembourg, Singapore and Saudi Arabia) emit <strong>2,000 times more</strong> than the bottom 1%<strong> </strong>(people living in Honduras, Mozambique, Rwanda, etc.) <u><a href=\"https://www.ledevoir.com/documents/pdf/chancelpiketty2015.pdf\">[4]</a></u>.</p><p>This difference comes from the fact that the richest people consume more, which translates into carbon-intensive activities. They travel more and live in energy-hungry homes (bigger, with swimming pools, air conditioning, etc.). As a result, <strong>the richest 10% of individuals produce 48% of the world's CO2e emissions, while the poorest 50% produce 12% </strong><u><a href=\"https://wir2022.wid.world/\">[1]</a></u>. This is also partly explained by each country's public spending. For instance, the poorest Americans emit far more than most people living in Africa <u><a href=\"https://wir2022.wid.world/\">[1]</a></u>. Nevertheless, inequalities between countries are shrinking. As a result, high emitters can be found in almost every country in the world.</p>",
+     "col": "3/8",
+     "row": "6/8"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/ina-c-galita-c-s-a-c-missions-carbone-dans-le-monde-2019-d95DbnZXwVsOMMWV.png",
+     "alt": "",
+     "href": null,
+     "col": "4/7",
+     "row": "7/9"
+    },
+    {
+     "type": "text",
+     "html": "<p>Taxing the world's richest individuals so that they contribute to funds such as the climate change Adaptation Fund is therefore an approach advocated by <strong>Thomas Piketty</strong> and <strong>Lucas Chancel</strong>, two French economists. They propose a \"global carbon tax\" that would apply to people emitting more than a certain threshold of CO2e, unlike the taxes that exist today, which mostly target high-emitting countries <u><a href=\"https://www.ofce.sciences-po.fr/pdf/revue/3-165OFCE.pdf\">[3]</a></u>. </p><p>Since such a measure would be hard to implement, they also look at the option of taxing plane tickets (a tax that already exists in some countries), with a higher tax on first-class tickets. However, this would target the highest emitters less precisely <u><a href=\"https://www.ofce.sciences-po.fr/pdf/revue/3-165OFCE.pdf\">[3]</a></u>. In other words, this approach considers it fairer to tax high-emitting individual consumers than countries that emit a lot through production, and that sometimes export a large share of it to foreign consumers.</p><p>To conclude, the question of inequality in carbon emissions is the subject of much debate, both in research and in politics, and raises many questions about how to measure it. A few of the issues have been presented here, but there are others: recent reports also recommend taking into account each country's historical responsibility, for example. How we measure the responsibility of each person, each company and each country should then shape how agreements are designed at the global level.</p><p>The order of magnitude to remember is that the richest 10% emit about 50% of the world's CO2e, and the poorest 50% emit about 10%.</p><p><em>Charlotte, agrégée in economics and social sciences, and PhD student in sociology</em></p><p>***************************************************</p><p><u>Glossary </u>:</p><p>Carbon footprint, INSEE definition: The carbon footprint is the quantity of greenhouse gases (GHG) induced by a country's final domestic demand (consumption by households, general government and non-profit organisations, plus investment), whether the goods or services consumed are produced on national territory or imported.</p><p>CO2 equivalent, definition adapted from the IPCC: The CO2-equivalent emission is the amount of carbon dioxide (CO2) emitted that would cause the same effects as a given emitted amount of one or more greenhouse gases (GHG).</p><p>GDP (gross domestic product), INSEE definition: Gross domestic product at market prices aims to measure the wealth created by all actors, private and public, on a national territory over a given period.</p><p>Adaptation Fund for climate change: a fund set up in 1995 to finance climate change adaptation projects in developing countries.</p><p>2015 Paris Agreement: international treaty on global warming</p><p>***************************************************</p><p><u>Sources:</u></p><p><br/><u><a href=\"https://wir2022.wid.world/\">[1]</a></u> : Chancel, L., Piketty, T., Saez, E., &amp; Zucman, G. (Eds.). (2022). World inequality report 2022. Harvard University Press.</p><p><u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=W71CXSbh918C&amp;oi=fnd&amp;pg=PT12&amp;dq=bourguignon+mondialisation+in%C3%A9galit%C3%A9s&amp;ots=yZMydz5o3m&amp;sig=3kbe-HghU7x0QGF0_IOF8zhj6iA#v=onepage&amp;q=bourguignon%20mondialisation%20in%C3%A9galit%C3%A9s&amp;f=false\">[2]</a></u> : Bourguignon, F. (2013). La mondialisation de l'inégalité. Média Diffusion.</p><p><u><a href=\"https://www.ofce.sciences-po.fr/pdf/revue/3-165OFCE.pdf\">[3]</a></u> : Guivarch, C., &amp; Taconet, N. (2020). Inégalités mondiales et changement climatique. Revue de l'OFCE, 165(1), 35-70.</p><p><u><a href=\"https://www.ledevoir.com/documents/pdf/chancelpiketty2015.pdf\">[4]</a></u> : Chancel, L., &amp; Piketty, T. (2015). Carbon and inequality: From Kyoto to Paris Trends in the global inequality of carbon emissions (1998-2013) &amp; prospects for an equitable adaptation fund World Inequality Lab.</p>",
+     "col": "2/10",
+     "row": "10/11"
+    }
+   ]
+  },
+  {
+   "id": "z2yyH9",
+   "cls": [
+    "block"
+   ],
+   "items": [],
+   "raw_text": "",
+   "links": [],
+   "imgs": []
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Qui réchauffe la planète ?",
+  "url": "https://ordres-de-grandeur.com/qui-rechauffe-la-planete-",
+  "image": "https://images.unsplash.com/photo-1534184436842-911d14a8b7e1?auto=jpeg&fit=crop&w=1200&h=630",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2023-10-07T00:00:00.000Z",
+  "dateModified": "2023-10-07T00:00:00.000Z",
+  "timeRequired": "PT5M",
+  "articleSection": [
+   "climat",
+   "économie",
+   "environnement",
+   "sociologie"
+  ]
+ },
+ "og_image": "https://images.unsplash.com/photo-1534184436842-911d14a8b7e1?auto=jpeg&fit=crop&w=1200&h=630"
+}

@@ -1,0 +1,49 @@
+{
+ "title": "The orders of magnitude of climate | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zjRDEl",
+   "cls": [
+    "block",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h1>CLIMATE</h1>",
+     "col": "1/2",
+     "row": "2/3"
+    }
+   ]
+  },
+  {
+   "id": "z3txhk",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden"
+   ],
+   "items": [],
+   "raw_text": "1 | 2 | 3",
+   "links": [],
+   "imgs": []
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Les ordres de grandeur du climat",
+  "url": "https://ordres-de-grandeur.com/climat",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png",
+  "inLanguage": "fr",
+  "keywords": [
+   "climat",
+   "ordres de grandeur",
+   "changement climatique"
+  ],
+  "@type": "WebPage"
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png"
+}

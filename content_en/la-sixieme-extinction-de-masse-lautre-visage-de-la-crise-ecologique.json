@@ -1,0 +1,124 @@
+{
+ "title": "The sixth mass extinction: the other face of the ecological crisis | Ordres de grandeur",
+ "description": "",
+ "en_title": "The sixth mass extinction: the other face of the ecological crisis",
+ "blocks": [
+  {
+   "id": "ztQWwW",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "La sixième extinction de masse : l’autre visage de la crise écologique | BIODIVERSITÉ | ENVIRONNEMENT | Antoine Le Vilain | 2/10/2024 | 7 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zTkUjp",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/insect-4232895_1280-AE0vM0blGMIV18by.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/9",
+     "row": "1/2"
+    },
+    {
+     "type": "text",
+     "html": "<p>When we talk about the <strong>environment</strong>, we tend to think first of carbon emissions and their consequences for the <strong>climate</strong>. This concern, although justified by the climate emergency, often dominates public debate to the point of overshadowing other essential aspects. Indeed, ecology is often equated with fossil fuels, electricity production (nuclear, renewables), modes of transport (plane, train, car), diet (meat or not), building insulation… so much so that we often forget there is another major dimension to environmental issues: <strong>biodiversity</strong>.</p><p><strong>Biodiversity refers to the richness and diversity of life forms on Earth</strong>, from microorganisms to mammals, including a multitude of plants and insects. It includes diversity within species, between species and between <strong><u>ecosystems</u></strong>* (<u><a href=\"https://www.instagram.com/reel/Cjs83IsoTjX/\">see our video on this topic</a></u>). To date, <strong>about 2 million species have been described, but it is estimated that more than 8 million exist</strong> <u><a href=\"https://www.mnhn.fr/fr/combien-y-a-t-il-d-especes-sur-terre#:~:text=%C3%80%20ce%20jour%2C%20environ%202,entre%208%20et%2020%20millions%20!\">[1]</a></u>. Although the word biodiversity brings to mind charismatic species such as the tiger, the lion, the elephant and the giraffe, we should not forget that plants make up about <strong>80% of the total mass of living beings</strong> <u><a href=\"https://www.pnas.org/doi/abs/10.1073/pnas.1711842115\">[2]</a></u> and that, on average, a living being on Earth is the size of a bacterium <u><a href=\"https://www.grasset.fr/livre/laube-de-la-6e-extinction-9782246820123/\">[3]</a></u>.</p>",
+     "col": "2/9",
+     "row": "3/4"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/screenshot-2024-02-10-at-00.09.56-YZ9X793q9XsJWZ85.png",
+     "alt": "",
+     "href": null,
+     "col": "3/8",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<p>Distribution of the total mass of living beings on Earth by group of species. Gt C stands for gigatonnes of carbon. One gigatonne equals one billion tonnes. Translated from Bar-On, Y. M., Phillips, R. &amp; Milo, R. The biomass distribution on Earth. <em>Proc. Natl. Acad. Sci. U.S.A.</em> 115, 6506-6511 (2018).</p>",
+     "col": "2/9",
+     "row": "5/6"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Towards a sixth mass extinction?</h6><p>It is important to understand that species extinctions are something that <strong>was already happening before humans existed</strong>. Since life appeared on Earth about <strong>3.8 billion years ago</strong>, the vast majority of species that have ever existed have disappeared. Unfortunately, there is growing evidence that current species extinction rates are higher than those observed before human impact. For example, in Oceania, about 1,800 bird species have gone extinct in the 2,000 years since human colonisation <u><a href=\"https://books.google.fr/books?hl=en&amp;lr=&amp;id=vBZXJQ3HDg0C&amp;oi=fnd&amp;pg=PR9&amp;dq=Steadman,+David+W.+Extinction+and+biogeography+of+tropical+Pacific+birds.+University+of+Chicago+Press,+2006.&amp;ots=WdbBvqe7kw&amp;sig=gXI2DIH5GPSjUNsb46tHy3ItG5M#v=onepage&amp;q=Steadman%2C%20David%20W.%20Extinction%20and%20biogeography%20of%20tropical%20Pacific%20birds.%20University%20of%20Chicago%20Press%2C%202006.&amp;f=false\">[4]</a></u>. Based on fossils that have been found and dated, <strong>the \"normal\" extinction rate</strong> of mammals without human activity has been estimated at 2 extinctions per 10,000 species per 100 years. <strong>This rate is 10 to 100 times lower than the extinction rates of vertebrates (mammals being vertebrates) observed over the last century. </strong>Without human activity, the total number of vertebrate species that went extinct over the last century would have taken between 800 and 10,000 years to disappear <u><a href=\"https://www.science.org/doi/full/10.1126/sciadv.1400253\">[5]</a></u>! So we are indeed seeing an <strong>unprecedented acceleration in the rate at which species are disappearing because of human activity</strong>. If these trends continue, projections suggest that within 240 years, the Earth could face a <strong>sixth mass extinction</strong> <u><a href=\"https://www.nature.com/articles/nature09678.\">[6]</a></u>.</p>",
+     "col": "2/9",
+     "row": "7/8"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/screenshot-2024-02-10-at-00.10.22-mxB8lBgLVbF7raJb.png",
+     "alt": "",
+     "href": null,
+     "col": "4/7",
+     "row": "8/9"
+    },
+    {
+     "type": "text",
+     "html": "<p>Cumulative extinction rates over time for different groups of species. Recent extinction rates are much higher than the \"normal\" rate without human activity. Translated from Ceballos, G. <em>et al.</em> Accelerated modern human-induced species losses: Entering the sixth mass extinction. <em>Sci. Adv.</em> 1, e1400253 (2015).</p>",
+     "col": "2/9",
+     "row": "10/11"
+    },
+    {
+     "type": "text",
+     "html": "<p>Palaeontologists define mass extinctions as periods during which our planet loses more than <strong>three quarters of its species</strong> within a short interval on the geological timescale. Such events have already happened 5 times in Earth's history, the last mass extinction, 65 million years ago, having wiped out the dinosaurs.</p><h6>The main human drivers of recent biodiversity loss</h6><p>As part of the global assessment report of the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (<strong>IPBES</strong>), which is the equivalent of the <strong><u>IPCC</u></strong>* for biodiversity, researchers reviewed the studies published since 2005 on the causes of biodiversity decline <u><a href=\"https://www.science.org/doi/full/10.1126/sciadv.abm9982\">[7]</a></u>. They showed that <strong>the</strong> <strong>change in land and sea use</strong> is the main driver of biodiversity loss worldwide. A striking example is the conversion of forests into farmland, which causes a considerable loss of biodiversity. Just behind it, in terms of impact on biodiversity, comes <strong>the direct exploitation of natural resources</strong>, illustrated by activities such as fishing. <strong>Pollution</strong> comes third. The other important drivers are <strong>climate change</strong> and <strong>invasive species</strong>, such as the Asian hornet in France, which attacks bees.</p>",
+     "col": "2/9",
+     "row": "12/13"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/screenshot-2024-02-10-at-00.10.09-AwvPJvVx2ziwLybB.png",
+     "alt": "",
+     "href": null,
+     "col": "5/6",
+     "row": "13/14"
+    },
+    {
+     "type": "text",
+     "html": "<p>Relative importance of the main drivers of biodiversity loss by type of ecosystem. The main driver of biodiversity loss is change in land/sea use. Translated from Jaureguiberry, P. <em>et al.</em> The direct drivers of recent global anthropogenic biodiversity loss. <em>Sci. Adv.</em> 8, eabm9982 (2022).</p>",
+     "col": "2/9",
+     "row": "14/15"
+    },
+    {
+     "type": "text",
+     "html": "<p>Although the focus is often on climate change at the expense of the crisis facing biodiversity, there is in fact a <strong>deep interdependence</strong> between the two. As we have just seen above, climate change is one of the main drivers of biodiversity loss. This is due to its <strong>direct impact</strong> on living beings that cannot tolerate temperature change, and to its <strong>consequences for natural habitats</strong>, making some habitats inhospitable for the species that live there. For example, melting glaciers can destroy the habitats of polar species, while rising water temperatures affect coral reefs, which are essential for many marine species.</p><p>Conversely, <strong>biodiversity loss can have an impact on the climate</strong>. This is notably the case when forests are converted into farmland, which leads to a loss of biodiversity (the trees and the species living in the forest) and at the same time <u><a href=\"https://ordres-de-grandeur.com/les-arbres-sont-ils-vraiment-immortels-\">releases the CO2 stored in the trees</a></u> and prevents them from absorbing the CO2 they would have captured had they stayed alive [<u>8</u>].</p><h6>What are the consequences for humanity?</h6><p>Because of our activities, biodiversity around the world is declining at an unprecedented rate; that is a fact. But why should we try to reverse the trend? Why should we care? What is this biodiversity worth to us?</p><p>First of all, these questions call for a broader reflection on the notion of value (<u><a href=\"https://ordres-de-grandeur.com/le-prix-de-la-nature-quelle-valeur-pour-nos-forets-\">see our article on this topic</a></u>). In fact, <strong>biodiversity provides us with a whole range of services and goods</strong>, whether they can be monetised or not, which are called <strong><u>ecosystem services</u></strong>*. For example, forests produce wood that is used for building and heating. <strong>More than 2 billion people</strong> depend on wood to meet their primary energy needs. Pollinators have a major impact on crop yields by helping to fertilise plants: <strong>75% of the world's food crops depend on them</strong> [<u>9</u>]. <u><a href=\"https://ordres-de-grandeur.com/les-ecosystemes-de-carbone-bleu-un-allie-naturel-dans-la-lutte-contre-le-changement-climatique\">Blue carbon ecosystems</a></u>, such as mangroves and seagrass meadows, support the livelihoods of millions of people by sheltering a multitude of fish species, which sustains fishing and tourism. They also act as a natural barrier that limits the effects of storms, flooding, erosion and sea level rise [<u>10</u>].</p><p>The importance of nature for human well-being is <strong>undeniable</strong>. It provides food, energy and materials at levels never reached before, but this growing production <strong>threatens nature's ability to keep making these contributions in the future</strong>. We are currently witnessing <strong>a faster decline in biodiversity than ever before in human history</strong>.</p><p>The orders of magnitude to remember are: </p><ul><li><p>about 2 million species have been described, but it is estimated that more than 8 million exist;</p></li><li><p>the extinction rate of vertebrates over the last century was 10 to 100 times higher than the rate observed without human activity;</p></li><li><p>if this trend continues, within 240 years the Earth could face a sixth mass extinction.</p></li></ul><p><em>Antoine, PhD student in ecology</em></p><p><u>Glossary</u>:</p><p><u>Ecosystems</u>: all the living beings within an environment that interact with each other and with that environment.</p><p><u>IPCC</u>: Intergovernmental Panel on Climate Change.</p><p><u>Ecosystem services</u>: all the services provided to society by ecosystems, such as pollination.</p><p><u>Sources:</u></p><p><u><a href=\"https://www.mnhn.fr/fr/combien-y-a-t-il-d-especes-sur-terre#:~:text=%C3%80%20ce%20jour%2C%20environ%202,entre%208%20et%2020%20millions%20!\">[1]</a></u> <a href=\"https://www.mnhn.fr/fr/combien-y-a-t-il-d-especes-sur-terre#:~:text=%C3%80%20ce%20jour%2C%20environ%202,entre%208%20et%2020%20millions%20\">https://www.mnhn.fr/fr/combien-y-a-t-il-d-especes-sur-terre#:~:text=%C3%80%20ce%20jour%2C%20environ%202,entre%208%20et%2020%20millions%20</a>!</p><p><u><a href=\"https://www.pnas.org/doi/abs/10.1073/pnas.1711842115\">[2]</a></u> Bar-On, Y. M., Phillips, R. &amp; Milo, R. The biomass distribution on Earth. <em>Proc. Natl. Acad. Sci. U.S.A.</em> 115, 6506-6511 (2018).</p><p><u><a href=\"https://www.grasset.fr/livre/laube-de-la-6e-extinction-9782246820123/\">[3]</a></u> Bruno DAVID, À l’aube de la 6ème extinction, op. cit., p. 23.</p><p><u><a href=\"https://books.google.fr/books?hl=en&amp;lr=&amp;id=vBZXJQ3HDg0C&amp;oi=fnd&amp;pg=PR9&amp;dq=Steadman,+David+W.+Extinction+and+biogeography+of+tropical+Pacific+birds.+University+of+Chicago+Press,+2006.&amp;ots=WdbBvqe7kw&amp;sig=gXI2DIH5GPSjUNsb46tHy3ItG5M#v=onepage&amp;q=Steadman%2C%20David%20W.%20Extinction%20and%20biogeography%20of%20tropical%20Pacific%20birds.%20University%20of%20Chicago%20Press%2C%202006.&amp;f=false\">[4]</a></u> Steadman, David W. Extinction and biogeography of tropical Pacific birds. University of Chicago Press, 2006.</p><p><u><a href=\"https://www.science.org/doi/full/10.1126/sciadv.1400253\">[5]</a></u> Ceballos, G. <em>et al.</em> Accelerated modern human-induced species losses: Entering the sixth mass extinction. <em>Sci. Adv.</em> 1, e1400253 (2015).</p><p><u><a href=\"https://www.nature.com/articles/nature09678.\">[6]</a></u> Barnosky, A. D. <em>et al.</em> Has the Earth’s sixth mass extinction already arrived? <em>Nature</em> 471, 51-57 (2011).</p><p><u><a href=\"https://www.science.org/doi/full/10.1126/sciadv.abm9982\">[7]</a></u> Jaureguiberry, P. <em>et al.</em> The direct drivers of recent global anthropogenic biodiversity loss. <em>Sci. Adv.</em> 8, eabm9982 (2022).</p><p><u><a href=\"https://books.google.fr/books?hl=en&amp;lr=&amp;id=5-KACwAAQBAJ&amp;oi=fnd&amp;pg=PT6&amp;dq=Seymour,+F.,+%26+Busch,+J.+Why+forests%3F+Why+now%3F:+The+science,+economics,+and+politics+of+tropical+forests+and+climate+change.+Brookings+Institution+Press+(2016).&amp;ots=FXjzMO0fLQ&amp;sig=nH1x55fOXMbdgCIQF4xgTBlVzAg#v=onepage&amp;q=Seymour%2C%20F.%2C%20%26%20Busch%2C%20J.%20Why%20forests%3F%20Why%20now%3F%3A%20The%20science%2C%20economics%2C%20and%20politics%20of%20tropical%20forests%20and%20climate%20change.%20Brookings%20Institution%20Press%20(2016).&amp;f=false\">[8]</a></u> Seymour, F., &amp; Busch, J. Why forests? Why now?: The science, economics, and politics of tropical forests and climate change. Brookings Institution Press (2016).</p><p><u><a href=\"https://www.ipbes.net/global-assessment\">[9]</a></u> <a href=\"https://www.ipbes.net/global-assessment\">https://www.ipbes.net/global-assessment</a></p><p><u><a href=\"https://www.nature.com/articles/s43017-021-00224-1\">[10]</a></u> Macreadie, P. I. et al. Blue carbon as a natural climate solution. Nat Rev Earth Environ 2, 826-839 (2021).</p>",
+     "col": "2/9",
+     "row": "16/17"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "La sixième extinction de masse : l’autre visage de la crise écologique",
+  "url": "https://ordres-de-grandeur.com/la-sixieme-extinction-de-masse-lautre-visage-de-la-crise-ecologique",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/insect-4232895_1280-AE0vM0blGMIV18by.jpg",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-02-10T00:00:00.000Z",
+  "dateModified": "2024-02-10T00:00:00.000Z",
+  "timeRequired": "PT7M",
+  "articleSection": [
+   "biodiversité",
+   "environnement"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/insect-4232895_1280-AE0vM0blGMIV18by.jpg"
+}

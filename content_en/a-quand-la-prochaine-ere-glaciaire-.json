@@ -1,0 +1,343 @@
+{
+ "title": "When will the next ice age come? | Ordres de grandeur",
+ "description": "",
+ "en_title": "When will the next ice age come?",
+ "blocks": [
+  {
+   "id": "z5n8SS",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "A quand la prochaine ère glaciaire ? | CLIMAT | Marie Bouchet | 11/25/2023 | 11 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "z0vHqI",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/arthurgb_a_prehistoric_ice_age_in_berlin_ice_snow_cold_mamoth-m5K2WKMyvNfrMrOl.png",
+     "alt": "",
+     "href": null,
+     "col": "8/33",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<p>According to a recent study <u><a href=\"https://www.nature.com/articles/nature16494\">[1]</a></u>, humanity will push back the next ice age by at least 100,000 years, so it is not coming any time soon...</p><p>To understand what ice ages are and where they come from, we need to look at the history of the Earth, and more specifically at the history of carbon dioxide.</p>",
+     "col": "1/39",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>The history of CO2 since the birth of the Earth</h6>",
+     "col": "1/39",
+     "row": "6/7"
+    },
+    {
+     "type": "text",
+     "html": "<p>CO2, or carbon dioxide, is a gas that has been present in the atmosphere ever since the Earth formed, about 4.6 billion years ago. At that time, the air was mainly made up of water vapour, nitrogen (N2) and CO2 <u><a href=\"https://www.bbc.com/news/science-environment-41671770\">[2]</a></u>. By comparison, today the atmosphere is mainly composed of nitrogen and O2.</p><p>When the Earth was born, temperatures were warmer than today, by about 14°C on average <u><a href=\"https://upload.wikimedia.org/wikipedia/commons/f/f5/All_palaeotemps.png\">[3]</a></u>. Over the last few billion years, the Earth has very gradually cooled down. Part of the water vapour condensed to form the oceans, which absorbed some of the CO2 <u><a href=\"https://www.mer-ocean.com/locean-aux-origines-de-la-terre-primitive/\">[4]</a></u>.</p><p>These oceans saw the first forms of life emerge: tiny microorganisms that lived exclusively in the marine world. About 2 billion years ago, some bacteria began to carry out photosynthesis: they produce glucose and oxygen from CO2, water and sunlight. This process greatly changed the atmosphere: more and more CO2 was consumed and, 20 million years ago, the amount of CO2 in the air fell below 300 parts per million (ppm), that is, fewer than 300 molecules of CO2 for every million molecules of air. Life on Earth as we know it developed under these conditions, and so did we, <u><a href=\"https://ordres-de-grandeur.com/sur-les-traces-des-premiers-humains\">our species having appeared about 300,000 years ago</a></u>.</p><p>To sum up, if we condense the history of the Earth into a single 24-hour day, the first oceans form at around 1 a.m. They are the cradle of the first forms of life, which appear over the next three hours and go on to play an essential role in the history of the climate.</p>",
+     "col": "1/39",
+     "row": "8/9"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/clock-dWxwb1ZaEOc6VyEL.png",
+     "alt": "Earth_history_24H_timeline",
+     "href": null,
+     "col": "12/30",
+     "row": "10/11"
+    },
+    {
+     "type": "text",
+     "html": "<h6>The cycle of glacial and interglacial periods?</h6>",
+     "col": "1/39",
+     "row": "12/13"
+    },
+    {
+     "type": "text",
+     "html": "<p>Analysis of the air bubbles trapped in the ice of Greenland and Antarctica shows that CO2 levels have been particularly low over the last million years.</p>",
+     "col": "1/39",
+     "row": "14/15"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/photo-ALpOoQ65pMCb3pZO.jpeg",
+     "alt": "",
+     "href": null,
+     "col": "14/28",
+     "row": "16/17"
+    },
+    {
+     "type": "text",
+     "html": "<p>Successive layers of ice in Antarctica (Elaine Hood, NSF, U.S. Antarctic Program photo library)</p>",
+     "col": "10/31",
+     "row": "18/19"
+    },
+    {
+     "type": "text",
+     "html": "<p>This is especially true during the glacial periods, which have occurred roughly every 40,000 to 120,000 years. These cold periods can last nearly 100,000 years and are characterised by:</p><ul><li><p>Colder temperatures: -5 °C on a global scale.</p></li><li><p>A lower sea level: down to -120 m, opening land bridges between Alaska and Asia, or between England and France.</p></li><li><p>A thick ice sheet at the North Pole, stretching from Greenland all the way to northern Europe.</p></li><li><p>Low atmospheric CO2 concentrations: &lt; 200 ppm.</p></li></ul><p>These glacial periods are interspersed with short, warm periods (5,000 to 20,000 years): the interglacial periods.</p>",
+     "col": "1/20",
+     "row": "21/22"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/glacial-interglacial-AR07bK9obPSaanRy.png",
+     "alt": "",
+     "href": null,
+     "col": "21/36",
+     "row": "20/24"
+    },
+    {
+     "type": "text",
+     "html": "<p>Alternation of glacial and interglacial periods, characteristic of the Quaternary geological period, which began 2.6 million years ago (illustration by @CireniaSketches)</p>",
+     "col": "22/37",
+     "row": "25/27"
+    },
+    {
+     "type": "text",
+     "html": "<p>By analysing ice from a 3,200 m deep borehole in Antarctica, scientists were able to reconstruct the variations in temperature and atmospheric CO2 concentration over the last 800,000 years<u><a href=\"https://Les variations de la température et de la concentration atmosphérique en CO2 sur\"> [5]</a></u>:</p>",
+     "col": "1/20",
+     "row": "23/26"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/co2-t-quaternaire-mnl69V76M3SMj166.png",
+     "alt": "",
+     "href": null,
+     "col": "7/34",
+     "row": "28/29"
+    },
+    {
+     "type": "text",
+     "html": "<p>Evolution of CO2 and temperature in Antarctica over the last 800,000 years  <u><a href=\"https://Les variations de la température et de la concentration atmosphérique en CO2 sur\">[5]</a></u> </p>",
+     "col": "15/27",
+     "row": "30/31"
+    },
+    {
+     "type": "text",
+     "html": "<p>Over these last 800,000 years, we can see an alternation between glacial periods (in blue), associated with low CO2 levels, and interglacial periods (in red), associated with higher CO2 levels.</p>",
+     "col": "1/39",
+     "row": "32/33"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Why do glacial and interglacial periods alternate?</h6>",
+     "col": "1/39",
+     "row": "34/35"
+    },
+    {
+     "type": "text",
+     "html": "<p>The succession of glacial-interglacial cycles is driven by changes in the Earth's orbit around the Sun that unfold over long timescales. These orbital variations affect the Earth-Sun distance and therefore the amount of solar energy received at the Earth's surface. The Earth's position on its orbit also varies, which changes its tilt relative to the Sun and thus how the solar energy received is distributed across the globe.</p><p>Using computer tools, scientists calculate how these different parameters evolve over time and are able to predict the evolution of <strong>insolation:</strong> the solar energy received at a given point on Earth <u><a href=\"http://vo.imcce.fr/insola/earth/online/earth/online/index.php\">[6]</a></u>. Insolation changes very slowly: 10,000 years separate a minimum from a maximum of insolation in Greenland, for example.</p>",
+     "col": "1/39",
+     "row": "36/37"
+    },
+    {
+     "type": "text",
+     "html": "<p>Variations in insolation have an impact on the different components of the Earth system:</p>",
+     "col": "1/39",
+     "row": "38/39"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/systa-me-terre-dOq74oy93Mco1vWp.png",
+     "alt": "",
+     "href": null,
+     "col": "1/17",
+     "row": "40/43"
+    },
+    {
+     "type": "text",
+     "html": "<p>Components of the Earth system  <u><a href=\"https://www.canal-u.tv/chaines/ipsl/variation-des-parametres-orbitaux-de-la-terre/forcage-externe-du-climat-variation-des\">[7]</a></u> </p>",
+     "col": "5/11",
+     "row": "44/45"
+    },
+    {
+     "type": "text",
+     "html": "<p>For example, if insolation in Greenland decreases, each of the components is affected:</p><ul><li><p>The temperature of the oceans and the atmosphere drops.</p></li></ul><ul><li><p>More atmospheric CO2 is absorbed by the oceans (causing additional cooling because of a weaker <strong><u>greenhouse effect</u></strong>*).</p></li></ul><ul><li><p>The ice sheet thickens (causing additional cooling because of an amplified <strong><u>albedo</u></strong>*).</p></li></ul>",
+     "col": "18/39",
+     "row": "41/42"
+    },
+    {
+     "type": "text",
+     "html": "<h6>How do you trigger an ice age?</h6><p>We can picture the Earth as a tightrope walker making her way along the red curve:</p>",
+     "col": "1/39",
+     "row": "46/47"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/entra-c-e-en-glaciation-mv047VbkRjUWOP0w.png",
+     "alt": "",
+     "href": null,
+     "col": "6/35",
+     "row": "48/49"
+    },
+    {
+     "type": "text",
+     "html": "<p>This red curve is the insolation in Greenland over the last 150,000 years (on the left), extended over the next 150,000 years (on the right). When insolation is high, our tightrope walker (the Earth) is on a hump of the red curve. The black curve represents a threshold that changes with the CO2 content of the atmosphere over the last 150,000 years. When the atmospheric CO2 concentration decreases, the threshold rises. The threshold sometimes exceeds the insolation: the blue zone, which fills the bottom of the figure up to the threshold, then floods some of the dips in the red curve.</p><p>According to modeller Andrey Ganopolski and his team, two conditions are needed to trigger an ice age:</p><ul><li><p><strong>First condition:</strong><strong> </strong>The Earth must move towards a minimum of insolation in Greenland, that is, towards a dip in the red curve.</p></li><li><p><strong>Second condition:</strong> The red curve must drop below the black curve and the dip must be flooded. This means that <strong>insolation in Greenland must decrease to the point of falling below a critical threshold</strong>. According to the scientists, <strong>t</strong><strong>he value of this threshold depends on the atmospheric CO2 concentration </strong> <u><a href=\"https://www.nature.com/articles/nature16494\">[1]</a></u><strong>.</strong></p></li></ul><p>In fact, it is quite logical: the more CO2 there is in the atmosphere, the stronger the greenhouse effect and the more warming it causes. A very, very low insolation is then needed to cool the Earth enough to trigger an ice age. So <strong>the more CO2 there is in the atmosphere</strong>, <strong>the lower the threshold</strong> <strong>that insolation has to drop below</strong> <strong>becomes</strong>.</p>",
+     "col": "1/39",
+     "row": "50/51"
+    },
+    {
+     "type": "text",
+     "html": "<p>Let's take the example of situation 1 in the figure:</p>",
+     "col": "3/17",
+     "row": "53/54"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/1-m5K2b0XOVvuEax7b.png",
+     "alt": "",
+     "href": null,
+     "col": "1/2",
+     "row": "52/55"
+    },
+    {
+     "type": "text",
+     "html": "<p>115,000 years ago, insolation dropped below the threshold (at the yellow star). The dip formed by the insolation minimum was flooded and the Earth plunged into a glacial period. This was the last glacial period before today. It lasted nearly 100,000 years, until the climate gradually warmed up around ten thousand years ago. We then entered the current interglacial period: the Holocene.</p>",
+     "col": "1/39",
+     "row": "56/57"
+    },
+    {
+     "type": "text",
+     "html": "<p>Now let's look at situation 2 in the figure:</p>",
+     "col": "4/19",
+     "row": "59/60"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/2-YrD6NVM0NNtO0zyE.png",
+     "alt": "",
+     "href": null,
+     "col": "1/2",
+     "row": "58/61"
+    },
+    {
+     "type": "text",
+     "html": "<p>About 200 years ago, shortly before the Industrial Revolution. According to Andrey Ganopolski and his team, we narrowly missed an ice age at that time. While the Earth was indeed at an insolation minimum, this dip was not below the threshold: the first condition was met, but not the second.</p><p>The researchers put forward two reasons to explain this:</p><p><strong>First reason:</strong> At that time, insolation in Greenland was indeed at a minimum (black star). But this minimum was relatively high compared with the others.</p>",
+     "col": "1/39",
+     "row": "62/63"
+    },
+    {
+     "type": "text",
+     "html": "<p>To understand why, we need to look at the position of the Earth relative to the Sun. At that time, the shape of the orbit was close to a circle. So as the Earth travels around the Sun, the distance between the two bodies stays almost the same. The Earth continuously receives the same amount of energy and insolation does not vary much. This is obvious in the figure, where the gap between the humps and the dips is smaller today than it was 120,000 years ago.</p><p>On top of that, the Earth was strongly tilted towards the Sun, so that Greenland experienced particularly warm summers several years in a row.</p><p>If the Earth had been less tilted, insolation in Greenland would have been lower than the threshold, and the dip could have fallen within the blue zone.</p>",
+     "col": "1/23",
+     "row": "64/67"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/insolation-Yle6yV1vZKiDvyX9.png",
+     "alt": "",
+     "href": null,
+     "col": "24/39",
+     "row": "64/65"
+    },
+    {
+     "type": "text",
+     "html": "<p>Insolation received at different points on Earth depending on its tilt relative to the Sun  <u><a href=\"https://www.canal-u.tv/chaines/ipsl/variation-des-parametres-orbitaux-de-la-terre/forcage-externe-du-climat-variation-des\">[7]</a></u> </p>",
+     "col": "25/38",
+     "row": "66/67"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong>Second reason:</strong> The atmospheric CO2 concentration was fairly high at that time (280 ppm). According to the scientists, this large amount of CO2 lowers the threshold that must be crossed to trigger a glaciation, which prevented the onset of an ice age. In other words, the high CO2 concentration lowered the threshold and the blue zone did not flood the dip.</p>",
+     "col": "1/39",
+     "row": "68/69"
+    },
+    {
+     "type": "text",
+     "html": "<p>As early as the beginning of the 20th century, scientists, including the Swede Niels Ekhom, had understood that CO2 emissions from human activity could prevent the return of an ice age <u><a href=\"https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.49702711702\">[8]</a></u>.</p><p><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">For William Ruddiman, the </a><strong><u><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">Anthropocene</a></u></strong><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">* began thousands of years ago, long before the Industrial Revolution. Land use, deforestation and rice farming in Eurasia, which started between 8,000 and 5,000 years ago, are thought to have helped increase the atmospheric concentration of </a><strong><u><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">greenhouse gases (GHGs)</a></u></strong><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">*. According to the professor, this increase cannot be explained by natural factors </a><u><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">[9]</a></u><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">.</a></p><p>However, researcher Thomas Stocker's team used a climate model that includes the carbon cycle to assess the impact of human activity on CO2 emissions over the last 10,000 years <u><a href=\"https://bg.copernicus.org/articles/8/69/2011/\">[10]</a></u>. According to them, the development of such farming activities 8,000 years ago is not enough to explain the rise in GHGs. These activities certainly contributed, but other factors must be invoked to explain this sharp increase in CO2.</p><p>While this question remains open, others are much less debated…</p>",
+     "col": "1/39",
+     "row": "70/71"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>When will the next ice age come?</strong></h6><p>Since the Industrial Revolution, these <strong><u>anthropogenic</u></strong>* CO2 emissions have intensified and accelerated because of the burning of fossil resources (oil, coal), so much so that <strong>the atmospheric CO2 concentration reached 417 ppm this year. This level, and the speed at which it was reached, are unprecedented over the last million years</strong>, as shown by the bubbles of ancient atmosphere trapped in polar ice. Scientists are certain that <strong>CO2 emissions from human activity</strong> are entirely responsible for this <u><a href=\"https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements\">[11]</a></u>.</p>",
+     "col": "1/39",
+     "row": "72/73"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/a-c-missions-carbone-YKbarKqXB6syX4xx.png",
+     "alt": "",
+     "href": null,
+     "col": "13/29",
+     "row": "74/75"
+    },
+    {
+     "type": "text",
+     "html": "<p>Gigatonnes of CO2 emitted by different sectors of human activity <u><a href=\"https://www.statista.com/chart/13584/worldwide-carbon-emissions-from-fossil-fuel-consumption-and-cement-production/\">[12]</a></u></p>",
+     "col": "16/26",
+     "row": "76/77"
+    },
+    {
+     "type": "text",
+     "html": "<p>This high CO2 concentration greatly lowers the critical threshold that insolation must cross to trigger an ice age. Researcher Andrey Ganopolski's team concludes that <strong>human activity has pushed back the next ice age by at least 100,000 years </strong><u><a href=\"https://www.nature.com/articles/nature16494\">[1]</a></u>.</p><p>It is hard to predict with certainty when the next ice age will occur, because it depends on future CO2 emissions. Several scenarios are therefore possible depending on the choices we make. The Intergovernmental Panel on Climate Change (IPCC) has tried to map out these different possible scenarios: from blue, if we sharply reduce our CO2 emissions, to dark red if, on the contrary, we accelerate them. For each of these future scenarios, scientists have predicted the corresponding impact on temperature and CO2 concentration.</p>",
+     "col": "1/39",
+     "row": "78/79"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/sca-c-narios-ssp-mk3y9p7k3DSePVMy.png",
+     "alt": "",
+     "href": null,
+     "col": "9/32",
+     "row": "80/81"
+    },
+    {
+     "type": "text",
+     "html": "<p>Past and future evolution of CO2 emissions and of the corresponding atmospheric composition under different scenarios <u><a href=\"https://www.climate.gov/media/14617\">[13]</a></u></p>",
+     "col": "8/33",
+     "row": "82/83"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong>The orders of magnitude to remember are:</strong></p><ul><li><p><strong>Human activity is responsible for an accumulation of CO2 in the atmosphere, which makes it impossible for an ice age to begin within the next 100,000 years.</strong></p></li><li><p><strong>The current warm period, the Holocene, will last at least 10 times longer than past interglacial periods.</strong></p></li></ul><p><em>Marie, PhD student in paleoclimatology and glaciology</em></p>",
+     "col": "1/39",
+     "row": "84/85"
+    },
+    {
+     "type": "text",
+     "html": "<p><u>Glossary:</u></p><p><strong><u>Biosphere </u></strong>: All living organisms.</p><p><strong><u>The greenhouse effect</u></strong>  is a natural mechanism by which gases naturally present in the atmosphere (water vapour, CO2, methane, ozone,…) trap part of the heat emitted by our planet (<u><a href=\"https://climat.be/changements-climatiques/causes/effet-de-serre\">more info here</a></u>).</p><p><strong><u>Albedo</u></strong>: Ice is highly reflective, so it sends part of the solar energy received at the Earth's surface back into space. Albedo quantifies the share of energy that is reflected. Changes in the extent of ice sheets, glaciers and sea ice modify the albedo of the Earth's surface.</p><p><strong><u>Anthropocene</u></strong> means \"the age of humans\". It is a term proposed by scientists Paul Josef Crutzen and Eugene Stoermer to designate a new geological epoch that would have begun when the influence of humans on geology and ecosystems became significant on the scale of Earth's history. According to them, the Anthropocene began at the end of the 18th century with the Industrial Revolution, and thus follows the Holocene.</p><p><strong> <u>GHGs</u></strong> are the gases that contribute to the greenhouse effect, such as water vapour, CO2, methane, ozone or nitrous oxide.</p><p><strong><u>Anthropogenic</u></strong>: Related to the existence, activity or presence of humans.</p>",
+     "col": "1/39",
+     "row": "86/87"
+    },
+    {
+     "type": "text",
+     "html": "<p><u>Sources:</u></p><p><u>[1]</u> Ganopolski et al., 2016 <a href=\"https://www.nature.com/articles/nature16494\">https://www.nature.com/articles/nature16494</a></p><p><u>[2]</u> Prof Joanna Haigh, BBC, 2017 <a href=\"https://www.bbc.com/news/science-environment-41671770\">https://www.bbc.com/news/science-environment-41671770</a></p><p><u>[3] </u><a href=\"https://upload.wikimedia.org/wikipedia/commons/f/f5/All_palaeotemps.png\">https://upload.wikimedia.org/wikipedia/commons/f/f5/All_palaeotemps.png</a></p><p><u>[4]</u> <a href=\"https://www.mer-ocean.com/locean-aux-origines-de-la-terre-primitive/\">https://www.mer-ocean.com/locean-aux-origines-de-la-terre-primitive/</a></p><p><u>[5]</u> <a href=\"https://www.insu.cnrs.fr/fr/cnrsinfo/la-datation-des-forages-polaires-800-000-ans-dhistoire-du-climat\">https://Les variations de la température et de la concentration atmosphérique en CO2 sur</a> les derniers 800 000 ans.</p><p><u>[6]</u> <a href=\"https://www.canal-u.tv/chaines/ipsl/variation-des-parametres-orbitaux-de-la-terre/forcage-externe-du-climat-variation-des\">https://www.canal-u.tv/chaines/ipsl/variation-des-parametres-orbitaux-de-la-terre/forcage-externe-du-climat-variation-des</a></p><p><u>[7]</u> Laskar et al., 2004 <a href=\"http://vo.imcce.fr/insola/earth/online/earth/online/index.php\">http://vo.imcce.fr/insola/earth/online/earth/online/index.php</a></p><p><u>[8]</u> Ekholm, 1901 <a href=\"https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.49702711702\">https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.49702711702</a></p><p><u>[9]</u> Ruddimann et al., 2003 <a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa</a></p><p><u>[10]</u> Stocker et al., 2011 <a href=\"https://bg.copernicus.org/articles/8/69/2011/\">https://bg.copernicus.org/articles/8/69/2011/</a></p><p><u>[11]</u> IPCC, 2023  <a href=\"https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements\">https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements</a></p><p><u>[12] </u><a href=\"https://www.statista.com/chart/13584/worldwide-carbon-emissions-from-fossil-fuel-consumption-and-cement-production/\">https://www.statista.com/chart/13584/worldwide-carbon-emissions-from-fossil-fuel-consumption-and-cement-production/</a></p><p><u>[13] </u><u><a href=\"https://www.climate.gov/media/14617\">https://www.climate.gov/media/14617</a></u></p>",
+     "col": "1/39",
+     "row": "88/89"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "A quand la prochaine ère glaciaire ?",
+  "url": "https://ordres-de-grandeur.com/a-quand-la-prochaine-ere-glaciaire-",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/arthurgb_a_prehistoric_ice_age_in_berlin_ice_snow_cold_mamoth-m5K2WKMyvNfrMrOl.png",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2023-11-25T00:00:00.000Z",
+  "dateModified": "2023-11-25T00:00:00.000Z",
+  "timeRequired": "PT11M",
+  "articleSection": [
+   "climat"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/arthurgb_a_prehistoric_ice_age_in_berlin_ice_snow_cold_mamoth-m5K2WKMyvNfrMrOl.png"
+}

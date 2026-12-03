@@ -299,3 +299,11 @@ img.book-cover { aspect-ratio: auto; height: auto; object-fit: contain; border-r
 
 /* real superscripts in the scale strip */
 .scale sup { font-size: .55em; vertical-align: super; line-height: 0; margin-left: 1px; }
+
+/* language switch */
+.site-header nav li.lang { display: flex; align-items: center; gap: 2px; margin-left: 6px; padding-left: 14px; border-left: 1px solid var(--line); font-size: 13px; font-weight: 700; }
+.site-header nav li.lang a, .site-header nav li.lang span { padding: 4px 6px; border-radius: 6px; border: 0; font-size: 13px; }
+.site-header nav li.lang span[aria-current] { background: var(--ink); color: #fff; }
+.site-header nav li.lang a { color: var(--ink-soft); }
+.site-header nav li.lang a:hover { color: var(--blue); }
+@media (max-width: 760px) { .site-header nav li.lang { border-left: 0; padding-left: 0; margin: 6px 0 0; } }

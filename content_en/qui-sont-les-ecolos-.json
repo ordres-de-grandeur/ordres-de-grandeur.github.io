@@ -1,0 +1,104 @@
+{
+ "title": "Who are the \"eco-friendly\"? | Ordres de grandeur",
+ "en_title": "Who are the environmentalists?",
+ "description": "",
+ "blocks": [
+  {
+   "id": "z8Ds9n",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "Qui sont les écolos ? | ENVIRONNEMENT | SOCIOLOGIE | Charlotte Janson | 2/4/2024 | 8 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zFeP0V",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=format&fit=crop&w=812&h=457",
+     "alt": "man in blue shirt sitting on sand during daytime",
+     "href": null,
+     "col": "2/9",
+     "row": "1/2"
+    },
+    {
+     "type": "text",
+     "html": "<p>Eating organic, going vegetarian, giving up flying or recycling: these are practices that are increasingly valued around us and in the media. So why are they part of some people's daily lives but not everyone's? Why are some people critical of environmentalism, talking about \"<strong>punitive ecology</strong>\", or saying it is \"not for them\"? Who are the \"eco-friendly\", and why are they that way?</p><h6>Tastes that differ according to social characteristics</h6><p>We all have different <strong>tastes</strong> and behaviours. Seaside or mountains? Dog or cat? Reading or video games? Our preferences are not formed at random, and this is what the work of Pierre Bourdieu shows. In his 1979 book <em>Distinction</em> [<u><a href=\"https://www.google.fr/books/edition/La_Distinction/HO-fCwAAQBAJ?hl=fr&amp;gbpv=1&amp;dq=la+distinction+bourdieu&amp;printsec=frontcover\">1</a></u>], he shows that not all individuals have the same <u>practices</u>*, and that this is largely explained by their social properties, such as age, level of education, sex, and everything else that defines us socially. Girls and boys, for example, do not learn to like the same games, and we are not sensitive to the same kind of art depending on whether or not we grew up in a highly educated family.</p><p><br/>Pierre Bourdieu illustrated this idea in a famous figure entitled \"The space of social positions and lifestyles\" [<u><a href=\"https://www.google.fr/books/edition/La_Distinction/HO-fCwAAQBAJ?hl=fr&amp;gbpv=1&amp;dq=la+distinction+bourdieu&amp;printsec=frontcover\">1</a></u>], a simplified version of which we present here. It is a way of describing the social world according to two main elements: the <u>economic capital</u>* and the <u>cultural capital</u>* of individuals. These are the economic resources (income, wealth) and cultural resources (degrees, knowledge, skills...) that individuals can draw on. Each <strong>occupation</strong> groups together people who have roughly the same economic and cultural capital. For example, primary school teachers usually have fairly low economic capital and rather high cultural capital. Engineers generally have a lot of both, while unskilled workers tend to have very little of either. Bourdieu then links the amount of economic and cultural capital we have to our tastes. If we take the example of senior civil servants (circled in red in the diagram below), we see that they have more cultural than economic capital, but also that many of them practise mountain sports and swimming. Unskilled workers, on the other hand, who generally have little economic and cultural capital, are more likely to enjoy playing belote (a popular French card game). So there is a link between the <strong>social position</strong> we occupy (summarised here by an occupation) and our <strong>tastes</strong>!</p><p>This does not mean that no workers like the mountains or that no managers play belote, only that it is less <strong>likely</strong>. It is a simplified way of representing the social world, to better understand its dynamics.</p>",
+     "col": "2/9",
+     "row": "3/4"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/espace-social-avec-cercles-YKbNP7azzVS9WOr2.jpg",
+     "alt": "",
+     "href": null,
+     "col": "5/6",
+     "row": "5/7"
+    },
+    {
+     "type": "text",
+     "html": "<p>After Pierre Bourdieu and his figure \"The space of social positions and lifestyles\" from <em>Distinction</em> (1979) [<u><a href=\"https://www.google.fr/books/edition/La_Distinction/HO-fCwAAQBAJ?hl=fr&amp;gbpv=1&amp;dq=la+distinction+bourdieu&amp;printsec=frontcover\">1</a></u>].</p>",
+     "col": "2/9",
+     "row": "6/8"
+    },
+    {
+     "type": "text",
+     "html": "<p>The key takeaway from Pierre Bourdieu's work is that our tastes and behaviours are not a matter of chance, but are strongly linked to the environment in which we grew up and in which we continue to live. Economic and cultural capital do not explain everything, and other dimensions not taken into account here come into play (sex, age, generation, etc.), but they make it possible to represent simply how the social world works.</p><p>Some sociologists, such as Matthieu Grossetête, follow this approach to try to understand the <strong>environmental practices </strong>of individuals [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>].</p><h6>Adopting environmentally friendly practices: who and why?</h6><p><br/>What are the social characteristics of individuals who have a taste for ecology, who avoid flying and who recycle their waste, for example? Are the people who adopt all of the eco-friendly habits socially close to each other? Or are some habits more typical of certain individuals than others? And who are the people who have no environmental practices, or who are reluctant to embrace the environmentalists' message?</p><p>Based on 49 interviews with individuals from various social categories, Matthieu Grossetête studied differences in environmental practices [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>]. This sheds light on a paradox: individuals from the upper social classes are both the most receptive to the environmental message and the biggest polluters (<u><a href=\"https://ordres-de-grandeur.com/qui-rechauffe-la-planete-\">see our article on this topic</a></u>): in France, the carbon footprint of the richest 10% of households is three times higher than that of the poorest 10% of households [<u><a href=\"https://www.cairn.info/revue-de-l-ofce-2020-1-page-35.htm?ora.z_ref=li-29284708-pub\">3</a></u>].</p><p>Three other sociologists, Philippe Coulangeon, Yoan Demoli and Maël Ginsburger, worked on this question using statistical data, looking for a link between the type of lifestyle (frugal or not) and whether or not people have an environmental consciousness [<u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>].</p><p>This work highlights the existence of groups of individuals who share similar social positions (with the same volume of economic and cultural capital), similar environmental and consumption practices, and also the same discourse on ecology [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>, <u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>]. We will go through the four groups identified by Matthieu Grossetête [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>], while incorporating the analyses of the three other sociologists.</p><p>1) Conspicuous environmental practices</p><p>People with high economic and cultural capital tend to have environmental practices that allow them to keep the <strong>same lifestyle</strong> they would have if there were no climate crisis. For them, ecology is not synonymous with giving things up. They still drive SUVs, but rather electric or hybrid ones, for example. They also buy organic and sort their waste. So even though they own a lot of durable goods, this is not done with frugality in mind.</p><p>These environmental practices are described as <u>conspicuous</u>*, meaning that they make it possible to show everyone one's social and economic status. These are people with relatively substantial wealth, who hold degrees and tend to live in well-equipped houses. Ecology is then a way of <strong>distinguishing</strong> oneself from others and showcasing one's lifestyle, without actually consuming less or polluting less.</p><p>2) Valued frugality</p><p>People with high cultural capital and low economic capital generally present the material restrictions they face in environmentalist terms. Frugality and avoiding waste, which may be dictated by <strong>material constraints</strong>, are valued. These are people who save energy, carpool, eat organic, and more often live in flats than in houses.</p><p>Ultimately, these are people who are critical of consumer society and who <strong>value frugality</strong> through ecology, presenting it as beneficial and chosen rather than imposed. It allows them to showcase a lifestyle that is partly constrained.</p><p>3) Weak environmental practices</p><p><br/>For people with high economic capital and low cultural capital, environmental practices are rarely adopted, because they are not compatible with their lifestyle. So, for the same economic capital, having high cultural capital encourages environmental practices.</p><p>Coulangeon, Demoli and Ginsburger, for their part, speak of an <strong>\"unapologetic consumerism\" </strong>that applies to 28% of their sample. This concerns well-off people who consume a lot, use the most polluting modes of transport such as planes, and overwhelmingly live in houses [<u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>].</p><p>4) Imposed frugality</p><p><br/>People with low economic and cultural capital are among those with the most environmentally friendly lifestyle, with the lowest carbon footprint, and yet they are the least receptive to the environmentalist message.</p><p>This overlaps with the category of<strong> \"frugality without intention\" </strong>described by Coulangeon, Demoli and Ginsburger, which corresponds to 27% of their sample [<u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>]. These people have a less polluting lifestyle than others, but are guided by economic rather than environmental principles. As a result, they still have some very un-eco-friendly practices, such as eating a lot of red meat or driving old diesel cars, but since they consume less overall, they pollute relatively little. Because of material hardship, \"not respecting the environment is also, for some, a way of <strong>challenging</strong> the social and political order\" [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>]. The working classes have a rather <strong>pessimistic</strong> outlook on the future, which may explain this lack of interest in, or even rejection of, ecology as something that is not for them and is reserved for people with more resources.</p><p>One could therefore say that they have environmentally friendly practices in spite of themselves, and as a result these practices are not conspicuous but rather <strong>invisible</strong>. They have smaller homes, travel less, save energy because they are trying to cut their bills, and more often buy second-hand clothes [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>].</p><p>The following table summarises these positions:</p>",
+     "col": "2/9",
+     "row": "9/10"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/tableau-ra-c-cap-m7Vk2NDbDyFeLqOl.png",
+     "alt": "",
+     "href": null,
+     "col": "3/8",
+     "row": "11/12"
+    },
+    {
+     "type": "text",
+     "html": "<p>Source: Table freely inspired by the article by Matthieu Grossetête [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>].</p>",
+     "col": "4/7",
+     "row": "13/14"
+    },
+    {
+     "type": "text",
+     "html": "<p>Conclusion</p><p>Environmental practices take different forms depending on the social group individuals belong to. They are both more or less present and more or less valued. For example, among individuals with high economic capital and low cultural capital, environmental practices are generally neither present nor valued, even though their lifestyle is more polluting than that of others. Above all, there is an important <strong>paradox</strong>: the people who value these practices are sometimes those who pollute the most, and conversely those who pollute the least can be strongly <strong>resistant</strong> to the environmentalist message.</p><p>The orders of magnitude to remember are that in France:</p><ul><li><p>the carbon footprint of the richest 10% of households is three times higher than that of the poorest 10% of households.</p></li><li><p>about ¼ of French people have a frugal lifestyle but are resistant to environmentalism</p></li></ul><p><em>Charlotte, agrégée in economics and social sciences, and PhD student in sociology</em></p><p><u>Glossary</u>:</p><p>social space: a concept developed by Pierre Bourdieu to think of society as a set of social positions that are both interdependent and in competition.</p><p>practices (in sociology): ways of doing things, actions, that take place within a given social space.</p><p>cultural capital: for Pierre Bourdieu, all the cultural resources an individual can draw on (degrees, but also cultural possessions such as works of art, or knowledge accumulated within the family, with friends, by reading books, listening to music, etc.).</p><p>economic capital: for Pierre Bourdieu, an individual's income and economic wealth.</p><p>carbon footprint, as defined by INSEE: The carbon footprint represents the quantity of greenhouse gases (GHG) generated by a country's demand (consumption by households, public administrations and non-profit organisations, and investment), whether the goods or services consumed are produced on national territory or imported.</p><p>conspicuous consumption: a concept of Thorstein Veblen (1899), referring to luxury consumption practices used to display one's social or economic status to everyone.</p><p><br/><u>Sources:</u></p><p>[<u><a href=\"https://www.google.fr/books/edition/La_Distinction/HO-fCwAAQBAJ?hl=fr&amp;gbpv=1&amp;dq=la+distinction+bourdieu&amp;printsec=frontcover\">1</a></u>] : Bourdieu, Pierre. (1979) La Distinction</p><p>[<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>] : Grossetête, Matthieu. (2019). Quand la distinction se met au vert: Conversion écologique des modes de vie et démarcations sociales. <em>Revue française de socio-économie</em>, (1), 85-105.</p><p>[<u><a href=\"https://www.cairn.info/revue-de-l-ofce-2020-1-page-35.htm?ora.z_ref=li-29284708-pub\">3</a></u>] : Guivarch, Céline, Nicolas Taconet. (2020). Inégalités mondiales et changement climatique. <em>Revue de l'OFCE</em>, <em>165 </em>(1), 35-70.</p><p>[<u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>] Coulangeon, Philippe, Yoann Demoli, et Maël Ginsburger. (2023) <em>La Conversion écologique des Français: contradictions et clivages</em>. Puf</p>",
+     "col": "2/9",
+     "row": "15/16"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Qui sont les écolos ?",
+  "url": "https://ordres-de-grandeur.com/qui-sont-les-ecolos-",
+  "image": "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=jpeg&fit=crop&w=1200&h=630",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-02-04T00:00:00.000Z",
+  "dateModified": "2024-02-04T00:00:00.000Z",
+  "timeRequired": "PT8M",
+  "articleSection": [
+   "environnement",
+   "sociologie"
+  ]
+ },
+ "og_image": "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=jpeg&fit=crop&w=1200&h=630"
+}

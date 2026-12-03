@@ -1,0 +1,198 @@
+{
+ "title": "Are trees really immortal? | Ordres de grandeur",
+ "en_title": "Are trees really immortal?",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zAmKlB",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "background": "",
+   "raw_text": "Les arbres sont-ils vraiment immortels ? | BIODIVERSITÉ | CLIMAT | ENVIRONNEMENT | Elliot Lopez & Marie Bouchet | 1/27/2024 | 13 min read",
+   "links": [],
+   "imgs": [
+    ""
+   ]
+  },
+  {
+   "id": "z6hBwK",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/mathusalem-dWx0x8x55WclVKoG.JPG",
+     "alt": "The Methuselah tree, 5,000 years old",
+     "href": null,
+     "col": "2/9",
+     "row": "1/2"
+    },
+    {
+     "type": "text",
+     "html": "<p>The Methuselah tree, a Bristlecone pine nearly 4,600 years old in California. Photo by Piriya Photography (Getty Images).</p>",
+     "col": "2/9",
+     "row": "3/4"
+    },
+    {
+     "type": "text",
+     "html": "<p>Trees fascinate us, especially because of their great longevity and their majestic, imposing architecture. In French-speaking Africa, palaver trees allowed people to gather in the shade to discuss village affairs and tell each other stories. In Norse mythology, Yggdrasil, - the World Tree - holds up the different realms of Creation and offers the luckiest a passage to a new world. In the world imagined by Tolkien, the Ents are tree-like creatures. They are the oldest inhabitants of Middle-earth and symbolise wisdom, justice and fertility. In short, this <strong>figure of the venerable tree</strong> <strong>is</strong> <strong>everywhere in our myths and customs</strong>, but what exactly is it based on?</p>",
+     "col": "2/9",
+     "row": "5/7"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/arbres-centenaires-des-tresors-de-biodiversite-YX4z4DGPjrcZjjB4.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/9",
+     "row": "6/8"
+    },
+    {
+     "type": "text",
+     "html": "<p>The Avenue of the Baobabs in Madagascar, with its trees 30 m tall and more than 800 years old. Photo by Beth Moon, published in her book \"Ancient trees, Portraits of Time\"  [<u><a href=\"https://www.geo.fr/animaux/arbres-centenaires-des-tresors-de-biodiversite-159164\">1</a></u>].</p>",
+     "col": "2/9",
+     "row": "8/10"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Who are trees?</h6><p>We cannot answer this question the way we would answer the question \"who are humans?\" That one's easy: humans belong to the species Homo sapiens and have a branch all to themselves in the <strong><u>theory of evolution*</u></strong>. In this theory, branches are drawn to represent the different species: all living things are part of the same initial branch, which then splits into smaller and smaller branches as each species becomes distinct. The irony with trees is that <strong>they are not a species</strong> in themselves, <strong>nor even a family of species</strong>, so they are not grouped together on any particular branch.</p><p>Being a tree is more about a way of life: standing apart from other plants and growing slowly, vertically, in search of as much light as possible [<u><a href=\"https://www.livescience.com/are-trees-real\">2</a></u>, <u><a href=\"https://knowablemagazine.org/content/article/living-world/2018/what-makes-tree-tree\">3</a></u>]. According to botanists' definition, trees share a common goal: being a perennial plant, whose life spans several years [<u><a href=\"https://extension.usu.edu/forestry/trees-cities-towns/tree-selection/what-is-a-tree\">4</a></u>]. Admittedly, that's a very vague definition. Even though they are all around us, trees, and especially the oldest ones, still hold many secrets. The oldest are thought to have lived for thousands of years. Among them, <strong>the Prometheus tree, a Bristlecone pine</strong> recorded in Nevada, is thought to have been at least<strong> 4,900 years old</strong> when it was cut down [<u><a href=\"https://www.livescience.com/planet-earth/plants/the-oldest-tree-in-the-world-and-the-7-runner-ups\">5</a></u>]. These old trees saw the birth of the first civilisations in Mesopotamia (~ 3000 BC) and were already almost 3,000 years old when Cleopatra VII ruled Egypt (from 51 to 30 BC, our video about her <u><a href=\"https://www.instagram.com/p/CzLL39vojdS/\">here</a></u>)</p>",
+     "col": "2/9",
+     "row": "9/11"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/photo-elliot-m2WrWL8WOMcMgEoA.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/4",
+     "row": "12/16"
+    },
+    {
+     "type": "text",
+     "html": "<p>Nature reclaiming its place at Angkor, Cambodia. Personal archive.</p>",
+     "col": "5/9",
+     "row": "14/15"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>Do they hold the secret of immortality?</strong></h6><p>Biologist Francis Hallé explains that <strong>around a hundred species of theoretically immortal trees </strong>have been identified [<u><a href=\"https://www.youtube.com/watch?v=ZPpYHN-hfDc&amp;t=2162s\">6</a></u>]. These trees are programmed to renew themselves over time: they do not age. Just as a lizard's tail grows back when it is cut off, apples grow back every year on the same branches. And more generally, the whole tree is able to renew itself to stay as young as ever! If these trees die, it is because of external factors such as fire, lightning or a lumberjack. So in a way, these trees could be considered immortal.</p>",
+     "col": "5/9",
+     "row": "12/13"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong>This feature sets them apart from us humans</strong>, who, on the contrary, age and eventually die without any external factor necessarily being involved. The culprit is inside us: a substance called <strong><u>methylase*</u></strong>, found in most animals. Its job is to select the genes our body needs to work properly, and to \"switch off\" the others, the useless ones. The problem is that <strong>as we age, methylase makes mistakes and irreversibly switches off useful genes </strong><u><a href=\"https://www.medecinesciences.org/en/articles/medsci/full_html/2023/08/msc230101/msc230101.html\">[7]</a></u>. The older we get, the more of these mistakes there are. Our hearing deteriorates, our reflexes slow down, we digest food less well. In short, our body shows signs of wear that reflect our ageing.</p><p>At first, scientists thought it was the same for trees, but the team of researcher Mario F. Fraga at the University of Oviedo in Spain, who studied this subject for many years, suggested that this is not the case! According to their work, <strong>trees secrete another substance, demethylase</strong>, which does exactly the opposite. It <strong>reawakens switched-off genes</strong> and so allows trees to <strong>constantly renew themselves </strong>[<u><a href=\"https://link.springer.com/article/10.1007/s10535-016-0638-y\">8</a></u>]! Demethylase is thought to become active when the buds open, reawakening the trees' genes, so that they start each new spring with a brand-new set of genes. This could be the <strong>secret of their immortality.</strong></p><h6><strong>Trees bear witness to the planet's ancient history</strong></h6><p>As they get older, trees never stop growing. Over the course of a year, they lay down thin layers of material just beneath the protective layer of bark. The accumulated material forms a ring of wood called a <strong>growth ring</strong>. Then the tree enters a resting phase during the winter, which can be spotted as a darker line separating each of these rings. To look at these rings more closely without cutting down the tree, scientists take small cylindrical samples (see diagram). Then all they have to do is count the tree's rings to find out its age. This method is called <strong>dendrochronology</strong>. In practice there are sometimes complications, for example when the rings are extremely thin (imagine the poor scientist who had to count the 4,862 rings of the Prometheus tree in the 1950s), or when the wood is not well enough preserved. Scientists then use other methods, such as <strong>carbon-14 dating </strong><u><a href=\"https://www.nature.com/articles/34325\">[9]</a></u>.</p>",
+     "col": "2/9",
+     "row": "17/18"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/hdymi-tree-infographic-final_french-AQEVEK56MGtR5e3D.png",
+     "alt": "",
+     "href": null,
+     "col": "2/7",
+     "row": "19/20"
+    },
+    {
+     "type": "text",
+     "html": "<p>Taking samples from a tree to observe how the rings pile up over the years <u><a href=\"https://www.nist.gov/image/tree-ring-hdymi-infographic\">[12]</a></u>.</p>",
+     "col": "3/6",
+     "row": "21/23"
+    },
+    {
+     "type": "text",
+     "html": "<p>Over the course of a year, <strong>weather conditions</strong> (temperature, humidity, wind) <strong>affect the growth of each ring</strong> and influence its thickness, colour, texture and chemical composition. For example, warmer temperatures produce thicker rings. Studying these visible variations from one ring to the next lets scientists identify the wettest or warmest years, for example. This field is called <strong>dendroclimatology</strong> and makes it possible to reconstruct past climate conditions <u><a href=\"https://www.youtube.com/watch?v=zqMmRdsK5WM\">[10]</a></u>.</p><p>The older the trees, the more<strong> valuable the information they provide on climate variations over long periods of time</strong>. It was with this idea in mind that the young researcher Donald R. Currey took many samples from the old Prometheus pine <u><a href=\"https://esajournals.onlinelibrary.wiley.com/doi/10.2307/1934900\">[11]</a></u>. The climatologist hoped to find in these samples traces of episodes of intense cold that had marked the history of the local climate. In particular, the Little <u><a href=\"/a-quand-la-prochaine-ere-glaciaire-\">Ice Age</a></u>, which affected the North Atlantic region from the 14th to the 19th century.</p>",
+     "col": "8/9",
+     "row": "19/22"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/gross-removal-m2WrkDjMvvun26PE.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/9",
+     "row": "26/27"
+    },
+    {
+     "type": "text",
+     "html": "<h6>T<strong>rees are formidable allies in the fight against climate change</strong></h6><p>These trees also have other unique properties. Like us, they are able to breathe, especially at night or in winter. But what makes them special is <strong><u>photosynthesis*</u></strong>. This process allows them to capture CO2 from the air [<u><a href=\"https://extension.psu.edu/how-forests-store-carbon\">1</a>3</u>] and absorb it in order to turn it into oxygen and nutrients, using water, sunlight and a very well-known molecule: <strong><u>chlorophyll*</u></strong>. This molecule also gives leaves their characteristic green colour. Trees breathe all year round, but what allows them to grow in spring and summer is photosynthesis. In autumn, photosynthesis slows down, chlorophyll decreases, the leaves turn orange and fall for the winter. This cycle allows trees to absorb large quantities of CO2, for a total of nearly <strong>16 billion tonnes every year </strong>[<u><a href=\"https://www.nature.com/articles/s41558-020-00976-6\">1</a>4]</u>. This storage capacity would easily allow them to absorb <strong>the annual emissions of the United States</strong>, for example [<u><a href=\"https://ourworldindata.org/co2/country/united-states\">1</a>5</u>].</p><p>Trees form a gigantic army of nearly <strong>3,000 billion individuals </strong>(see our video on estimating the number of trees on Earth <u><a href=\"https://www.instagram.com/p/C2kkKJII4mZ/\">here</a></u>), but they do not all contribute equally to the collective effort. In fact, old trees are the best at capturing CO2. As a result,<strong> 75% of the carbon captured by a tree is captured in the second half of its life</strong>, and nearly <strong>45% during the last quarter</strong> <u><a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181187\">[16]</a></u>. CO2 capture therefore increases with the age of the tree, which shows the importance of old forests, known as <strong>primary forests</strong> (see our video on greenhouse gas absorption by forests <u><a href=\"https://www.instagram.com/reel/Cm7AWppLBuy/?utm_source=ig_web_copy_link&amp;igsh=MzRlODBiNWFlZA==\">here</a></u>). This could be explained in particular by the fact that the oldest trees are often the tallest, and so have privileged access to sunlight to boost their photosynthesis. Another explanation is that natural selection lets the trees that are best at photosynthesis survive, so old trees have already been selected over generations and are super efficient. Finally, some papers show that old trees are less sensitive than young ones to small environmental variations, which also helps them last.</p>",
+     "col": "2/9",
+     "row": "24/25"
+    },
+    {
+     "type": "text",
+     "html": "<p>Greenhouse gas (GHG) capture by forests between 2001 and 2019, in megatonnes of CO2e per year. GHG absorption varies with the type of forest, but all forests absorb CO2, and the oldest are the most efficient. <u><a href=\"https://www.nature.com/articles/s41558-020-00976-6\">[14]</a></u></p>",
+     "col": "2/9",
+     "row": "28/29"
+    },
+    {
+     "type": "text",
+     "html": "<p>With climate change, trees are exposed to more frequent environmental variations and to an overall rise in temperature. For most known tree species, this temperature rise speeds up their growth. Researchers therefore studied the effect of this acceleration on trees' ability to capture CO2 to grow <u><a href=\"https://www.nature.com/articles/s41467-019-10174-4\">[17]</a></u>. By analogy with animals, the trees with the fastest metabolism are generally those that live the shortest, and old trees run at a slower pace. Three hypotheses are then possible, with reality probably being a mix of these situations:</p><ul><li><p>Trees grow faster and reach their final size sooner. Then they go \"dormant\", meaning they keep their final size until they die. So they die at the same size and the same age as before: the \"fixed age\" hypothesis.</p></li><li><p>Trees grow faster throughout their lives and live just as long, so they reach greater heights and capture more C02 to grow. They die at the same age, but taller than before: the \"taller\" hypothesis.</p></li><li><p>Trees grow faster and reach their final size sooner before dying. So they die earlier than before, but at the same size: the \"faster\" hypothesis.</p></li></ul>",
+     "col": "2/9",
+     "row": "29/30"
+    },
+    {
+     "type": "text",
+     "html": "<p>What this team of researchers showed is that the data collected support the third option, leading to faster life cycles for trees under the influence of climate change. They suggest that the turnover rate of trees in forests will increase, without increasing the total amount of carbon stored by trees. Trees are therefore our allies in the fight against climate change, but we must make sure they don't suffer too much from this fierce battle, which would reduce their effectiveness!</p>",
+     "col": "2/9",
+     "row": "30/31"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/hypotheses-Aq2NXrn18oul03Dk.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/9",
+     "row": "32/33"
+    },
+    {
+     "type": "text",
+     "html": "<p>Different hypotheses describing how tree growth adapts to climate change, and in particular to warming. As average temperatures rise, trees will generally grow faster. <u><a href=\"https://www.nature.com/articles/s41467-019-10174-4\">[17]</a></u></p>",
+     "col": "2/9",
+     "row": "33/34"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>Conclusion: let's protect our trees!</strong></h6><p>In conclusion, trees are living things that are hard to define, because they are characterised by incredible diversity. What they all have in common is an ability to thrive over time and to grow slowly, which makes them exceptional witnesses to all the climate events they live through. In particular, studying their rings lets us recover information about temperature or rainfall from several hundred years ago. Old trees are also unique witnesses to natural adaptation, since many animal and plant species have come to colonise their trunks, bark and branches, creating an irreplaceable ecosystem. They are the guardians of their species' genetic heritage, which is vital to preserve, and finally they are formidable players in the fight against climate change thanks to their ability to capture CO2 and use it to grow. Preserving and restoring ancient trees all over the world, in the heart of old-growth forests as well as in tiny islands of nature or along roadsides, is an urgent goal for a sustainable future. <strong>The message seems clear: we must protect our forests, and especially old trees.</strong> We also need to make efforts to better understand how they work, and how they contribute to forests' capacity to adapt to climate change <u><a href=\"https://www.nature.com/articles/s41477-021-01088-5\">[18]</a></u>.</p>",
+     "col": "2/9",
+     "row": "35/36"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong>The orders of magnitude to remember are that </strong><strong>the oldest trees in the world are about 5,000 years old, and that they are the ones that capture the most CO2, since nearly 75% of the carbon is captured in the second half of a tree's life, and as much as 45% in the last quarter!</strong></p><p><em>Marie, PhD student in paleoclimatology and glaciology</em></p><p><em>Elliot, PhD student at the chemistry-biology interface</em></p><p><u>Glossary</u>:</p><p><u>Theory of evolution</u>: Theory initiated in the 19th century by Charles Darwin, which holds that living things evolve through random mutations of the genome that allow them to diverge into different species as new phenotypic traits are gained or lost.</p><p><strong><u>Methylase</u></strong>: Protein naturally present in every animal, whose role is to inactivate certain unnecessary genes in a group of cells by adding a \"methyl\" group to the DNA strands. This irreversible action can also happen by mistake, so the amount of methylated DNA keeps increasing throughout life, and looking at a person's methylation level gives a rough estimate of their age.</p><p><strong><u>Photosynthesis</u></strong>: Biological process taking place alongside respiration in plants, which allows them to produce organic matter to grow from CO2 and water, using solar energy thanks to a protein that converts this energy into chemical energy, chlorophyll.</p><p><u>Chlorophyll</u>: Molecule (or family of molecules) contained in plant cells and involved in photosynthesis. This molecule can trigger a chemical reaction when it captures solar energy. It is also responsible for the green colour of plants.</p><p><u>Sources:</u></p><p><u><a href=\"https://www.geo.fr/animaux/arbres-centenaires-des-tresors-de-biodiversite-159164\">[1]</a></u> Rombier, J. (<strong>2016</strong>) Arbres centenaires : des trésors de biodiversité. <u><a href=\"https://www.geo.fr/animaux/arbres-centenaires-des-tresors-de-biodiversite-159164\">Geo.fr</a></u></p><p><u><a href=\"https://www.livescience.com/are-trees-real\">[2]</a></u> Hamer, A. (<strong>2022</strong>) Do trees exist (scientifically speaking)? <a href=\"http://Livescience.com\">Livescience.com</a></p><p><u><a href=\"https://knowablemagazine.org/content/article/living-world/2018/what-makes-tree-tree\">[3]</a></u><a href=\"https://knowablemagazine.org/content/article/living-world/2018/what-makes-tree-tree\"> </a>Ehrenberg, R. (<strong>2018</strong>) What makes a tree a tree? <a href=\"http://Knowablemagazine.org\">Knowablemagazine.org</a></p><p><u><a href=\"https://extension.usu.edu/forestry/trees-cities-towns/tree-selection/what-is-a-tree\">[4]</a></u> Kuhns, M. (<strong>2021</strong>) What is a tree? Utah State University, Forest State Extension. <u><a href=\"https://extension.usu.edu/forestry/trees-cities-towns/tree-selection/what-is-a-tree#\">extension.usu.edu</a></u></p><p><u><a href=\"https://www.livescience.com/planet-earth/plants/the-oldest-tree-in-the-world-and-the-7-runner-ups\">[5]</a></u> Ofgang, E. (<strong>2023</strong>) The oldest tree in the world (and the 7 runner-ups) <u><a href=\"https://www.livescience.com/planet-earth/plants/the-oldest-tree-in-the-world-and-the-7-runner-ups\">Livescience.com</a></u></p><p><u><a href=\"https://www.youtube.com/watch?v=ZPpYHN-hfDc&amp;t=2162s\">[6]</a></u> Hallé, F. (<strong>2013</strong>) Un playdoyer pour l'arbre. <a href=\"https://www.youtube.com/watch?v=ZPpYHN-hfDc&amp;t=2162s\">https://www.youtube.com/watch?v=ZPpYHN-hfDc&amp;t=2162s</a></p><p><u><a href=\"https://www.medecinesciences.org/en/articles/medsci/full_html/2023/08/msc230101/msc230101.html\">[7]</a></u> Henry, JP. (<strong>2023</strong>) Epigénétique et vieillissement. Med. Sci. (Paris) 39, 732-737. </p><p><u><a href=\"https://link.springer.com/article/10.1007/s10535-016-0638-y#citeas\">[8]</a></u> Ogneva, Z.V., Dubrovina, A.S. and Kiselev, K.V. (<strong>2016</strong>) Age-associated alterations in DNA methylation and expression of methyltransferase and demethylase genes in <em>Arabidopsis thaliana. </em> Biol. Plant. 60, 628-634, doi : 10.1007/s10535-016-0638-y.</p><p><u><a href=\"https://httpshttps://www.nature.com/articles/34325://laviedesidees.fr/Mesurer-l-environnement\">[9]</a></u> Chambers, J.Q., Higuchi, N., and Schimel, J.P. (1998) Ancient trees in Amazonia. Nature 391, 135-136, doi : 10.1038/34325.</p><p><u><a href=\"https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2023-03/datalab_100_bilan_environnemental_ed2021_mars2022_modifie_21mars2023.pdf\">[10]</a></u> Carassou, S. (<strong>2019</strong>) Le Mystère de l'Expansion des Tropiques, <a href=\"https://www.youtube.com/watch?v=zqMmRdsK5WM\">https://www.youtube.com/watch?v=zqMmRdsK5WM</a></p><p><u><a href=\"https://hal.science/hal-01072342/\">[11]</a></u> Carrey, D.R. (<strong>1965</strong>) An Ancient Bristlecone Pine Stand in Eastern Nevada. Ecol S America, doi : 10.2307/1934900.</p><p><u><a href=\"https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-age-tree\">[12]</a> </u>Hanacek, N. (<strong>2023</strong>) How do you measure the age of a tree? nist.gov.</p><p><u><a href=\"https://extension.psu.edu/how-forests-store-carbon\">[13</a>]</u> Norman, C. and Kreye, M. (<strong>2023</strong>) How forests store carbon? PennState Extension. extension.psu.edu</p><p><u><a href=\"https://www.nature.com/articles/s41558-020-00976-6\">[14]</a></u> Harris, N.L., Gibbs, D.A., Baccini, A., et al. (<strong>2021</strong>) Global maps of twenty-first century forest carbon fluxes. Nat. Clim. Chang. 11, 234-240, doi : 10.1038/s41558-020-00976-6</p><p><u><a href=\"https://ourworldindata.org/co2/country/united-states\">[15]</a></u> Ritchie, H. and Roser, M. Our World in Data: <a href=\"https://ourworldindata.org/co2/country/united-states\">https://ourworldindata.org/co2/country/united-states</a></p><p><u><a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181187\">[16]</a></u> Köhl, M., Neupane, P.R., and Lotfiomran, N. (<strong>2017</strong>) The impact of tree age on biomass growth and carbon accumulation capacity: A retrospective analysis using tree ring data of three tropical tree species grown in natural forests of Suriname. PLoS ONE 12(8): e0181187 doi : 10.1371/journal.pone.0181187.</p><p><u><a href=\"https://www.nature.com/articles/s41467-019-10174-4\">[17]</a></u> Büntgen, U., Krusic, P.J, Piermattei, A., et al. (2019) Limited capacity of tree growth to mitigate the global greenhouse effect under predicted warming. Nat. Commun. 10, 2171, doi : 10.1038/s41467-019-10174-4.</p><p><u><a href=\"https://www.nature.com/articles/s41477-021-01088-5\">[18]</a></u> Cannon, C.H., Piovesan, G., and Munné-Bosch S.  (2022) Old and ancient trees are life history lottery winners and vital evolutionary resources for long-term adaptive capacity Nat. Plants 8, 136-145,<u><a href=\"https://doi.org/10.1038/s41477-021-01088-5\">https://doi.org/10.1038/s41477-021-01088-5</a></u></p>",
+     "col": "2/9",
+     "row": "37/38"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Les arbres sont-ils vraiment immortels ?",
+  "url": "https://ordres-de-grandeur.com/les-arbres-sont-ils-vraiment-immortels-",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/mathusalem.jpg-mP4NLaDJXli4R5NO.jpg",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-01-27T00:00:00.000Z",
+  "dateModified": "2024-01-27T00:00:00.000Z",
+  "timeRequired": "PT13M",
+  "articleSection": [
+   "biodiversité",
+   "climat",
+   "environnement"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/mathusalem.jpg-mP4NLaDJXli4R5NO.jpg"
+}

@@ -1,0 +1,144 @@
+{
+ "title": "RNA: The Missing Building Block? | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zphTBm",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "L'ARN : La brique manquante ? | SANTÉ | BIODIVERSITÉ | Elliot Lopez | 3/23/2024 | 10 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zhme95",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/eliott-dWx0kJ3XelSgg2bk.jpg",
+     "alt": "",
+     "href": null,
+     "col": "8/9",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Elliot Lopez</h6>",
+     "col": "8/9",
+     "row": "3/5"
+    },
+    {
+     "type": "text",
+     "html": "<p>PhD student in chemical biology</p>",
+     "col": "8/9",
+     "row": "4/6"
+    },
+    {
+     "type": "image",
+     "src": "https://images.unsplash.com/photo-1525671661040-b38bb04d4968?auto=format&fit=crop&w=812&h=457",
+     "alt": "seven chicken eggs",
+     "href": null,
+     "col": "2/7",
+     "row": "1/9"
+    },
+    {
+     "type": "text",
+     "html": "<p>Various scientific disciplines are joining forces to unravel the mystery of the origins of life on Earth. While archaeologists dig the ground in search of remains left by vanished civilizations, anthropologists try to understand how the human species evolved to become what it is today, and biologists dive into the heart of our cells to study how living things work. Despite these efforts, how life appeared on Earth remains a mystery to be solved (<u><a href=\"https://www.instagram.com/p/CuH2lV8oIP_\">see our video on this topic</a></u>). RNA, less famous than DNA but just as useful, is turning out to be a <u><a href=\"https://www.youtube.com/watch?v=K1xnYFCZ9Yg\">promising lead</a></u> to complete the puzzle.</p><p>This RNA, which you have surely heard of through the RNA vaccines used to fight COVID19, is vital to the functioning of cells and organisms, and I invite you to discover it in this article, which follows on from the article about DNA (available <u><a href=\"https://ordres-de-grandeur.com/quand-la-nature-joue-aux-lego-ladn\">here</a></u>).</p><h6>The chicken-and-egg problem: how did life appear?</h6><p>The discovery of the structure of DNA in 1953 by Watson, Crick, Franklin and Wilkins was rewarded with a Nobel Prize in 1958, and led to many revolutions in the way we explain life and evolution. It was quickly understood that DNA stores the information needed for our development, and that it is passed on from generation to generation. To do this, our cells are able to form new cells to which they pass on all their characteristics, such as the cells that give rise to eggs and sperm.</p><p>However, for this transmission to happen, the cell needs DNA, the big library in which all the information is stored, and <strong><u>proteins*</u></strong>, the workers who toil tirelessly. These two molecules are so complex that it is a priori impossible for them to have appeared on Earth at the same time. When the first forms of life developed, they therefore needed both of these molecules, but one of the two appeared before the other. And in that case, we have no idea how the first cells could have worked. DNA without proteins is a list of instructions with nobody to read or copy it, and proteins without DNA have no idea what they are supposed to do and cannot multiply. Indeed, proteins do not store information and therefore have nothing to pass on to the next generations of proteins. Yet the defining feature of living things is their ability to multiply and reproduce in order to survive. So we go looking for a biological molecule that could store information, a bit like DNA, and that could also perform simple actions, like proteins <u><a href=\"https://www.scientificeuropean.fr/les-sciences/biologie/origine-mol%C3%A9culaire-de-la-vie-ce-qui-a-form%C3%A9-la-premi%C3%A8re-prot%C3%A9ine-adn-ou-arn-ou-une-combinaison-de-ceux-ci\">[1]</a></u>. </p><p>Today, scientists believe that <strong>a third molecule solves this paradox</strong>. And this is where RNA comes in <u><a href=\"https://www.mdpi.com/2075-1729/7/4/48\">[2]</a></u>. This molecule looks a lot like DNA, and can therefore broadly do the same thing. But it is much smaller, and above all it can change shape, which may allow it to move and perform actions, a bit like a protein. In particular, researchers think that some RNAs, probably arriving from space, eventually developed the ability to copy themselves. They store information that they can read themselves to reproduce a number of different actions: that is the basis of life! Now that these RNAs can survive over time by multiplying, all that remains is to wait an extremely long time for certain <strong><u>mutations*</u></strong> to appear, allowing these RNAs to gradually incorporate more and more information and skills: how to create proteins to do the work for them, how to store information in DNA, which is more stable over time, how to protect themselves by hiding inside a cell,...</p><p>Since all these mutations were useful to the RNAs, they were preserved over time. This means that the RNAs that underwent these mutations had a better chance of survival than the others (since they survived better and copied themselves more easily), and so their <strong><u>genetic heritage*</u></strong>, that is, the information they store, was preserved. This is the principle of evolution through <strong><u>natural selection*</u></strong>. </p>",
+     "col": "2/7",
+     "row": "10/12"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/poule-non-ia-A85rKyj0ajuGVWZd.jpg",
+     "alt": "",
+     "href": null,
+     "col": "4/5",
+     "row": "11/13"
+    },
+    {
+     "type": "text",
+     "html": "<p>A bit like the chicken and the egg, where we still wonder which came first, proteins and DNA are two molecules that are essential to life and can hardly exist on their own. But they are so complex that it is impossible for both to have appeared at the same time, by chance, in the same place, so one of them must have come first. Unless a third molecule like RNA, which combines the abilities of DNA and proteins, appeared first and created the other two! Source: <em>The China Fowl. Geo P. Burnham, 1874, BHL Library</em>.</p>",
+     "col": "2/7",
+     "row": "14/15"
+    },
+    {
+     "type": "text",
+     "html": "<h6>The RNA molecule and how it differs from DNA</h6><p>RNA was discovered at the same time as DNA, but it was only studied later, and new uses for it are still being discovered today. This molecule has a structure very similar to DNA, with a few differences:</p><ul><li><p>DNA contains four letters used to write our genes: A, T, C and G. RNA uses almost the same ones, but T has been replaced by U, which is faster to make in the cell, allowing RNA to be produced in very large quantities.</p></li><li><p>DNA has a double helix structure, in which two strands wind around each other. Most of the time, RNA has only one strand, which is unwound and can float inside the cell or change shape depending on its purpose. On the other hand, this single-helix structure makes RNA less sturdy and therefore less stable than DNA.</p></li><li><p>DNA is gigantic, nearly 3 billion letters on each strand inside our cells. RNA, on the other hand, stops at a few hundred or a few thousand letters, and only summarizes certain useful parts of the DNA. It is therefore about a million times smaller, which allows it to leave the nucleus easily.</p></li></ul><p>To sum up, RNA is less stable than DNA, but it is smaller, more mobile, and easier to produce. And thanks to this, it has a huge number of functions in our cells.</p><h6>How RNA is made from DNA</h6><p>To make RNA from DNA, the cell has several specialized proteins that allow it to carry out this complex mechanism, <u>transcription*</u>. These different proteins work together, and it is their combined action that makes it possible to create RNA from DNA. The most important protein is called <u>RNA polymerase*</u>. Its role is to read the DNA letter by letter and to make the complementary letter for the RNA. As a reminder, the letters are complementary in pairs, meaning that A always binds to T, and C always to G. RNA polymerase therefore chooses the letter complementary to the one it reads, except that since it is creating RNA, it replaces all the T letters with U, which is easier to make, to save time!</p><p>This protein is backed by a crack team: first, some proteins show it the way so that it knows which part of the DNA to copy, otherwise it would spend ages on it. Other proteins allow it to stay attached to the DNA while it does its job, so it does not drift away. Finally, some proteins are in charge of bringing it the materials it needs to build the RNA chain efficiently <u><a href=\"https://www.studocu.com/fr/document/universite-de-franche-comte/genetique-moleculaire/chapitre-4-maturation-arn-partie-1/26658890\">[3]</a></u>.</p><p>Thanks to all this, a human cell is able to build RNA molecules at a rate of about 1,000 to 6,000 letters per minute <u><a href=\"https://www.nature.com/articles/nrm3953#citeas\">[4]</a></u>. To make RNAs, which are at most a few thousand letters long, this would take a few minutes. But if it ever took it into its head to copy the entire DNA, a million times longer, it would take nearly 2 years!</p><h6>A true do-it-all machine</h6><p>The best-known role of RNA, the one that was discovered first, is that of messenger <u><a href=\"https://www.nature.com/articles/190576a0#citeas\">[5]</a></u>. Messenger RNA, or mRNA, is produced in the nucleus, and copies a small useful sequence of DNA before leaving the nucleus, where it will be read to produce proteins. More generally, messenger RNA is the one that is read to produce proteins, and it is used for example by some viruses and bacteria to reproduce inside our cells. Since it is not very stable, it is eliminated very quickly after being read in the cell; its lifetime in the cell is limited and the cell constantly produces new messenger RNAs.</p>",
+     "col": "2/7",
+     "row": "16/18"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/mission-impossible-final-YrDXvB1gyofgZejx.png",
+     "alt": "",
+     "href": null,
+     "col": "3/6",
+     "row": "17/19"
+    },
+    {
+     "type": "text",
+     "html": "<p>Messenger RNA copies a useful part of the DNA in the nucleus. For example, for eye cells, it only retrieves the part of the DNA that corresponds to eye color, or eye shape. For the skin, on the other hand, it needs to retrieve the information that describes skin color, but also hair, moles... It then leaves the cell nucleus, where it is read by a group of proteins that build a new protein based on the messenger RNA sequence. Once its job as a messenger is done, the messenger RNA is quickly destroyed in the cell because it is not very stable over time. A bit like a message in Mission Impossible... Source: <em>Instructables.com</em>.</p>",
+     "col": "2/7",
+     "row": "20/21"
+    },
+    {
+     "type": "text",
+     "html": "<p>RNA can also act as a <u>catalyst*</u>, that is, a reaction accelerator. In practice, thanks to its ability to change shape, RNA can speed up certain processes inside the cell, for example by helping proteins come into contact, or by pulling on pieces of proteins until they separate. There are also interfering RNAs, which attach themselves to other RNAs to stop them from working. These interfering RNAs make it possible to regulate the action of other RNAs over time, to adapt it to our rhythm of life (producing fewer proteins when we need fewer of them, for example). And that is not all: new forms of RNA that potentially have other roles, such as acting as a guide, are still being found today!</p><h6>Medical potential to be tapped</h6><p>In the end, RNA is a small molecule with more than one trick up its sleeve. Since the <u><a href=\"https://www.pasteur.fr/fr/journal-recherche/actualites/decouverte-arn-messager-1961\">discovery of messenger RNA </a></u>in 1961 by researchers at the Institut Pasteur <u><a href=\"https://www.sciencedirect.com/science/article/abs/pii/S0022283661800727?via%3Dihub\">[6]</a></u>, biology quickly took an interest in this molecule for its potential therapeutic applications. The <strong>development of RNA vaccines</strong>, which matured over decades and was suddenly thrust into the spotlight during the last global pandemic, shows that this small molecule still has a bright future ahead of it, but that will be the story of a future article!</p><p><strong><br/>The orders of magnitude to remember are: </strong></p><ul><li><p>A cell can copy about 1,000 to 6,000 bases per minute to make RNA.</p></li><li><p>RNA is about a million times smaller than DNA.</p></li></ul><p>Elliot, PhD student at the chemistry-biology interface</p><p><u>Glossary</u>:</p><p><u>Protein: </u>Molecule present in all living things. Made of amino acids chained together as a polymer, it has a very specific function within the cell.</p><p><u>Mutation: </u>Abnormal change in part of the DNA caused by an outside action or a copying error.</p><p><u>Genetic heritage: </u>All the information contained in the DNA of a living being, that is, all its genes, which it can pass on to future generations. </p><p><u>Natural selection: </u>Transmission to future generations of certain versions of genes that give an advantage to the individuals who carry them, for example by making it easier for them to reproduce or feed. These advantageous versions of genes are therefore statistically more likely to be passed on to individuals who will survive, and thus to keep existing in future generations.</p><p><u>Transcription: </u>Step in which a strand of RNA is created from the reading of DNA by proteins in the nucleus.</p><p><u>RNA polymerase: </u>Protein present in our cells that is in charge of producing our various RNAs from the DNA contained in the nucleus.</p><p><u>Catalyst: </u>Compound that speeds up a chemical or biological reaction without itself being part of the reaction. The compound is therefore recovered intact at the end of the reaction.</p><p><u>Sources:</u></p><p>[1] Soni, R. Origine moléculaire de la vie : qu'est ce qui s'est formé en premier ? Protéine, ADN ou ARN ou une combinaison de ceux-ci ? <em>Scientificeuropean.fr</em>  (<strong>2020</strong>).</p><p>[2] Szilágyi, A.; Zachar, I.; Scheuring, I.; Kun, Á.; Könnyű, B.; Czárán, T. Ecology and Evolution in the RNA World Dynamics and Stability of Prebiotic Replicator Systems. <em>Life</em> (<strong>2017</strong>), 7, 48. https://doi.org/10.3390/life7040048</p><p>[3] Radom, J. Cours de génétique moléculaire. <em>Université de Franche-Comté.</em></p><p>[4] Jonkers, I., Lis, J. Getting up to speed with transcription elongation by RNA polymerase II. <em>Nat. Rev. Mol. Cell. Biol. </em>(<strong>2015</strong>) 16, 167-177. https://doi.org/10.1038/nrm3953 </p><p>[5] Brenner, S., Jacob, F. &amp; Meselson, M. An Unstable Intermediate Carrying Information from Genes to Ribosomes for Protein Synthesis. <em>Nature  </em>(<strong>1961</strong>) 190, 576-581. https://doi.org/10.1038/190576a0.</p><p>[6] Jacob, F. &amp; Monod, J. Genetic regulatory mechanisms in the synthesis of proteins. <em>J. Mol Biol.</em> (<strong>1961</strong>) 318-56. doi: 10.1016/s0022-2836(61)80072-7.</p>",
+     "col": "2/7",
+     "row": "22/23"
+    },
+    {
+     "type": "button",
+     "text": "Support ODG",
+     "href": null,
+     "col": "8/9",
+     "row": "7/8"
+    }
+   ]
+  },
+  {
+   "id": "zUGuLi",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden"
+   ],
+   "items": [],
+   "raw_text": "1 | 2 | 3 | 4 | 9",
+   "links": [],
+   "imgs": []
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "L'ARN : La brique manquante ?",
+  "url": "https://ordres-de-grandeur.com/larn-la-brique-manquante-",
+  "image": "https://images.unsplash.com/photo-1525671661040-b38bb04d4968?auto=jpeg&fit=crop&w=1200&h=630",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-03-23T00:00:00.000Z",
+  "dateModified": "2024-03-23T00:00:00.000Z",
+  "timeRequired": "PT10M",
+  "articleSection": [
+   "santé",
+   "biodiversité"
+  ]
+ },
+ "og_image": "https://images.unsplash.com/photo-1525671661040-b38bb04d4968?auto=jpeg&fit=crop&w=1200&h=630",
+ "en_title": "RNA: the missing building block?"
+}
