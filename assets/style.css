@@ -322,3 +322,6 @@ img.book-cover { aspect-ratio: auto; height: auto; object-fit: contain; border-r
   .scale b { font-size: 22px; min-width: 96px; white-space: nowrap; }
   .scale span { font-size: 16px; }
 }
+
+/* Arthur's portrait: keep the whole head in square / round crops */
+img[src*="unnamed-m7v31zd1eetylex0"] { object-position: 50% 12%; }
