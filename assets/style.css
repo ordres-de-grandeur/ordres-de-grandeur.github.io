@@ -193,3 +193,10 @@ section { margin: 0 auto 72px; }
   .foot { grid-template-columns: 1fr; gap: 28px; }
   .hero-img figcaption { left: 12px; }
 }
+
+/* chapters list on /livre/ */
+.book-details { color: var(--ink-soft); font-size: 16px; }
+.chapters { list-style: none; counter-reset: ch; padding: 0; margin: 0; border-top: 1px solid var(--line); }
+.chapters li { counter-increment: ch; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.chapters li span::before { content: counter(ch) ". "; color: var(--green); font-weight: 700; }
+.chapters small { color: var(--ink-soft); white-space: nowrap; }

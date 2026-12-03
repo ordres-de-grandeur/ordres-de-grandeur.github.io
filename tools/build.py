@@ -27,12 +27,21 @@ EMAIL = 'ordresdegrandeur@gmail.com'
 # --- Le livre : à compléter (les valeurs None affichent un texte provisoire) ---
 BOOK = {
     'title': 'De la fourmi à la galaxie',
-    'subtitle': None,       # ex. 'Le monde raconté par les nombres'
-    'publisher': None,      # ex. 'Éditions ...'
-    'date': None,           # ex. 'Sortie le 15 octobre 2026'
-    'pitch': None,          # 2-3 phrases de présentation
-    'cover': None,          # ex. '/assets/livre-couverture.jpg'
-    'buy_url': None,        # lien librairie / éditeur
+    'subtitle': "100 questions pour comprendre la vie, la Terre, l'infini et au-delà",
+    'publisher': 'Vuibert',
+    'date': 'Paru en octobre 2026',
+    'pitch': ("En 100 histoires courtes et sourcées, on part à la découverte des ordres de grandeur "
+              "qui structurent notre monde : santé, faune et flore, climat, pollution, énergie, "
+              "technologies, espace. Chaque chapitre répond à une question simple en apparence, "
+              "pour mesurer, comparer et s'étonner."),
+    'cover': '/assets/livre-couverture.jpg',
+    'buy_url': 'https://www.vuibert.fr/livre/9782311152050-de-la-fourmi-a-la-galaxie',
+    'extract_url': 'https://fr.calameo.com/read/0000158560953869a03c3',
+    'details': '272 pages · broché · 21,90 € · ebook 15,99 € · ISBN 978-2-311-15205-0',
+    'chapters': [('Des atomes aux cellules', 12), ('Les mystères du corps humain', 15),
+                 ('Le grand inventaire du vivant', 12), ('La planète Terre', 16), ("L'anthropocène", 17),
+                 ('Énergie et ressources', 10), ("Du système solaire à l'Univers", 11),
+                 ("La science de l'imaginaire", 7)],
 }
 SCALE = [('10⁻⁶ m', 'une bactérie'), ('10⁰ m', 'un humain'), ('10⁷ m', 'la Terre'),
          ('10¹¹ m', 'Terre - Soleil'), ('10²⁶ m', "l'univers observable")]
@@ -327,10 +336,12 @@ def livre_page():
 <section class="flow">
   <h2>Le livre en quelques mots</h2>
   <p>{book_val('pitch', 'Présentation détaillée du livre.')}</p>
+  <p class="book-details">{BOOK.get('details', '')}</p>
+  <h2>Au sommaire</h2>
+  <ol class="chapters">{"".join(f'<li><span>{t}</span><small>{n} questions</small></li>' for t, n in BOOK['chapters'])}</ol>
+  <p class="cta"><a class="btn btn-ghost" href="{BOOK['extract_url']}" target="_blank" rel="noopener">Feuilleter un extrait</a></p>
   <h2>Les auteurs</h2>
   <p>Baptiste Arnaud, Niels Dutrievoz et Arthur Gublin, le trio derrière Ordres de grandeur. <a href="/a-propos/">En savoir plus sur nous &rarr;</a></p>
-  <h2>Presse et rencontres</h2>
-  <p><span class="todo">Dates de dédicaces, conférences, interviews...</span></p>
 </section>'''
     write('livre', page('livre', 'Le livre | Ordres de grandeur', 'Le livre Ordres de grandeur.', body, None, 'livre'))
 
