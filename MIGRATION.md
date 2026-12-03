@@ -6,6 +6,9 @@ Situation au 3 décembre 2026 :
 - site actuel : Hostinger Website Builder
 - e-mails : des enregistrements MX pointent vers Hostinger (`mx1/mx2.hostinger.com`)
 
+> Note : `ordres-de-grandeur` est un compte utilisateur GitHub (créé le 03/12/2026), pas une organisation.
+> Pour Baptiste et Arthur : dépôt -> Settings -> Collaborators.
+
 ## 1. Créer l'organisation et le dépôt (sur github.com)
 
 1. github.com -> **+** -> **New organization** -> plan Free -> nom `ordres-de-grandeur`

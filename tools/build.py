@@ -9,7 +9,7 @@ CONTENT = os.path.join(ROOT, 'content')
 IMG_DIR = os.path.join(ROOT, 'assets', 'img')
 SITE = 'https://ordres-de-grandeur.com'
 
-NAV = [('', 'Accueil'), ('a-propos', 'À propos'), ('videos', 'Vidéos'), ('collaboration', 'Collaboration'),
+NAV = [('', 'Accueil'), ('livre', 'Le livre'), ('a-propos', 'À propos'), ('videos', 'Vidéos'), ('collaboration', 'Collaboration'),
        ('articles', 'Articles'), ('sources', 'Sources'), ('on-parle-de-nous', 'On parle de nous'),
        ('nous-soutenir', 'Nous soutenir')]
 CATEGORIES = [('biodiversite', 'Biodiversité'), ('climat', 'Climat'), ('economie', 'Économie'), ('energie', 'Énergie'),
@@ -23,6 +23,20 @@ SOCIALS = [
     ('YouTube', 'https://www.youtube.com/channel/UCNPdba03cxe7FPVCi4QdW-A', '<path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/>'),
 ]
 EMAIL = 'ordresdegrandeur@gmail.com'
+
+# --- Le livre : à compléter (les valeurs None affichent un texte provisoire) ---
+BOOK = {
+    'title': None,          # ex. 'Ordres de grandeur'
+    'subtitle': None,       # ex. 'Le monde raconté par les nombres'
+    'publisher': None,      # ex. 'Éditions ...'
+    'date': None,           # ex. 'Sortie le 15 octobre 2026'
+    'pitch': None,          # 2-3 phrases de présentation
+    'cover': None,          # ex. '/assets/livre-couverture.jpg'
+    'buy_url': None,        # lien librairie / éditeur
+}
+SCALE = [('10⁻⁶ m', 'une bactérie'), ('10⁰ m', 'un humain'), ('10⁷ m', 'la Terre'),
+         ('10¹¹ m', 'Terre - Soleil'), ('10²⁶ m', "l'univers observable")]
+PRESS = ['La Recherche', 'Le Point', 'Bayard Jeunesse', 'Phosphore', 'Notre Temps', 'Allociné']
 LOGO_SRC = 'https://assets.zyrosite.com/meP3a61oBWIyQl9p/whatsapp-image-2023-01-31-at-10.35.51-YleL0pw0q9SBkorN.jpeg'
 SOURCES_DOC = 'https://docs.google.com/document/d/e/2PACX-1vQot8qYcPAcYWUf3gUIaQooRFd7RmAEP6KBMfOSjPEj6OJC6y1B7Q5NKpHoOvOLBLPQKV4SYFPJ-J-7/pub?embedded=true'
 TIPEEE = 'https://fr.tipeee.com/ordres-de-grandeur'
@@ -64,6 +78,7 @@ def page(slug, title, description, body, image=None, active=None):
         f'<li><a href="/{s + "/" if s else ""}"{" aria-current=\"page\"" if s == active else ""}>{l}</a></li>' for s, l in NAV)
     socials = '\n'.join(
         f'<a href="{u}" target="_blank" rel="noopener" aria-label="{n}"><svg viewBox="0 0 24 24" aria-hidden="true">{p}</svg></a>' for n, u, p in SOCIALS)
+    foot_nav = ''.join(f'<li><a href="/{s_ + "/" if s_ else ""}">{l}</a></li>' for s_, l in NAV)
     og_img = f'<meta property="og:image" content="{SITE}{image}">' if image else ''
     return f'''<!doctype html>
 <html lang="fr">
@@ -86,21 +101,33 @@ def page(slug, title, description, body, image=None, active=None):
 </head>
 <body>
 <header class="site-header">
-  <a class="logo" href="/"><img src="/assets/logo.jpeg" alt="Ordres de grandeur" width="160" height="69"></a>
+  <div class="bar">
+  <a class="logo" href="/"><img src="/assets/logo.jpeg" alt="Ordres de grandeur" width="112" height="50"></a>
   <button class="burger" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded', this.getAttribute('aria-expanded')!=='true')"><span></span><span></span><span></span></button>
   <nav><ul>
 {nav}
   </ul></nav>
+  </div>
 </header>
 <main>
 {body}
 </main>
 <footer class="site-footer">
-  <h4>Suivez nous sur nos réseaux sociaux</h4>
-  <div class="socials">
+  <div class="foot">
+    <div>
+      <p class="foot-brand">Ordres de grandeur</p>
+      <p>Le monde raconté par les nombres. Vulgarisation scientifique, en vidéos, en articles et en livre.</p>
+    </div>
+    <nav aria-label="Pied de page"><ul>{foot_nav}</ul></nav>
+    <div>
+      <p class="foot-title">Nous suivre</p>
+      <div class="socials">
 {socials}
+      </div>
+      <p>Contact : <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+    </div>
   </div>
-  <p>contact : <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+  <p class="copy">© {datetime.date.today().year} Ordres de grandeur</p>
 </footer>
 </body>
 </html>
@@ -177,10 +204,15 @@ def parse_article(name, d):
     read = next((p for p in rest if 'min' in p), '')
     date = datetime.date.fromisoformat(d['ld']['datePublished'][:10])
     body_blocks = [b for b in d['blocks'] if b['items'] and not is_footer_block(b)]
+    # author sidebar = narrow column(s) holding an author name (<h6>)
+    items = [it for b in body_blocks for it in b['items']]
+    side_cols = {colspan(i)[0] for i in items
+                 if i['type'] == 'text' and colspan(i)[1] == 1 and i['html'].startswith('<h6>')}
+    # a column holding most of the content is the article body, not a sidebar
+    side_cols = {c for c in side_cols if sum(colspan(i)[0] == c for i in items) < 0.4 * len(items)}
     side, main = [], []
-    for b in body_blocks:
-        for it in b['items']:
-            (side if colspan(it)[1] == 1 and it['type'] in ('image', 'text') else main).append(it)
+    for it in items:
+        (side if colspan(it)[1] == 1 and colspan(it)[0] in side_cols and it['type'] in ('image', 'text') else main).append(it)
     # drop trailing "Nos derniers articles" heading (we render our own list)
     main = [i for i in main if not (i['type'] == 'text' and 'derniers articles' in i['html'])]
     cover = d.get('og_image') or d['ld'].get('image')
@@ -199,9 +231,11 @@ def card_list(arts):
         cats = ' · '.join(a['cats'])
         out.append(f'''<a class="post-card" href="/{a["slug"]}/">
   <img src="{local_img(a["cover"])}" alt="" loading="lazy">
+  <div class="post-card-body">
   <span class="cat">{cats}</span>
   <h3>{html.escape(a["title"])}</h3>
-  <span class="author">{html.escape(a["author"])}</span>
+  <span class="author">{html.escape(a["author"])} · {fr_date(a["date"])}</span>
+  </div>
 </a>''')
     return '<div class="post-grid">' + '\n'.join(out) + '</div>'
 
@@ -245,6 +279,62 @@ def render_article(a, latest):
     return page(a['slug'], f'{a["title"]} | Ordres de grandeur', a['description'], body, local_img(a['cover']), 'articles')
 
 
+# ---------------------------------------------------------------- book
+def book_val(key, placeholder):
+    v = BOOK.get(key)
+    return v if v else f'<span class="todo">{placeholder}</span>'
+
+
+def book_cover():
+    if BOOK.get('cover'):
+        return f'<img class="book-cover" src="{BOOK["cover"]}" alt="Couverture du livre">'
+    return '<div class="book-cover book-cover--placeholder"><span>Ordres<br>de<br>grandeur</span><small>couverture à venir</small></div>'
+
+
+def book_buttons():
+    buy = BOOK.get('buy_url')
+    b = f'<a class="btn btn-light" href="{buy}" target="_blank" rel="noopener">Commander le livre</a>' if buy else '<span class="btn btn-light is-disabled">Commande bientôt disponible</span>'
+    return b
+
+
+def book_feature():
+    return f'''<section class="book-feature">
+  <div class="book-inner">
+    {book_cover()}
+    <div>
+      <p class="eyebrow">Nouveau · Le livre</p>
+      <h2>{book_val('title', 'Titre du livre')}</h2>
+      <p class="book-sub">{book_val('subtitle', 'Sous-titre')}</p>
+      <p>{book_val('pitch', 'Présentation du livre en deux ou trois phrases : ce qu’on y apprend, pour qui, et pourquoi il prolonge nos vidéos.')}</p>
+      <p class="book-meta">{book_val('publisher', 'Éditeur')} · {book_val('date', 'Date de sortie')}</p>
+      <p class="cta">{book_buttons()}<a class="btn btn-ghost-light" href="/livre/">En savoir plus</a></p>
+    </div>
+  </div>
+</section>'''
+
+
+def livre_page():
+    body = f'''<section class="book-hero wide">
+  {book_cover()}
+  <div>
+    <p class="eyebrow">Le livre</p>
+    <h1>{book_val('title', 'Titre du livre')}</h1>
+    <p class="book-sub">{book_val('subtitle', 'Sous-titre')}</p>
+    <p class="book-meta">{book_val('publisher', 'Éditeur')} · {book_val('date', 'Date de sortie')}</p>
+    <p class="cta">{book_buttons().replace('btn-light', '')}</p>
+  </div>
+</section>
+<section class="flow">
+  <h2>Le livre en quelques mots</h2>
+  <p>{book_val('pitch', 'Présentation détaillée du livre.')}</p>
+  <h2>Les auteurs</h2>
+  <p>Baptiste Arnaud, Niels Dutrievoz et Arthur Gublin, le trio derrière Ordres de grandeur. <a href="/a-propos/">En savoir plus sur nous &rarr;</a></p>
+  <h2>Presse et rencontres</h2>
+  <p><span class="todo">Dates de dédicaces, conférences, interviews...</span></p>
+</section>'''
+    write('livre', page('livre', 'Le livre | Ordres de grandeur', 'Le livre Ordres de grandeur.', body, None, 'livre'))
+
+
 # ---------------------------------------------------------------- main
 def main():
     names = [os.path.basename(f)[:-5] for f in glob.glob(os.path.join(CONTENT, '*.json'))]
@@ -267,12 +357,41 @@ def main():
             h1 = next(i for i in hero if i['type'] == 'text' and '<h1' in i['html'])
             img = next(i for i in hero if i['type'] == 'image')
             txt = [i for i in hero if i['type'] == 'text' and i is not h1]
-            body = f'''<section class="hero">{fix_links(h1["html"])}{render_item(img)}{"".join(render_item(t) for t in txt)}</section>
-<section class="home-videos"><h2><a href="/videos/">Vidéos</a></h2>
-<p>Retrouve toutes nos vidéos sur nos réseaux sociaux.</p>
-<p class="btn-row"><a class="btn" href="{INSTAGRAM}" target="_blank" rel="noopener">Voir nos vidéos sur Instagram</a></p></section>
-<section class="home-articles"><h2><a href="/articles/">Articles</a></h2>{card_list(arts[:8])}
-<p class="btn-row"><a class="btn" href="/articles/">Tous les articles</a></p></section>'''
+            paras = re.findall(r'<p>.*?</p>', ''.join(fix_links(t['html']) for t in txt), re.S)
+            scale = ''.join(f'<li><b>{v}</b><span>{l}</span></li>' for v, l in SCALE)
+            press = ''.join(f'<li>{p}</li>' for p in PRESS)
+            chips = ''.join(f'<a class="chip" href="/{s_}/">{l}</a>' for s_, l in CATEGORIES)
+            socials_btns = ''.join(f'<a class="btn btn-ghost" href="{u}" target="_blank" rel="noopener">{nm}</a>' for nm, u, _ in SOCIALS[:3] + SOCIALS[4:])
+            body = f'''<section class="hero wide">
+  <div class="hero-text">
+    <p class="eyebrow">Vulgarisation scientifique</p>
+    <h1>Le monde raconté<br>par les <em>nombres</em></h1>
+    <div class="lead">{paras[0] if paras else ""}</div>
+    <p class="cta"><a class="btn" href="/livre/">Découvrir le livre</a><a class="btn btn-ghost" href="/articles/">Lire nos articles</a></p>
+  </div>
+  <figure class="hero-img"><img src="{local_img(img["src"])}" alt="Baptiste, Niels et Arthur, l'équipe d'Ordres de grandeur"><figcaption>10<sup>n</sup></figcaption></figure>
+</section>
+<section class="scale wide" aria-label="Échelle des ordres de grandeur"><ol>{scale}</ol></section>
+{book_feature()}
+<section class="mission">
+  <h2>Notre démarche</h2>
+  {"".join(paras[1:])}
+</section>
+<section class="home-articles wide">
+  <div class="section-head"><h2>Derniers articles</h2><a href="/articles/">Tous les articles &rarr;</a></div>
+  <nav class="chips chips-left">{chips}</nav>
+  {card_list(arts[:6])}
+</section>
+<section class="press wide">
+  <p class="eyebrow">Ils parlent de nous</p>
+  <ul>{press}</ul>
+  <p><a href="/on-parle-de-nous/">Voir les articles de presse &rarr;</a></p>
+</section>
+<section class="videos-cta wide">
+  <h2>Nos vidéos</h2>
+  <p>Des formats courts pour explorer, en une minute, l'infiniment petit et l'infiniment grand.</p>
+  <p class="cta">{socials_btns}</p>
+</section>'''
         elif n == 'videos':
             body = render_block(blocks[0]) + f'<p class="btn-row"><a class="btn" href="{INSTAGRAM}" target="_blank" rel="noopener">Voir nos vidéos sur Instagram</a></p>'
         elif n == 'articles':
@@ -293,9 +412,10 @@ def main():
         active = slug if slug in dict(NAV) else ('articles' if n in cat_slugs else None)
         write(slug, page(slug, title, d.get('description', ''), body, None, active))
 
+    livre_page()
     # 404 + sitemap
     write_404()
-    urls = [''] + [n for n in names if n != 'index']
+    urls = ['', 'livre'] + [n for n in names if n != 'index']
     with open(os.path.join(ROOT, 'sitemap.xml'), 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         f.write(''.join(f'<url><loc>{SITE}/{u + "/" if u else ""}</loc></url>\n' for u in sorted(urls)))
