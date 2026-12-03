@@ -286,3 +286,7 @@ main .press-featured-src, main .collab-facts span, main .chips, main .card .link
 
 /* zoomable images */
 .zoomable, main figure img:not(a img), .post-body img:not(a img) { cursor: zoom-in; }
+
+/* narrow text sections: keep a readable width but align on the page's left edge */
+.flow, .mission, .press-hero, .collab-hero { margin-left: 0; margin-right: auto; }
+.flow figure img { margin-left: 0; }
