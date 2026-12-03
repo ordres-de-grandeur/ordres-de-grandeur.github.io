@@ -34,7 +34,7 @@
     },
     {
      "type": "text",
-     "html": "<h6>Baptiste Arnaud</h6><p><strong>PhD student at the Institut Pasteur</strong></p><p>Background: ENS Paris-Saclay, Agrégation in Biology, Master's in Immunology</p><p>I love science and poetry. I also enjoy photography, handball, drums and CS2.</p><p><u><a href=\"https://www.linkedin.com/in/baptiste-arnaud-4b7865177/\">Linkedin</a></u></p>",
+     "html": "<h6>Baptiste Arnaud</h6><p><strong>PhD student at the Institut Pasteur</strong></p><p>Background: ENS Paris-Saclay, Agrégation in Biology, Master's in Immunology</p><p>I love science and poetry. I also enjoy photography, handball, drums and CS2.</p><p class=\"links\"><a href=\"https://www.linkedin.com/in/baptiste-arnaud-4b7865177/\">LinkedIn</a></p>",
      "col": "1/2",
      "row": "6/8"
     },
@@ -62,7 +62,7 @@
     },
     {
      "type": "text",
-     "html": "<h6>Arthur Gublin</h6><p><strong>Engineer doing a PhD in physics at the CEA</strong></p><p>Background: ENS Paris Saclay, Master's in Physics</p><p>I love hiking, mountaineering, caving and adventure in general. And of course I spend my time telling scientific anecdotes and calculating useless things.</p><p><u><a href=\"https://www.linkedin.com/in/arthur-gublin-909198119/?originalSubdomain=fr\">Linkedin</a></u></p>",
+     "html": "<h6>Arthur Gublin</h6><p><strong>Engineer doing a PhD in physics at the CEA</strong></p><p>Background: ENS Paris Saclay, Master's in Physics</p><p>I love hiking, mountaineering, caving and adventure in general. And of course I spend my time telling scientific anecdotes and calculating useless things.</p><p class=\"links\"><a href=\"https://www.linkedin.com/in/arthur-gublin-909198119/?originalSubdomain=fr\">LinkedIn</a></p>",
      "col": "5/6",
      "row": "7/9"
     }

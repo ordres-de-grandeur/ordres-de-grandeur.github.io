@@ -34,7 +34,7 @@
     },
     {
      "type": "text",
-     "html": "<h6>Baptiste Arnaud</h6><p><strong>Doctorant à l'Institut Pasteur</strong></p><p>Parcours : ENS Paris-Saclay, Agrégé de Biologie, Master d'Immunologie</p><p>J'adore les sciences et la poésie. J'aime aussi la photographie, le handball, la drum et CS2.</p><p><u><a href=\"https://www.linkedin.com/in/baptiste-arnaud-4b7865177/\">Linkedin</a></u></p>",
+     "html": "<h6>Baptiste Arnaud</h6><p><strong>Doctorant à l'Institut Pasteur</strong></p><p>Parcours : ENS Paris-Saclay, Agrégé de Biologie, Master d'Immunologie</p><p>J'adore les sciences et la poésie. J'aime aussi la photographie, le handball, la drum et CS2.</p><p class=\"links\"><a href=\"https://www.linkedin.com/in/baptiste-arnaud-4b7865177/\">LinkedIn</a></p>",
      "col": "1/2",
      "row": "6/8"
     },
@@ -62,7 +62,7 @@
     },
     {
      "type": "text",
-     "html": "<h6>Arthur Gublin</h6><p><strong>Ingénieur en thèse de physique au CEA</strong></p><p>Parcours : ENS Paris Saclay, Master de Physique</p><p>J’aime la randonnée, l'alpinisme, l’exploration souterraine et l'aventure en général. Puis bien sûr je passe mon temps à raconter des anecdotes scientifiques et calculer des trucs inutiles.</p><p><u><a href=\"https://www.linkedin.com/in/arthur-gublin-909198119/?originalSubdomain=fr\">Linkedin</a></u></p>",
+     "html": "<h6>Arthur Gublin</h6><p><strong>Ingénieur en thèse de physique au CEA</strong></p><p>Parcours : ENS Paris Saclay, Master de Physique</p><p>J’aime la randonnée, l'alpinisme, l’exploration souterraine et l'aventure en général. Puis bien sûr je passe mon temps à raconter des anecdotes scientifiques et calculer des trucs inutiles.</p><p class=\"links\"><a href=\"https://www.linkedin.com/in/arthur-gublin-909198119/?originalSubdomain=fr\">LinkedIn</a></p>",
      "col": "5/6",
      "row": "7/9"
     }
