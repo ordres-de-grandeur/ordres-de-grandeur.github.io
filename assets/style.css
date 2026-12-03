@@ -293,3 +293,6 @@ main .press-featured-src, main .collab-facts span, main .chips, main .card .link
 
 /* book cover: show the whole cover (its own 5:7 ratio), no cropping */
 img.book-cover { aspect-ratio: auto; height: auto; object-fit: contain; border-radius: 4px; }
+
+/* text sections use the full content width, like the rest of the page */
+.flow, .mission, .press-hero, .collab-hero { max-width: none; }
