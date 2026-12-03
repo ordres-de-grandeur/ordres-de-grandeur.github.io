@@ -1,0 +1,190 @@
+{
+ "title": "Comment avoir frais l'été en respectant la planète ? | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zAXM3D",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "Comment avoir frais l'été en respectant la planète ? | CLIMAT | ÉNERGIE | ENVIRONNEMENT | Elliot Lopez | 12/2/2023 | 9 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zgfyIc",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://images.unsplash.com/photo-1568634697393-0165d25e7acb?auto=format&fit=crop&w=812&h=344",
+     "alt": "four outdoor AC unit",
+     "href": null,
+     "col": "2/10",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<p>Alors que l’on bat des records de chaleur aux quatre coins du globe chaque été, comment survivre à ces températures extrêmes à moindre coût pour l’environnement ?</p>",
+     "col": "1/12",
+     "row": "4/5"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/montage-climatisation-YbNZJak8KQt7oBW8.png",
+     "alt": "",
+     "href": null,
+     "col": "1/12",
+     "row": "6/7"
+    },
+    {
+     "type": "text",
+     "html": "<p>Exemples de climatiseurs mobile (à gauche, provient de espace-aubade.fr) ou fixe (à droite, provient de marieclaire.fr). </p>",
+     "col": "3/9",
+     "row": "7/8"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>Il y a plusieurs types de climatiseurs en France, qui polluent tous l'environnement.</strong></h6>",
+     "col": "1/12",
+     "row": "9/10"
+    },
+    {
+     "type": "text",
+     "html": "<p>En France, un rapport de <strong><u>l’ADEME</u></strong>*<strong> </strong>publié en 2020 estime que près de 25% des ménages français sont équipés d’un système de climatisation <u><a href=\"https://librairie.ademe.fr/changement-climatique-et-energie/4745-la-climatisation-de-confort-dans-les-batiments-residentiels-et-tertiaires.html\">[1]</a></u>. Par ailleurs, 40% des bâtiments de santé (hôpital, résidence médicalisée…) et 7% des bâtiments éducatifs en sont également dotés. Il existe plusieurs grandes familles, dont les les climatiseurs <strong>mobiles </strong>et les climatiseurs <strong>réversibles</strong>.  En réalité, il existe aussi des climatiseurs monobloc et split, mais nous n'en parlerons pas ici. Pour les climatiseurs réversibles, deux unités sont installées, une à l'intérieur de la maison et l'autre à l'extérieur. L'avantage du climatiseur réversible, c'est qu'il peut aussi chauffer ! </p><p>Les climatiseurs fonctionnent sur le principe d’une pompe à chaleur (PAC), c’est-à-dire qu’ils utilisent un fluide, dit <strong><u>frigorigène</u></strong>*, qui subit des cycles de changement de pression et température afin de transporter la chaleur d’un bout à l’autre du dispositif. Les PAC de chauffage et le frigidaire sont d'ailleurs des machines qui fonctionnent sur le même principe. On estime que les climatiseurs contribuent à environ 5% des émissions de gaz à effets de serre (GES) imputables à l’électricité en France, soit 0.9 million de tonnes de <strong><u>CO</u></strong><strong><u>2e</u>*</strong><strong> </strong>par an<strong> </strong><u><a href=\"https://librairie.ademe.fr/changement-climatique-et-energie/4745-la-climatisation-de-confort-dans-les-batiments-residentiels-et-tertiaires.html\">[1]</a></u>. Cela est dû à l’électricité qu’ils consomment, surtout dans le cas des <strong>climatiseurs mobiles qui consomment plus de deux fois </strong><strong>plus que les PAC</strong>, mais aussi au fluide frigorigène à l’intérieur. Ce liquide a la propriété de facilement capter la chaleur pour la transporter, mais cela va aussi de pair avec le fait que les fluides frigorigènes classiques ont un <strong>pouvoir de réchauffement près de 1000 fois plus élevé que celui du CO</strong><strong>2</strong>. Cela en fait donc de gros contributeurs à l’effet de serre mais ils sont heureusement beaucoup moins libérés dans l’atmosphère. Au cours de la vie de votre appareil, en cas d’entretien irrégulier, ou en cas de mauvaise manipulation lors de la mise hors d’usage, des fuites de ce fluide peuvent s’avérer dramatiques pour l'environnement et sont en réalité une plus grande source d’émission de GES que la consommation électrique de l’appareil.</p><p>Autre problème, on estime que l’utilisation systématique de la climatisation en ville pendant les périodes de fortes chaleurs contribue à faire <strong>augmenter la température moyenne des villes de 1°C</strong> la nuit, à cause du rejet d’air chaud vers l’extérieur <u><a href=\"https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2013JD021225\">[2]</a></u>. Par ailleurs, à l’échelle mondiale, la climatisation représente 10% de la consommation totale d’électricité d’après l’agence internationale de l'Énergie (AIE). De plus, les scientifiques estiment que ce nombre est voué à augmenter  <u><a href=\"https://vert.eco/articles/la-climatisation-pire-remede-aux-vagues-de-chaleur-et-accelerateur-de-la-crise-climatique\">[3]</a></u>. </p>",
+     "col": "1/12",
+     "row": "11/12"
+    },
+    {
+     "type": "text",
+     "html": "<p>En résumé, une PAC est beaucoup plus efficace qu’un climatiseur mobile pour rafraîchir sa maison, mais consomme tout de même beaucoup d’énergie et est nocive pour l’environnement à cause du fluide frigorigène qu'elle contient.</p>",
+     "col": "1/12",
+     "row": "13/14"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>Tout le monde n'a pas les mêmes besoins et les mêmes moyens pour la climatisation. </strong></h6>",
+     "col": "1/12",
+     "row": "15/16"
+    },
+    {
+     "type": "text",
+     "html": "<p>Les étés sont de plus en plus chauds, c’est déjà <u><a href=\"https://s.ouest-france.fr/assets/rechauffement/index.html\">une réalité en France</a></u> comme dans le monde entier depuis quelques années. Or, l’utilisation actuelle de la climatisation dans le monde n’est pas adaptée à ce réchauffement. En effet, l’usage de climatiseurs est inégal dans le monde : on estime que <strong>près de 90% des ménages japonais et américains </strong>sont équipés, contre <strong>moins de 5% en Afrique subsaharienne</strong>, qui subissent pourtant des températures extrêmes <u><a href=\"https://vert.eco/articles/la-climatisation-pire-remede-aux-vagues-de-chaleur-et-accelerateur-de-la-crise-climatique\">[3]</a></u>. D’après une étude, le nombre de personnes en <u>stress thermique</u>* quotidien en Afrique subsaharienne et en Asie du Sud-Est augmente toujours plus vite <u><a href=\"https://www.sciencedirect.com/science/article/pii/S0378778818323958\">[4]</a></u>. C’est donc un effet double où <u><a href=\"/qui-rechauffe-la-planete-\">les pays les plus pauvres sont aussi les plus exposés</a></u>. </p><p>Cette inégalité se retrouve à l’échelle d’un pays, avec les ménages les plus modestes qui habitent souvent dans les zones les plus sujettes aux catastrophes naturelles par exemple. On remarque aussi que les solutions de climatisation les moins efficaces comme les climatiseurs mobiles, qui ne peuvent travailler que dans des volumes réduits et en consommant beaucoup d’électricité, sont aussi celles privilégiées par les foyers les plus modestes, alors qu’elles coûtent finalement plus cher sur du long terme. Problème, tout le monde n’ a pas les moyens de financer l’installation d’une climatisation réversible, qui s'élève à environ 3000€. La technologie la plus chère, mais aussi la plus efficace est <strong>la climatisation Inverter</strong> : dans ce genre de systèmes, des capteurs ajustent en temps réel le débit de la PAC pour qu’elle fonctionne en continu à bas régime, évitant les redémarrages intempestifs et très coûteux en énergie.</p>",
+     "col": "7/12",
+     "row": "17/18"
+    },
+    {
+     "type": "text",
+     "html": "<p>C’est un problème d’utilité publique, puisque les morts imputables aux fortes chaleurs ne cessent d’augmenter alors que les épisodes de chaleur extrême deviennent plus intenses et plus fréquents <u><a href=\"https://www.santepubliquefrance.fr/determinants-de-sante/climat/fortes-chaleurs-canicule/documents/rapport-synthese/estimation-de-la-fraction-de-la-mortalite-attribuable-a-l-exposition-de-la-population-generale-a-la-chaleur-en-france-metropolitaine.-application-a\">[5]</a></u>. D’un point de vue économique, des études ont aussi montré que des températures excessives sur le lieu de travail diminuaient la productivité et augmentaient l’absentéisme et le risque d’accident <u><a href=\"https://www.journals.uchicago.edu/doi/10.1086/713733\">[6]</a></u>. Ainsi, l’AIE estime que la climatisation est le domaine dont la demande va le plus augmenter et s’attend à environ <strong>6 milliards de climatiseurs installés dans le monde en 2050</strong> contre 1.6 en 2016 <u><a href=\"https://www.iea.org/reports/the-future-of-cooling\">[7]</a></u>.</p>",
+     "col": "1/12",
+     "row": "21/22"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/generated/generated-meP1JnJD1jClW8lq.png",
+     "alt": "",
+     "href": null,
+     "col": "1/6",
+     "row": "17/21"
+    },
+    {
+     "type": "text",
+     "html": "<p>Travailler dans un environnement trop chaud amène des problèmes de productivité et des risques pour la santé. C'est aussi valable pour les lieux de travail en intérieur trop chauds qui ne sont pas climatisés. Image générée par IA.</p>",
+     "col": "7/12",
+     "row": "19/20"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>Comment résister aux fortes chaleurs ?</strong></h6>",
+     "col": "1/12",
+     "row": "23/24"
+    },
+    {
+     "type": "text",
+     "html": "<p>Des chercheurs australiens ont comparé les morts causées par les fortes chaleurs entre 1980 et 2020 dans des populations aborigènes et dans les villes australiennes. Ils se sont aperçus qu’il n’y avait aucune différence de mortalité significative entre les aborigènes et les citadins, aussi bien il y a quarante ans qu'aujourd’hui <u><a href=\"https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(23)00138-9/fulltext\">[8]</a></u>. Cela suggère que cette population aborigène a su s’adapter aux fortes chaleurs et se protège aussi bien que les citadins, qui utilisent pourtant de nombreuses technologies pour résister. Ainsi, même si la climatisation est très utile et risque même de devenir vitale dans les années à venir, <strong>elle doit être accompagnée de bonnes pratiques pour éviter au maximum de s’exposer</strong> à la chaleur, et pour ne pas être trop dépendant de sa climatisation.</p>",
+     "col": "1/12",
+     "row": "25/26"
+    },
+    {
+     "type": "text",
+     "html": "<p>L’ADEME propose des solutions simples: en plus des bons gestes à adopter pour éviter que la chaleur ne rentre dans la maison, comme <strong>fermer au maximum ses rideaux la journée</strong>, un usage sobre de la climatisation est conseillé. Par exemple, viser une température de climatisation de 26°C au lieu de 22°C permet de diviser par deux la consommation annuelle de sa PAC, ou encore la mettre en route à partir de 30°C au lieu de 27°C divise par trois sa facture d'électricité<a href=\"https://librairie.ademe.fr/changement-climatique-et-energie/4745-la-climatisation-de-confort-dans-les-batiments-residentiels-et-tertiaires.html\"> </a><u><a href=\"https://librairie.ademe.fr/changement-climatique-et-energie/4745-la-climatisation-de-confort-dans-les-batiments-residentiels-et-tertiaires.html\">[1]</a></u> ! De plus, il est conseillé de ne pas mettre en route sa climatisation lorsqu’il fait moins de 28°C, et<strong> jamais à plus de 5-6° en dessous de la température extérieure</strong> !</p><p>Pour réduire l’usage systématique des PAC dans les villes, le <strong><u>GIEC</u></strong>* conseille la mise en place <strong>d'îlots végétalisé</strong> et la teinte des grandes zones exposées avec des couleurs réfléchissantes. Plusieurs villes comme New-York ou Doha ont ainsi repeint leurs toits et leurs routes en blanc ou en bleu ! Le GIEC encourage aussi les stratégies <strong>d'isolation à grande ampleur</strong> comme les aides à l'isolation. Ces solutions permettraient aussi de réduire la dépendance énergétique de la population, alors qu’une équipe de chercheurs américains a montré qu’à Phoenix, en cas de coupure d'électricité pendant une canicule, la moitié de la ville serait en risque critique <u><a href=\"https://DOI: 10.1021/acs.est.2c09588\">[9]</a></u>.</p>",
+     "col": "1/4",
+     "row": "26/27"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/doha-mP47MQRk5LS0MaXe.jpeg",
+     "alt": "",
+     "href": null,
+     "col": "5/12",
+     "row": "26/28"
+    },
+    {
+     "type": "text",
+     "html": "<p>Dans une ville comme Doha où les températures montent à plus de 50°C en été, la chaussée a été peinte en bleu pour tenter de réduire l'absorption de la chaleur par le bitume. D'après geo.fr.</p>",
+     "col": "8/11",
+     "row": "28/30"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>Doit-on garder les pompes à chaleur ?</strong></h6>",
+     "col": "1/12",
+     "row": "29/31"
+    },
+    {
+     "type": "text",
+     "html": "<p>Le choix de son système de climatisation est primordial pour optimiser sa consommation d’électricité et son impact sur l’environnement. On a déjà vu que la PAC était le système à privilégier. Des alternatives encore moins polluantes existent, même si elles sont peu répandues : </p><ul><li><p>L’air conditionné, qui est un système de climatisation collectif. Il fonctionne sur le même principe que la PAC, mais sur une plus grande échelle et donc optimisée pour un plus grand volume d'habitation ou de bureaux.</p></li><li><p>Les déshumidificateurs, qui réduisent le taux d’humidité de l’air et donc la température ressentie en ne consommant presque rien.</p></li><li><p> Les climatiseurs à eau, qui utilise l'eau comme fluide frigorigène ce qui diminue l'efficacité mais réduit drastiquement les potentielles pollutions.</p></li><li><p>Les ventilateurs, qui ne climatise pas mais renouvelle l'air et procure une sensation de frais.</p></li></ul><p> L’usage combiné de la ventilation avec un système de climatisation peut <strong>réduire sa consommation d’énergie de près de 75% sur un an</strong>. Pour cela, il faut se servir du ventilateur comme d’un premier outil pour se rafraîchir, auquel on supplante la climatisation lorsque les températures deviennent trop importantes <u><a href=\"https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(22)00042-0/fulltext\">[10]</a></u>. Passer de l’utilisation systématique de la climatisation à un usage parcimonieux permet de réduire sa facture et son impact sur la planète.</p><p>En conclusion, l’adaptation de notre quotidien aux fortes chaleurs est un enjeu important à plusieurs niveaux : santé publique, économie, consommation d’énergie… Le choix de son système de climatisation combiné à une utilisation raisonnée permet aux ménages de réduire leur impact, tandis que des adaptations nationales doivent aussi avoir lieu, comme l’isolation et l’optimisation de l’exposition des bâtiments, et la construction de parcs et d’îlots de végétation dans les villes.</p>",
+     "col": "1/12",
+     "row": "32/33"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong>Les ordres de grandeur à retenir, c'est que pour avoir frais sans trop polluer, tu peux :</strong></p><ul><li><p>Opter pour une PAC, qui consomme 2.5x fois moins d’électricité qu'un climatiseur mobile, et encore moins pour la technologie Inverter.</p></li><li><p>Ne pas rafraîchir à plus de 5-6 degrés en dessous de la température extérieure.</p></li><li><p>Déclencher ta climatisation à 30°C au lieu de 27°C pour diviser ta facture par 3.</p></li><li><p>Réduire sa climatisation pendant la nuit, puisque l’utilisation des climatiseurs contribue à réchauffer les villes de près de 1°C la nuit.</p></li></ul><p><em>Elliot, doctorant en interface chimie-biologie</em></p><p>***************************************************</p>",
+     "col": "1/12",
+     "row": "34/36"
+    },
+    {
+     "type": "text",
+     "html": "<p><u>Glossaire :</u></p><p><strong><u>ADEME</u> : </strong>Agence de l’ Environnement et de la Maîtrise de l’Energie, aussi appelée Agence de la transition écologique. Cette organisation française a été créé en 1991.</p><p><strong><u>Frigorigène</u> :</strong>  fluide qui peut capter la chaleur facilement et la transporter à l'intérieur de la pompe à chaleur. On dit aussi qu'il est caloporteur.  Ce fluide va subir des changements d'états (gaz, liquide) au cours du cycle, lorsque sa pression et sa température varient. </p><p><strong><u>CO2e</u></strong> : quantité de CO2 équivalent, c'est-à-dire que pour un gaz à effet de serre, on calcule la quantité de dioxyde de carbone qui provoqueraient les mêmes conséquences.</p><p><strong><u>GIEC</u></strong> : Groupe d'experts intergouvernemental sur l'évolution du climat. Il a été créé en 1988 par l'Organisation Météorologique Mondiale (OMM) et le programme environnemental de l'Organisation des Nations Unies (ONU).</p>",
+     "col": "1/12",
+     "row": "35/37"
+    },
+    {
+     "type": "text",
+     "html": "<p>***************************************************</p><p><u>Sources :</u></p><p><u><a href=\"https://librairie.ademe.fr/changement-climatique-et-energie/4745-la-climatisation-de-confort-dans-les-batiments-residentiels-et-tertiaires.html\">[1]</a></u> ADEME &amp; CODA strategies (2020) <u><a href=\"https://librairie.ademe.fr/changement-climatique-et-energie/4745-la-climatisation-de-confort-dans-les-batiments-residentiels-et-tertiaires.html\">La climatisation de confort dans les bâtiments résidentiels et tertiaires</a></u>, Faits et Chiffres .</p><p><u><a href=\"https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2013JD021225\">[2]</a></u> Salamanca, F. et al. (2014) Anthropogenic heating of the urban environment due to air conditioning. JGR Atmospheres 119 10. <u><a href=\"https://agupubs.onlinelibrary.wiley.com/doi/full/10.1002/2013JD021225\">DOI: 10.1002/2013JD021225</a></u></p><p><u><a href=\"https://vert.eco/articles/la-climatisation-pire-remede-aux-vagues-de-chaleur-et-accelerateur-de-la-crise-climatique\">[3]</a></u> Espargilière, L. (2022) La climatisation : pire remède aux vagues de chaleur et accélérateur de la crise climatique, <a href=\"http://Vert.eco\">Vert.eco</a>.</p><p><u><a href=\"https://www.sciencedirect.com/science/article/pii/S0378778818323958\">[4]</a></u> Mastrucci, A. et al. (2019) Improving the SDG energy poverty targets: Residential cooling needs in the Global South, Energy and Buildings. 186 e405-415, <u><a href=\"https://www.sciencedirect.com/science/article/pii/S0378778818323958\">DOI: 10.1016/j.enbuild.2019.01.015</a></u></p><p><u><a href=\"https://www.santepubliquefrance.fr/determinants-de-sante/climat/fortes-chaleurs-canicule/documents/rapport-synthese/estimation-de-la-fraction-de-la-mortalite-attribuable-a-l-exposition-de-la-population-generale-a-la-chaleur-en-france-metropolitaine.-application-a\">[</a></u><u><a href=\"https://www.santepubliquefrance.fr/determinants-de-sante/climat/fortes-chaleurs-canicule/documents/rapport-synthese/estimation-de-la-fraction-de-la-mortalite-attribuable-a-l-exposition-de-la-population-generale-a-la-chaleur-en-france-metropolitaine.-application-a\">5]</a></u> M. Pascal et al, Estimation de la fraction de la mortalité attribuable à l’exposition de la population générale à la chaleur en France métropolitaine. Application à la période de surveillance estivale (1er juin -15 septembre) 2014-2022, <em>Santé Publique France </em>(2023).</p><p><u><a href=\"https://www.journals.uchicago.edu/doi/10.1086/713733\">[6]</a></u> E. Somanathan et al, The Impact of Temperature on Productivity and Labor Supply: Evidence from Indian Manufacturing, <em>J. Pol. Eco</em>., 129 6 1797-1827 (2021) <u>DOI: 10.1086/713733</u></p><p><u><a href=\"https://www.iea.org/reports/the-future-of-cooling\">[7]</a></u> The Future of Cooling,<u><a href=\"https://www.iea.org/reports/the-future-of-cooling\">https://www.iea.org/reports/the-future-of-cooling</a></u>, <em>IEA </em>(2018), License: CC BY 4.0</p><p><u><a href=\"https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(23)00138-9/fulltext\">[8]</a></u> S. Quilty et al, The relative value of sociocultural and infrastructural adaptations to heat in a very hot climate in northern Australia: a case time series of heat-associated mortality. <em>The Lancet Planet. Health</em> 7 8 e684-693 (2023) <u>DOI: 10.1016/S2542-5196(23)00138-9</u></p><p><u><a href=\"https://DOI: 10.1021/acs.est.2c09588\">[9]</a></u> B. Stone Jr et al, How Blackouts during Heat Waves Amplify Mortality and Morbidity Risk, <em>Env. Science &amp; Tech.</em>, 57, 22, 8245-8255 (2023) <u>DOI: 10.1021/acs.est.2c09588</u></p><p><u><a href=\"https://www.thelancet.com/journals/lanplh/article/PIIS2542-5196(22)00042-0/fulltext\">[10]</a></u> A. Malik et al, The potential for indoor fans to change air conditioning use while maintaining human thermal comfort during hot weather: an analysis of energy demand and associated greenhouse gas emissions, <em>The Lancet Planet. Health</em> 6 4 e301-309 (2022) <u>DOI: 10.1016/S2542-5196(22)00042-0</u></p>",
+     "col": "1/12",
+     "row": "38/39"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Comment avoir frais l'été en respectant la planète ?",
+  "url": "https://ordres-de-grandeur.com/comment-avoir-frais-lete-en-respectant-la-planete-",
+  "image": "https://images.unsplash.com/photo-1568634697393-0165d25e7acb?auto=jpeg&fit=crop&w=1200&h=630",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2023-12-02T00:00:00.000Z",
+  "dateModified": "2023-12-02T00:00:00.000Z",
+  "timeRequired": "PT9M",
+  "articleSection": [
+   "climat",
+   "énergie",
+   "environnement"
+  ]
+ },
+ "og_image": "https://images.unsplash.com/photo-1568634697393-0165d25e7acb?auto=jpeg&fit=crop&w=1200&h=630"
+}

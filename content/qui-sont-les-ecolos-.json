@@ -1,0 +1,103 @@
+{
+ "title": "Qui sont les écolos ? | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "z8Ds9n",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "Qui sont les écolos ? | ENVIRONNEMENT | SOCIOLOGIE | Charlotte Janson | 2/4/2024 | 8 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zFeP0V",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=format&fit=crop&w=812&h=457",
+     "alt": "man in blue shirt sitting on sand during daytime",
+     "href": null,
+     "col": "2/9",
+     "row": "1/2"
+    },
+    {
+     "type": "text",
+     "html": "<p>Manger bio, végétarien, arrêter de prendre l’avion ou encore recycler, voilà des pratiques qui sont de plus en plus valorisées autour de nous ou dans les médias. Alors pourquoi font-elles partie du quotidien de certaines personnes mais pas de toutes ? Pourquoi certaines personnes sont-elles critiques de l’écologie, parlent d’”<strong>écologie punitive</strong>”, ou affirment que ce n’est “pas pour eux” ? Qui sont les “écolos” et pourquoi le sont-ils ?</p><h6>Des différences de goûts selon ses caractéristiques sociales</h6><p>Nous avons tous des <strong>goûts</strong> et des comportements différents. Plutôt mer ou plutôt montagne ? Chien ou chat ? Lecture ou jeux vidéo ? Nos préférences ne se forment pas au hasard, et c’est ce que montrent les travaux de Pierre Bourdieu. En effet, dans son ouvrage de 1979 intitulé <em>La Distinction</em> [<u><a href=\"https://www.google.fr/books/edition/La_Distinction/HO-fCwAAQBAJ?hl=fr&amp;gbpv=1&amp;dq=la+distinction+bourdieu&amp;printsec=frontcover\">1</a></u>], il montre que tous les individus n’ont pas les mêmes <u>pratiques</u>*, et que cela s’explique en grande partie par leurs propriétés sociales, comme l’âge, le niveau d’éducation, le sexe, et tout ce qui nous définit socialement. Les filles et les garçons n’apprennent pas à aimer les mêmes jeux par exemple, et on n'est pas sensible au même type d’art si on a grandi dans une famille très diplômée ou non.</p><p><br/>Pierre Bourdieu a représenté cette idée dans une célèbre figure intitulée “Espace des positions sociales et des styles de vie” [<u><a href=\"https://www.google.fr/books/edition/La_Distinction/HO-fCwAAQBAJ?hl=fr&amp;gbpv=1&amp;dq=la+distinction+bourdieu&amp;printsec=frontcover\">1</a></u>], dont nous présentons ici une version simplifiée. Il s’agit d’une manière de décrire le monde social en fonction de deux éléments principaux que sont le <u>capital économique</u>* et le <u>capital culturel</u>* des individus. Il s’agit des ressources économiques (revenus, patrimoine) et culturelles (diplômes, savoirs, compétences…) que les individus peuvent mobiliser. Chaque <strong>profession</strong> regroupe des personnes qui ont environ le même capital économique et culturel. Par exemple, les instituteurs et institutrices ont la plupart du temps un capital économique assez faible et un capital culturel plutôt élevé. Les ingénieurs ont généralement beaucoup des deux, alors que les ouvriers spécialisés ont plutôt très peu des deux. Bourdieu met ensuite en lien la quantité de capital économique et culturel qu’on possède avec nos goûts. Ainsi, si on prend l’exemple des cadres de la fonction publique (entouré en rouge sur le schéma ci-dessous), on voit qu’ils ont plus de capital culturel qu’économique, mais aussi qu’ils pratiquent pour beaucoup d’entre eux des sports de montagne et la natation. De leur côté, les ouvriers spécialisés, qui ont généralement à la fois peu de capital économique et culturel, vont plus probablement aimer jouer à la belote. Il y a donc un lien entre la <strong>position sociale</strong> qu’on occupe (ici résumée par une profession) et nos <strong>goûts</strong> !</p><p>Cela ne veut pas dire que tous les ouvriers n’aiment pas la montagne ou les cadres la belote, seulement que c’est moins <strong>probable</strong>. C’est une manière de représenter de façon simplifiée le monde social, pour mieux comprendre ses dynamiques.</p>",
+     "col": "2/9",
+     "row": "3/4"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/espace-social-avec-cercles-YKbNP7azzVS9WOr2.jpg",
+     "alt": "",
+     "href": null,
+     "col": "5/6",
+     "row": "5/7"
+    },
+    {
+     "type": "text",
+     "html": "<p>D'après Pierre Bourdieu et sa figure \"Espace des positions sociales et des styles de vie\" issue de <em>La Distinction</em> (1979) [<u><a href=\"https://www.google.fr/books/edition/La_Distinction/HO-fCwAAQBAJ?hl=fr&amp;gbpv=1&amp;dq=la+distinction+bourdieu&amp;printsec=frontcover\">1</a></u>].</p>",
+     "col": "2/9",
+     "row": "6/8"
+    },
+    {
+     "type": "text",
+     "html": "<p>Ce qu’il faut retenir de ces travaux de Pierre Bourdieu, c’est que nos goûts et nos comportements ne sont pas le fruit du hasard, mais sont fortement liés au milieu dans lequel on a grandi et dans lequel on continue d’évoluer. Le capital économique et culturel n’expliquent pas tout, d’autres dimensions non prises en compte ici entrent en jeu (le sexe, l’âge, la génération, etc), mais ils permettent de représenter simplement le fonctionnement du monde social.</p><p>Certains sociologues, comme Matthieu Grossetête, s’inscrivent dans cette approche pour essayer de comprendre les <strong>pratiques écologiques </strong>des individus [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>].</p><h6>Adopter des pratiques écologiques : qui et pourquoi ?</h6><p><br/>Quelles sont les caractéristiques sociales des individus qui ont un goût pour l’écologie, qui évitent de prendre l’avion et qui recyclent leurs déchets par exemple ? Est-ce que ce sont des personnes socialement proches qui pratiquent l’ensemble des gestes écologiques ? Ou bien certains gestes sont-ils plus le fait de certains individus plutôt que d’autres ? Et qui sont les personnes qui n’ont pas de pratiques écologiques, ou bien sont réticentes au discours des écologistes ?</p><p>A partir de 49 entretiens auprès d’individus de diverses catégories sociales, Matthieu Grossetête a étudié les différences de pratiques écologiques [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>]. Cela permet d’éclairer un paradoxe qui est que les individus des classes sociales supérieures sont à la fois ceux qui sont les plus réceptifs au discours écologique, et ceux qui polluent le plus (<u><a href=\"https://ordres-de-grandeur.com/qui-rechauffe-la-planete-\">voir notre article à ce sujet</a></u>) : en France, l'empreinte carbone des 10 % des ménages les plus riches est trois fois plus élevée que celle des ménages les 10 % les plus pauvres [<u><a href=\"https://www.cairn.info/revue-de-l-ofce-2020-1-page-35.htm?ora.z_ref=li-29284708-pub\">3</a></u>].</p><p>Trois autres sociologues, Philippe Coulangeon, Yoan Demoli et Maël Ginsburger ont travaillé sur cette question à partir de données statistiques, en cherchant s’il y avait un lien entre le type de mode de vie (sobre ou non) et le fait d’avoir une conscience écologique ou non [<u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>].</p><p>Ces travaux mettent en évidence l’existence de groupes d’individus qui ont à la fois des positions sociales proches (avec un même volume de capitaux économiques et culturels), des pratiques écologiques et de consommation proches, mais aussi un même discours sur l’écologie [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>, <u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>]. Nous allons reprendre les quatre groupes mis en évidence par Matthieu Grossetête [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>], tout en y intégrant les analyses des trois autres sociologues.</p><p>1) Les pratiques écologiques ostentatoires</p><p>Les personnes ayant un capital économique et culturel élevé ont plutôt des pratiques écologiques qui leur permettent de conserver un <strong>mode de vie identique</strong> à s’il n’y avait pas de crise climatique. Elles ne font pas de l’écologie un synonyme de renoncement. Elles continuent d’avoir des SUV mais ce sont plutôt des SUV électriques ou hybrides par exemple. Elles vont aussi acheter bio, ou trier leurs déchets. Même si elles sont très équipées en biens durables ce n’est donc pas dans une perspective de sobriété.</p><p>On qualifie ces pratiques écologiques d’<u>ostentatoires</u>*, c’est-à-dire qu’elles permettent de montrer à tous son statut social et économique. Ce sont des personnes qui ont un patrimoine relativement important, qui sont diplômées et vivent plutôt dans des maisons très équipées. L’écologie est alors un moyen de se <strong>distinguer</strong> par rapport aux autres, de valoriser son mode de vie, sans pour autant réduire sa consommation ou moins polluer.</p><p>2) La sobriété valorisée</p><p>Les personnes à capital culturel élevé et économique faible présentent généralement les restrictions matérielles auxquelles elles font face sur un mode écologiste. La sobriété et le non gaspillage, qui peuvent être dictés par des <strong>contraintes matérielles</strong>, sont valorisés. Ce sont des personnes qui sont économes en énergie, pratiquent le covoiturage, mangent bio, et vivent plus souvent en appartement qu’en maison.</p><p>Finalement, ce sont des personnes critiques de la société de consommation et qui <strong>valorisent la sobriété</strong> via l’écologie, en la présentant comme bénéfique et choisie plutôt que subie. Elle leur permet de valoriser un mode de vie en partie contraint.</p><p>3) Les pratiques écologiques faibles</p><p><br/>Pour les personnes à capital économique important et capital culturel faible, les pratiques écologiques sont faiblement adoptées, parce qu’elles ne sont pas compatibles avec leur mode de vie. Ainsi, à capital économique identique, la présence d’un capital culturel important favorise des pratiques écologiques.</p><p>Coulangeon, Demoli et Ginsburger parlent de leur côté d’un <strong>“consumérisme assumé” </strong>qui concerne 28% de leur échantillon. Cela concerne des personnes aisées, qui consomment beaucoup, utilisent les modes de transport les plus polluants comme l’avion, et vivent en très grande majorité dans des maisons [<u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>].</p><p>4) La sobriété subie</p><p><br/>Les personnes à faible capital économique et culturel font partie de celles qui ont le mode de vie le plus écologique, avec l’empreinte carbone la plus faible, et qui sont pourtant les moins réceptives au discours écologiste.</p><p>Cela recoupe la catégorie de la<strong> “frugalité sans intention” </strong>de Coulangeon, Demoli et Ginsburger qui correspond à 27% de leur échantillon [<u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>]. Ces personnes ont un style de vie moins polluant que les autres, mais sont guidées par des principes économiques plutôt qu’écologiques. De ce fait, elles ont quand même des pratiques très peu écologiques comme le fait de manger beaucoup de viande rouge ou de rouler au diesel dans des voitures anciennes, mais comme elles consomment globalement moins, elles polluent relativement peu. Du fait de difficultés matérielles, “ne pas respecter l’environnement c’est aussi, pour certains, <strong>contester</strong> l’ordre social et politique” [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>]. Les classes populaires ont un rapport assez <strong>pessimiste</strong> à l’avenir, ce qui peut expliquer ce désintérêt, voire ce rejet de l’écologie comme n’étant pas pour elles, et réservée aux personnes ayant plus de ressources qu’elles.</p><p>On pourrait donc dire qu’elles ont des pratiques écologiques malgré elles, et de ce fait elles ne sont pas ostentatoires et sont au contraire plutôt <strong>invisibles</strong>. Elles ont des logements plus petits, font moins de voyages, sont économes en énergie parce qu’elles cherchent à réduire leur facture, achètent plus souvent leurs vêtements d’occasion [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>].</p><p>Le tableau suivant résume ces positionnements :</p>",
+     "col": "2/9",
+     "row": "9/10"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/tableau-ra-c-cap-m7Vk2NDbDyFeLqOl.png",
+     "alt": "",
+     "href": null,
+     "col": "3/8",
+     "row": "11/12"
+    },
+    {
+     "type": "text",
+     "html": "<p>Source : Tableau librement inspiré de l’article de Matthieu Grossetête [<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>].</p>",
+     "col": "4/7",
+     "row": "13/14"
+    },
+    {
+     "type": "text",
+     "html": "<p>Conclusion</p><p>Les pratiques écologiques prennent différentes formes selon le groupe social auquel appartiennent les individus. Elles sont à la fois plus ou moins présentes et plus ou moins valorisées. Par exemple, chez les individus à fort capital économique et faible capital culturel, les pratiques écologiques ne sont généralement ni présentes ni valorisées, alors qu’ils ont un mode de vie plus polluant que les autres. Surtout, il y a un <strong>paradoxe</strong> important puisque les personnes qui valorisent ces pratiques sont parfois celles qui polluent le plus, et à l’inverse celles qui polluent le moins peuvent êtres fortement <strong>réfractaires</strong> au discours écologiste.</p><p>Les ordres de grandeur à retenir, c’est qu’en France :</p><ul><li><p>l'empreinte carbone des 10 % des ménages les plus riches est trois fois plus élevée que celle des 10% des ménages les plus pauvres.</p></li><li><p>¼ des Français environ ont un mode de vie sobre mais sont réfractaires à l’écologie</p></li></ul><p><em>Charlotte, agrégée de sciences économiques et sociales, et doctorante en sociologie</em></p><p><u>Glossaire</u> :</p><p>espace social : concept développé par Pierre Bourdieu pour penser la société comme un ensemble de positions sociales à la fois interdépendantes et concurrentes.</p><p>pratiques (en sociologie) : façons de faire, actions, qui s’inscrivent dans un espace social donné.</p><p>capital culturel : chez Pierre Bourdieu, ensemble des ressources culturelles qu’un individu peut mobiliser (diplômes mais aussi possessions culturelles comme des œuvres d’art ou connaissances accumulées au sein de la famille, avec des amis, en lisant des livres, écoutant de la musique, etc).</p><p>capital économique : chez Pierre Bourdieu, revenus et patrimoine économique d’un individu.</p><p>empreinte carbone, définition de l’INSEE : L'empreinte carbone représente la quantité de gaz à effet de serre (GES) induite par la demande d'un pays (consommation des ménages, des administrations publiques et des organismes à but non lucratif et les investissements), que les biens ou services consommés soient produits sur le territoire national ou importés.</p><p>consommation ostentatoire : concept de Thorstein Veblen (1899), permettant de désigner les pratiques de consommation de luxe servant à exhiber à tous son statut social ou économique.</p><p><br/><u>Sources :</u></p><p>[<u><a href=\"https://www.google.fr/books/edition/La_Distinction/HO-fCwAAQBAJ?hl=fr&amp;gbpv=1&amp;dq=la+distinction+bourdieu&amp;printsec=frontcover\">1</a></u>] : Bourdieu, Pierre. (1979) La Distinction</p><p>[<u><a href=\"https://www.cairn.info/revue-francaise-de-socio-economie-2019-1-page-85.htm\">2</a></u>] : Grossetête, Matthieu. (2019). Quand la distinction se met au vert: Conversion écologique des modes de vie et démarcations sociales. <em>Revue française de socio-économie</em>, (1), 85-105.</p><p>[<u><a href=\"https://www.cairn.info/revue-de-l-ofce-2020-1-page-35.htm?ora.z_ref=li-29284708-pub\">3</a></u>] : Guivarch, Céline, Nicolas Taconet. (2020). Inégalités mondiales et changement climatique. <em>Revue de l'OFCE</em>, <em>165 </em>(1), 35-70.</p><p>[<u><a href=\"https://books.google.fr/books?hl=fr&amp;lr=&amp;id=VgqoEAAAQBAJ&amp;oi=fnd&amp;pg=PT3&amp;dq=coulangeon+demoli+ginsburger&amp;ots=zox7_zID0X&amp;sig=0WdTkM_sBvlBNec4DGySBb8JUPs&amp;redir_esc=y#v=onepage&amp;q=coulangeon%20demoli%20ginsburger&amp;f=false\">4</a></u>] Coulangeon, Philippe, Yoann Demoli, et Maël Ginsburger. (2023) <em>La Conversion écologique des Français: contradictions et clivages</em>. Puf</p>",
+     "col": "2/9",
+     "row": "15/16"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Qui sont les écolos ?",
+  "url": "https://ordres-de-grandeur.com/qui-sont-les-ecolos-",
+  "image": "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=jpeg&fit=crop&w=1200&h=630",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-02-04T00:00:00.000Z",
+  "dateModified": "2024-02-04T00:00:00.000Z",
+  "timeRequired": "PT8M",
+  "articleSection": [
+   "environnement",
+   "sociologie"
+  ]
+ },
+ "og_image": "https://images.unsplash.com/photo-1618477461853-cf6ed80faba5?auto=jpeg&fit=crop&w=1200&h=630"
+}

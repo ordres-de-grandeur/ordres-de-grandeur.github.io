@@ -1,0 +1,342 @@
+{
+ "title": "A quand la prochaine ère glaciaire ? | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "z5n8SS",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "A quand la prochaine ère glaciaire ? | CLIMAT | Marie Bouchet | 11/25/2023 | 11 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "z0vHqI",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/arthurgb_a_prehistoric_ice_age_in_berlin_ice_snow_cold_mamoth-m5K2WKMyvNfrMrOl.png",
+     "alt": "",
+     "href": null,
+     "col": "8/33",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<p>Selon une étude récente <u><a href=\"https://www.nature.com/articles/nature16494\">[1]</a></u>, l’humanité va repousser la prochaine ère glaciaire d’au moins 100 000 ans, donc ce n’est pas pour tout de suite...</p><p>Pour comprendre ce que sont les ères glaciaires et d’où elles viennent, il faut s’intéresser à l’histoire de la Terre et plus particulièrement à l’histoire du dioxyde de carbone.</p>",
+     "col": "1/39",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>L’histoire du CO2 depuis la naissance de la Terre</h6>",
+     "col": "1/39",
+     "row": "6/7"
+    },
+    {
+     "type": "text",
+     "html": "<p>Le CO2, ou dioxyde de carbone, est un gaz qui est présent dans l’atmosphère depuis que la Terre s'est formée il y a environ 4,6 milliards d'années. À ce moment-là, l'air était principalement constitué de vapeur d’eau, de diazote et de CO2 <u><a href=\"https://www.bbc.com/news/science-environment-41671770\">[2]</a></u>. En comparaison, aujourd’hui l’atmosphère est principalement composée de diazote et d’O2.</p><p>A la naissance de la Terre, les températures étaient plus chaudes qu’aujourd’hui, d’environ 14°C en moyenne <u><a href=\"https://upload.wikimedia.org/wikipedia/commons/f/f5/All_palaeotemps.png\">[3]</a></u>. Au cours des derniers milliards d’années, la Terre s’est refroidie tout doucement. Une partie de la vapeur d'eau s’est condensée pour former les océans qui ont absorbé une partie du CO2 <u><a href=\"https://www.mer-ocean.com/locean-aux-origines-de-la-terre-primitive/\">[4]</a></u>.</p><p>Ces océans ont vu se développer les premières formes de vie : de petits micro-organismes qui peuplaient exclusivement les mondes marins. Il y a environ 2 milliards d’années, certaines bactéries ont commencé à faire la photosynthèse : elles créent alors du glucose et du dioxygène à partir de CO2, d'eau et de la lumière du soleil. Ce processus a grandement modifié l’atmosphère : de plus en plus de CO2 a été consommé et, il y a 20 millions d’années, la quantité de CO2 dans l'air est devenue inférieure à 300 parties par million (ppm), soit moins de 300 molécules de CO2 pour un million de molécules dans l’air. La vie sur Terre telle que nous la connaissons s’est développée dans ces conditions et nous aussi, <u><a href=\"https://ordres-de-grandeur.com/sur-les-traces-des-premiers-humains\">notre espèce étant apparue il y a environ 300 000 ans</a></u>.</p><p>Pour résumer, si l’on condense l’histoire de la Terre en une journée de 24 heures, alors les premiers océans se forment vers 1h du matin. Ils sont le berceau des premières formes de vie qui naissent lors des trois heures suivantes et vont jouer un rôle essentiel dans l’histoire du climat.</p>",
+     "col": "1/39",
+     "row": "8/9"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/clock-dWxwb1ZaEOc6VyEL.png",
+     "alt": "frise_chrono_24H_Terre",
+     "href": null,
+     "col": "12/30",
+     "row": "10/11"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Le cycle des périodes glaciaires et interglaciaires ?</h6>",
+     "col": "1/39",
+     "row": "12/13"
+    },
+    {
+     "type": "text",
+     "html": "<p>L’analyse des bulles d’air piégées dans la glace au Groenland et en Antarctique montre que la composition en CO2 a connu des niveaux particulièrement bas lors du dernier million d’années.</p>",
+     "col": "1/39",
+     "row": "14/15"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/photo-ALpOoQ65pMCb3pZO.jpeg",
+     "alt": "",
+     "href": null,
+     "col": "14/28",
+     "row": "16/17"
+    },
+    {
+     "type": "text",
+     "html": "<p>Succession de couches de glace en Antarctique (Elaine Hood, NSF, U.S. Antarctic Program photo library)</p>",
+     "col": "10/31",
+     "row": "18/19"
+    },
+    {
+     "type": "text",
+     "html": "<p>Notamment, au cours des périodes glaciaires qui se sont produites environ tous les 40 000 à 120 000 ans. Ces périodes froides peuvent durer près de 100 000 ans et se caractérisent par :</p><ul><li><p>Des températures plus froides : -5 °C à l’échelle de la Terre.</p></li><li><p>Un niveau des mers plus bas : jusqu’à -120 m, ouvrant des passages entre l’Alaska et l’Asie ou encore entre l’Angleterre et la France.</p></li><li><p>Une épaisse couche de glace au pôle Nord, s’étendant depuis le Groenland jusqu’au Nord de l’Europe.</p></li><li><p>Des concentrations atmosphériques en CO2 faibles : &lt; 200 ppm.</p></li></ul><p>Ces périodes glaciaires sont entrecoupées de périodes chaudes et courtes (5 000 à 20 000 ans), les périodes interglaciaires.</p>",
+     "col": "1/20",
+     "row": "21/22"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/glacial-interglacial-AR07bK9obPSaanRy.png",
+     "alt": "",
+     "href": null,
+     "col": "21/36",
+     "row": "20/24"
+    },
+    {
+     "type": "text",
+     "html": "<p>Alternance des périodes glaciaires et interglaciaires caractéristiques de la période géologique du Quaternaire ayant débuté il y a 2,6 millions d'années (illustration de @CireniaSketches)</p>",
+     "col": "22/37",
+     "row": "25/27"
+    },
+    {
+     "type": "text",
+     "html": "<p>En analysant la glace provenant d’un forage profond de 3200 m en Antarctique, les scientifiques ont pu reconstruire les variations de la température et de la concentration atmosphérique en CO2 au cours des derniers 800 000 ans<u><a href=\"https://Les variations de la température et de la concentration atmosphérique en CO2 sur\"> [5]</a></u> :</p>",
+     "col": "1/20",
+     "row": "23/26"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/co2-t-quaternaire-mnl69V76M3SMj166.png",
+     "alt": "",
+     "href": null,
+     "col": "7/34",
+     "row": "28/29"
+    },
+    {
+     "type": "text",
+     "html": "<p>Évolution du CO2 et de la température en Antarctique lors des derniers 800 000 ans  <u><a href=\"https://Les variations de la température et de la concentration atmosphérique en CO2 sur\">[5]</a></u> </p>",
+     "col": "15/27",
+     "row": "30/31"
+    },
+    {
+     "type": "text",
+     "html": "<p>Au cours de ces 800 000 dernières années, on discerne une alternance entre les périodes glaciaires (en bleu) associées à des teneurs en CO2 faibles, et les périodes interglaciaires (en rouge) associées à des teneurs en CO2 plus élevées.</p>",
+     "col": "1/39",
+     "row": "32/33"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Pourquoi y a-t-il une alternance entre périodes glaciaires et interglaciaires ?</h6>",
+     "col": "1/39",
+     "row": "34/35"
+    },
+    {
+     "type": "text",
+     "html": "<p>La succession des cycles glaciaires-interglaciaires est provoquée par des changements dans l'orbite de la Terre autour du Soleil se déroulant sur de longues échelles de temps. Ces variations orbitales affectent la distance Terre-Soleil et donc la quantité d’énergie solaire reçue à la surface de la Terre. La position de la Terre sur son orbite varie elle aussi, ce qui modifie son inclinaison par rapport au Soleil et donc la répartition de l’énergie solaire reçue à la surface du globe.</p><p>En utilisant des outils informatiques, des scientifiques calculent l’évolution temporelle de ces différents paramètres et arrivent à prédire l’évolution de <strong>l’insolation :</strong> l’énergie solaire reçue en un point de la Terre <u><a href=\"http://vo.imcce.fr/insola/earth/online/earth/online/index.php\">[6]</a></u>. L’insolation évolue très lentement, 10 000 ans séparent un minimum d’un maximum d’insolation au Groenland par exemple.</p>",
+     "col": "1/39",
+     "row": "36/37"
+    },
+    {
+     "type": "text",
+     "html": "<p>Les variations de l’insolation ont un impact sur les différentes composantes du système Terre :</p>",
+     "col": "1/39",
+     "row": "38/39"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/systa-me-terre-dOq74oy93Mco1vWp.png",
+     "alt": "",
+     "href": null,
+     "col": "1/17",
+     "row": "40/43"
+    },
+    {
+     "type": "text",
+     "html": "<p>Composantes du système Terre  <u><a href=\"https://www.canal-u.tv/chaines/ipsl/variation-des-parametres-orbitaux-de-la-terre/forcage-externe-du-climat-variation-des\">[7]</a></u> </p>",
+     "col": "5/11",
+     "row": "44/45"
+    },
+    {
+     "type": "text",
+     "html": "<p>Par exemple, si l’insolation au Groenland diminue, alors chacune des composantes est impactée :</p><ul><li><p>La température des océans et de l’atmosphère diminue.</p></li></ul><ul><li><p>Le CO2 atmosphérique est d’avantage absorbé par les océans (entrainant un refroidissement supplémentaire en raison d'un affaiblissement de l'<strong><u>effet de serre</u></strong>*).</p></li></ul><ul><li><p>La couche de glace s’épaissit (entrainant un refroidissement supplémentaire en raison d'une amplification de l’<strong><u>albédo</u></strong>*).</p></li></ul>",
+     "col": "18/39",
+     "row": "41/42"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Comment déclencher une ère glaciaire ?</h6><p>On peut imaginer que la Terre est comme une équilibriste qui déambule sur la courbe rouge :</p>",
+     "col": "1/39",
+     "row": "46/47"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/entra-c-e-en-glaciation-mv047VbkRjUWOP0w.png",
+     "alt": "",
+     "href": null,
+     "col": "6/35",
+     "row": "48/49"
+    },
+    {
+     "type": "text",
+     "html": "<p>Cette courbe rouge, c’est l’insolation au Groenland sur les derniers 150 000 ans (à gauche) et prolongée sur les futurs 150 000 ans (à droite). Lorsque l’insolation est élevée, notre funambule (la Terre) se trouve sur une bosse de la courbe rouge. La courbe noire représente un seuil qui évolue en fonction de la teneur en CO2 dans l’atmosphère sur les derniers 150 000 ans. Lorsque la concentration atmosphérique en CO2 diminue, le seuil augmente. Le seuil dépasse parfois l’insolation, la zone bleue, qui remplit le bas de la figure jusqu’au seuil, inonde alors certains creux de la courbe rouge.</p><p>D’après le modélisateur Andrey Ganopolski et son équipe, deux conditions sont nécessaires pour déclencher une ère glaciaire :</p><ul><li><p><strong>Première condition :</strong><strong> </strong>La Terre doit se déplacer vers un minimum d’insolation au Groenland, c’est-à-dire vers un creux de la courbe rouge.</p></li><li><p><strong>Deuxième condition :</strong> La courbe rouge doit passer en-dessous de la courbe de noire et le creux doit être inondé. Cela signifie que <strong>l’insolation au Groenland doit diminuer au point de passer sous un seuil critique</strong>. D’après les scientifiques, <strong>l</strong><strong>a valeur de ce seuil dépend de la concentration atmosphérique en CO2 </strong> <u><a href=\"https://www.nature.com/articles/nature16494\">[1]</a></u><strong>.</strong></p></li></ul><p>En fait, c’est assez logique, plus il y a de CO2 dans l’atmosphère, plus l’effet de serre est important et plus il entraîne un réchauffement. Il faut alors une insolation très très faible pour assez refroidir la Terre au point de déclencher une ère glaciaire. Donc <strong>plus il y a de CO2 dans l’atmosphère</strong>, <strong>plus le seuil</strong> <strong>en dessous duquel doit passer l’insolation est</strong> <strong>faible</strong>.</p>",
+     "col": "1/39",
+     "row": "50/51"
+    },
+    {
+     "type": "text",
+     "html": "<p>Prenons l’exemple de la situation 1 sur la figure :</p>",
+     "col": "3/17",
+     "row": "53/54"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/1-m5K2b0XOVvuEax7b.png",
+     "alt": "",
+     "href": null,
+     "col": "1/2",
+     "row": "52/55"
+    },
+    {
+     "type": "text",
+     "html": "<p>Il y a 115 000 ans, l’insolation est passée au-dessous du seuil (au niveau de l’étoile jaune). Le creux que forme le minimum d’insolation était inondé et la Terre a plongé dans une période glaciaire. C’était la dernière période glaciaire avant aujourd’hui. Elle a duré près de 100 000 ans jusqu’à ce que le climat se réchauffe petit à petit il y a une dizaine de milliers d’années. Nous sommes alors entrés dans la période interglaciaire actuelle : l’Holocène.</p>",
+     "col": "1/39",
+     "row": "56/57"
+    },
+    {
+     "type": "text",
+     "html": "<p>Si l’on regarde maintenant la situation 2 sur la figure :</p>",
+     "col": "4/19",
+     "row": "59/60"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/2-YrD6NVM0NNtO0zyE.png",
+     "alt": "",
+     "href": null,
+     "col": "1/2",
+     "row": "58/61"
+    },
+    {
+     "type": "text",
+     "html": "<p>Il y a environ 200 ans, c’était un peu avant la révolution industrielle. Selon Andrey Ganopolski et son équipe, nous aurions à ce moment-là loupé de justesse une ère glaciaire. Si la Terre se trouvait bien dans un minimum d’insolation, ce creux ne se situait pas en dessous du seuil, donc la première condition était respectée mais pas la deuxième.</p><p>Les chercheurs évoquent deux raisons permettant d'expliquer cela :</p><p><strong>Première raison :</strong> A ce moment là, l’insolation au Groenland était bien minimale (étoile noire). Mais ce minimum était relativement élevé par rapport aux autres.</p>",
+     "col": "1/39",
+     "row": "62/63"
+    },
+    {
+     "type": "text",
+     "html": "<p>Pour comprendre pourquoi, il faut s’intéresser à la position de la Terre vis-à-vis du Soleil. A ce moment-là, la forme de l’orbite était proche d’un cercle. Donc lorsque la Terre tourne autour du Soleil, la distance entre les deux astres reste quasiment la même. La Terre reçoit continuellement la même quantité d’énergie et l’insolation ne varie pas beaucoup. C’est flagrant sur la figure où l’amplitude qui sépare les bosses et les creux est plus faible aujourd’hui qu’il y a 120 000 ans.</p><p>En plus de ça, la Terre était très inclinée vers le Soleil, si bien que le Groenland a connu des étés particulièrement chauds plusieurs années de suite.</p><p>Si la Terre avait été moins penchée, l’insolation au Groenland aurait été plus faible que le seuil ; et le creux aurait pu se situer dans la zone bleue.</p>",
+     "col": "1/23",
+     "row": "64/67"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/insolation-Yle6yV1vZKiDvyX9.png",
+     "alt": "",
+     "href": null,
+     "col": "24/39",
+     "row": "64/65"
+    },
+    {
+     "type": "text",
+     "html": "<p>Insolation reçue en différents points de la Terre selon son inclinaison vis-à-vis du Soleil  <u><a href=\"https://www.canal-u.tv/chaines/ipsl/variation-des-parametres-orbitaux-de-la-terre/forcage-externe-du-climat-variation-des\">[7]</a></u> </p>",
+     "col": "25/38",
+     "row": "66/67"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong>Deuxième raison :</strong> La concentration atmosphérique en CO2 était assez élevée à ce moment-là (280 ppm). D’après les scientifiques, cette quantité importante de CO2 diminue le seuil à franchir pour déclencher une glaciation, ce qui a empêché l’entrée dans une ère glaciaire. En d’autres termes, la concentration élevée en CO2 a fait baisser le niveau du seuil et la zone bleue n’inondait pas le creux.</p>",
+     "col": "1/39",
+     "row": "68/69"
+    },
+    {
+     "type": "text",
+     "html": "<p>Dès le début du XXème siècle, les scientifiques, notamment le suédois Niels Ekhom, avaient compris que les émissions de CO2 issues de l’activité des Hommes pourraient empêcher le retour d’une ère glaciaire <u><a href=\"https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.49702711702\">[8]</a></u>.</p><p><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">Pour William Ruddiman, l’</a><strong><u><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">Anthropocène</a></u></strong><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">* a commencé il y a des milliers d’années, bien avant la révolution industrielle. L’exploitation des sols, la déforestation et les cultures de riz en Eurasie, débutées entre -8000 et -5000 ans avant aujourd’hui, auraient contribué à augmenter la concentration atmosphérique en </a><strong><u><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">gaz à effet de serre (GES)</a></u></strong><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">*. D’après le professeur, cette augmentation ne peut pas être expliquée par des facteurs naturels </a><u><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">[9]</a></u><a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">.</a></p><p>Cependant, l’équipe du chercheur Thomas Stocker a utilisé un modèle de climat intégrant le cycle du carbone pour évaluer l’impact de l’activité humaine sur les émissions de CO2 lors des derniers 10 000 ans <u><a href=\"https://bg.copernicus.org/articles/8/69/2011/\">[10]</a></u>. D’après eux, le développement de telles activités agricoles il y a 8000 ans ne suffit pas à expliquer l’augmentation en GES. Ces activités y ont certainement contribué, mais il est nécessaire d’invoquer d’autres facteurs pour expliquer cette forte augmentation en CO2.</p><p>Si cette question reste ouverte, d’autres suscitent moins de débat…</p>",
+     "col": "1/39",
+     "row": "70/71"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>A quand la prochaine ère glaciaire ?</strong></h6><p>Depuis la révolution industrielle, ces émissions <strong><u>anthropiques</u></strong>* de CO2 se sont intensifiées et accélérées à cause de la combustion des ressources fossiles (pétrole, charbon), si bien que <strong>la concentration atmosphérique en CO2 a atteint 417 ppm cette année. Ce niveau, et la rapidité avec laquelle il a été atteint, sont sans précédent sur le dernier million d’années</strong> comme en témoignent les bulles d’atmosphère ancienne piégées dans la glace polaire. Les scientifiques sont certains que <strong>les émissions de CO2 liées à l’activité humaine</strong> en sont entièrement responsables <u><a href=\"https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements\">[11]</a></u>.</p>",
+     "col": "1/39",
+     "row": "72/73"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/a-c-missions-carbone-YKbarKqXB6syX4xx.png",
+     "alt": "",
+     "href": null,
+     "col": "13/29",
+     "row": "74/75"
+    },
+    {
+     "type": "text",
+     "html": "<p>Gigatonnes de CO2 émises selon différents secteurs d'activité humaine <u><a href=\"https://www.statista.com/chart/13584/worldwide-carbon-emissions-from-fossil-fuel-consumption-and-cement-production/\">[12]</a></u></p>",
+     "col": "16/26",
+     "row": "76/77"
+    },
+    {
+     "type": "text",
+     "html": "<p>Cette forte concentration en CO2 a pour effet de diminuer grandement le seuil critique à franchir par l’insolation pour déclencher une ère glaciaire. L’équipe du chercheur Andrey Ganopolski conclut que <strong>l’activité humaine a repoussé la prochaine ère glaciaire d’au moins 100 000 ans </strong><u><a href=\"https://www.nature.com/articles/nature16494\">[1]</a></u>.</p><p>Il est difficile de prédire avec certitude quand aura lieu la prochaine ère glaciaire car cela dépend des émissions de CO2 futures. Plusieurs scénarios sont donc possibles selon les choix que nous allons faire. Le Groupe d’experts Intergouvernemental sur l’Évolution du Climat (GIEC) a tenté de dresser un tableau de ces différents scénarios possibles : du bleu, si l’on diminue fortement nos émissions de CO2, au rouge foncé si au contraire, on les accélère. Pour chacun des scénarios futurs, les scientifiques ont prédit l’impact correspondant sur la température et la concentration en CO2.</p>",
+     "col": "1/39",
+     "row": "78/79"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/sca-c-narios-ssp-mk3y9p7k3DSePVMy.png",
+     "alt": "",
+     "href": null,
+     "col": "9/32",
+     "row": "80/81"
+    },
+    {
+     "type": "text",
+     "html": "<p>Évolution passée et future des émissions de CO2 et de la composition atmosphérique correspondante selon différents scénarios <u><a href=\"https://www.climate.gov/media/14617\">[13]</a></u></p>",
+     "col": "8/33",
+     "row": "82/83"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong>Les ordres de grandeur à retenir sont que :</strong></p><ul><li><p><strong>L’activité humaine est responsable d’une accumulation de CO2 dans l’atmosphère et cela rend impossible l’amorce d’une ère glaciaire lors des 100 000 prochaines années.</strong></p></li><li><p><strong>La période chaude actuelle, l’Holocène, durera au moins 10 fois plus longtemps que les périodes interglaciaires passées.</strong></p></li></ul><p><em>Marie, doctorante en paléoclimatologie et glaciologie</em></p>",
+     "col": "1/39",
+     "row": "84/85"
+    },
+    {
+     "type": "text",
+     "html": "<p><u>Glossaire :</u></p><p><strong><u>Biosphère </u></strong>: Ensemble des organismes vivants.</p><p><strong><u>L'effet de serre</u></strong>  est un mécanisme naturel par lequel les gaz naturellement présents dans l’atmosphère (vapeur d’eau, CO2, méthane, ozone,…) retiennent une partie de la chaleur émise par notre planète (<u><a href=\"https://climat.be/changements-climatiques/causes/effet-de-serre\">plus d'info ici</a></u>).</p><p><strong><u>Albédo</u></strong> : La glace est très réfléchissante, donc elle permet de renvoyer une partie de l'énergie solaire reçue à la surface de la Terre vers l'espace. L’albédo permet de quantifier cette part d’énergie qui est réfléchie. Les changements dans la surface des calottes glaciaires, des glaciers et de la glace de mer modifie l'albédo de la surface terrestre.</p><p><strong><u>Anthropocène</u></strong> signifie « ère de l'être humain ». C’est une proposition faite par les scientifiques Paul Josef Crutzen et Eugene Stoermer pour désigner une nouvelle époque géologique  qui aurait débuté quand l'influence des humains sur la géologie et les écosystèmes est devenue significative à l'échelle de l’histoire de la Terre. Selon eux, l'Anthropocène aurait débuté à la fin du XVIIIe siècle avec la révolution industrielle, et succéderait ainsi à l'Holocène.</p><p>Les<strong> <u>GES</u></strong> sont les gaz qui participent à l’effet de serre comme la vapeur d’eau, le CO2, le méthane, l’ozone ou le protoxyde d’azote.</p><p><strong><u>Anthropique</u></strong> : Lié à l'existence, à l’activité ou à la présence d'humains.</p>",
+     "col": "1/39",
+     "row": "86/87"
+    },
+    {
+     "type": "text",
+     "html": "<p><u>Sources :</u></p><p><u>[1]</u> Ganopolski et al., 2016 <a href=\"https://www.nature.com/articles/nature16494\">https://www.nature.com/articles/nature16494</a></p><p><u>[2]</u> Prof Joanna Haigh, BBC, 2017 <a href=\"https://www.bbc.com/news/science-environment-41671770\">https://www.bbc.com/news/science-environment-41671770</a></p><p><u>[3] </u><a href=\"https://upload.wikimedia.org/wikipedia/commons/f/f5/All_palaeotemps.png\">https://upload.wikimedia.org/wikipedia/commons/f/f5/All_palaeotemps.png</a></p><p><u>[4]</u> <a href=\"https://www.mer-ocean.com/locean-aux-origines-de-la-terre-primitive/\">https://www.mer-ocean.com/locean-aux-origines-de-la-terre-primitive/</a></p><p><u>[5]</u> <a href=\"https://www.insu.cnrs.fr/fr/cnrsinfo/la-datation-des-forages-polaires-800-000-ans-dhistoire-du-climat\">https://Les variations de la température et de la concentration atmosphérique en CO2 sur</a> les derniers 800 000 ans.</p><p><u>[6]</u> <a href=\"https://www.canal-u.tv/chaines/ipsl/variation-des-parametres-orbitaux-de-la-terre/forcage-externe-du-climat-variation-des\">https://www.canal-u.tv/chaines/ipsl/variation-des-parametres-orbitaux-de-la-terre/forcage-externe-du-climat-variation-des</a></p><p><u>[7]</u> Laskar et al., 2004 <a href=\"http://vo.imcce.fr/insola/earth/online/earth/online/index.php\">http://vo.imcce.fr/insola/earth/online/earth/online/index.php</a></p><p><u>[8]</u> Ekholm, 1901 <a href=\"https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.49702711702\">https://rmets.onlinelibrary.wiley.com/doi/abs/10.1002/qj.49702711702</a></p><p><u>[9]</u> Ruddimann et al., 2003 <a href=\"https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa\">https://link.springer.com/article/10.1023/B:CLIM.0000004577.17928.fa</a></p><p><u>[10]</u> Stocker et al., 2011 <a href=\"https://bg.copernicus.org/articles/8/69/2011/\">https://bg.copernicus.org/articles/8/69/2011/</a></p><p><u>[11]</u> GIEC, 2023  <a href=\"https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements\">https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements</a></p><p><u>[12] </u><a href=\"https://www.statista.com/chart/13584/worldwide-carbon-emissions-from-fossil-fuel-consumption-and-cement-production/\">https://www.statista.com/chart/13584/worldwide-carbon-emissions-from-fossil-fuel-consumption-and-cement-production/</a></p><p><u>[13] </u><u><a href=\"https://www.climate.gov/media/14617\">https://www.climate.gov/media/14617</a></u></p>",
+     "col": "1/39",
+     "row": "88/89"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "A quand la prochaine ère glaciaire ?",
+  "url": "https://ordres-de-grandeur.com/a-quand-la-prochaine-ere-glaciaire-",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/arthurgb_a_prehistoric_ice_age_in_berlin_ice_snow_cold_mamoth-m5K2WKMyvNfrMrOl.png",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2023-11-25T00:00:00.000Z",
+  "dateModified": "2023-11-25T00:00:00.000Z",
+  "timeRequired": "PT11M",
+  "articleSection": [
+   "climat"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/arthurgb_a_prehistoric_ice_age_in_berlin_ice_snow_cold_mamoth-m5K2WKMyvNfrMrOl.png"
+}

@@ -1,0 +1,137 @@
+{
+ "title": "Ordres de grandeur - articles de vulgarisation scientifique | Ordres de grandeur",
+ "description": "Venez découvrir nos articles de vulgarisation scientifique sur des sujets variés : énergie, biologie, sociologie, … . On vous déchiffre le monde avec les ordres de grandeur.",
+ "blocks": [
+  {
+   "id": "zdJjI-",
+   "cls": [
+    "block",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h1>Nos articles</h1>",
+     "col": "1/6",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<p>Bienvenue dans notre espace dédié aux articles de vulgarisation scientifique. Ici, tu trouveras un riche éventail d'articles couvrant des domaines variés. Si tu cherches à approfondir ta compréhension des phénomènes fascinants qui nous entourent, au-delà de ce que nos vidéos peuvent offrir, cette page est faite pour toi !</p>",
+     "col": "1/9",
+     "row": "4/5"
+    },
+    {
+     "type": "button",
+     "text": "BIODIVERSITE",
+     "href": "https://ordres-de-grandeur.com/biodiversite",
+     "col": "1/2",
+     "row": "6/8"
+    },
+    {
+     "type": "button",
+     "text": "CLIMAT",
+     "href": "https://ordres-de-grandeur.com/climat",
+     "col": "3/4",
+     "row": "6/8"
+    },
+    {
+     "type": "button",
+     "text": "ECONOMIE",
+     "href": "https://ordres-de-grandeur.com/economie",
+     "col": "5/7",
+     "row": "7/9"
+    },
+    {
+     "type": "button",
+     "text": "ENERGIE",
+     "href": "https://ordres-de-grandeur.com/energie",
+     "col": "8/9",
+     "row": "7/9"
+    },
+    {
+     "type": "button",
+     "text": "ENVIRONNEMENT",
+     "href": "https://ordres-de-grandeur.com/environnement",
+     "col": "1/2",
+     "row": "10/11"
+    },
+    {
+     "type": "button",
+     "text": "PHYSIQUE",
+     "href": "https://ordres-de-grandeur.com/physique",
+     "col": "3/4",
+     "row": "10/11"
+    },
+    {
+     "type": "button",
+     "text": "SANTE",
+     "href": "https://ordres-de-grandeur.com/sante",
+     "col": "5/7",
+     "row": "10/11"
+    },
+    {
+     "type": "button",
+     "text": "SOCIOLOGIE",
+     "href": "https://ordres-de-grandeur.com/sociologie",
+     "col": "8/9",
+     "row": "10/11"
+    }
+   ]
+  },
+  {
+   "id": "zQpRyD",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden"
+   ],
+   "items": [],
+   "raw_text": "1 | 2 | 3",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zApow4",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4>Suivez nous sur nos réseaux sociaux</h4>",
+     "col": "1/4",
+     "row": "2/3"
+    },
+    {
+     "type": "social",
+     "col": "2/3",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>contact : <u><a href=\"mailto:ordresdegrandeur@gmail.com\">ordresdegrandeur@gmail.com</a></u></h6>",
+     "col": "1/4",
+     "row": "6/7"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Ordres de grandeur - articles de vulgarisation scientifique",
+  "url": "https://ordres-de-grandeur.com/articles",
+  "description": "Venez découvrir nos articles de vulgarisation scientifique sur des sujets variés : énergie, biologie, sociologie, … . On vous déchiffre le monde avec les ordres de grandeur.",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png",
+  "inLanguage": "fr",
+  "keywords": [
+   "ordres de grandeur",
+   "articles",
+   "vulgarisation"
+  ],
+  "@type": "WebPage"
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png"
+}

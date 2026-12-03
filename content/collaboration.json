@@ -1,0 +1,68 @@
+{
+ "title": "Création de vidéos réseaux sociaux pour des partenaires | Ordres de grandeur",
+ "description": "Création de vidéos de vulgarisation pour des partenaires : mise en valeur de la recherche, de l'industrie ou de concepts à vulgariser. Nous proposons l'écriture, tournage et montage de vidéos et parfois aussi de publications sur nos réseaux sociaux.",
+ "blocks": [
+  {
+   "id": "z14-p8",
+   "cls": [
+    "block",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h1>Collaboration</h1>",
+     "col": "1/2",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<p>Nous sommes ouvert à des collaborations : Contactez nous de préférence par mail à <u><a href=\"mailto:ordresdegrandeur@gmail.com\">ordresdegrandeur@gmail.com</a></u> ou sur Instagram <u>Lien</u></p><ul><li><p><strong>Création de vidéo</strong> </p><p>Nous créons des vidéos de vulgarisation scientifique, mise en valeur de la science, la recherche, l'industrie et vulgarisation de concepts. Nous proposons la production intégrale de vidéos pour les réseaux sociaux : Ecriture, tournage, montage, sous-titrage et animation si besoin. </p></li><li><p><strong>Partage sur nos réseaux </strong></p><p>Nous sommes parfois ouverts à la publication sur nos réseaux (Insta, Tiktok, Facebook, Youtube) ou co-publication avec le partenaire.</p></li><li><p><strong>Voici des exemples de nos collaborations :</strong></p><p>Lumni (France TV) :<strong> 80 vidéos</strong> pour vulgariser la sciences aux plus jeunes, en voici quelques exemples :</p><ul><li><p><u>La force de traînée : explication (Tiktok)</u></p></li><li><p><u><a href=\"https://www.tiktok.com/@lumnifr/video/7382602879338663201\">Une super Terre découverte par le télescope James Webb</a> (Tiktok)</u></p></li><li><p><u>La taille du noyau atomique (Tiktok)</u></p></li></ul><p>CEA : Commissariat à l'Énergie Atomique et aux Énergies Alternatives</p><ul><li><p><u>Les panneaux solaire à haut rendement (Instagram)</u></p></li></ul></li></ul>",
+     "col": "1/3",
+     "row": "4/5"
+    }
+   ]
+  },
+  {
+   "id": "zL8VHr",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4>Suivez nous sur nos réseaux sociaux</h4>",
+     "col": "1/4",
+     "row": "2/3"
+    },
+    {
+     "type": "social",
+     "col": "2/3",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>contact : <u><a href=\"mailto:ordresdegrandeur@gmail.com\">ordresdegrandeur@gmail.com</a></u></h6>",
+     "col": "1/4",
+     "row": "6/7"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Création de vidéos réseaux sociaux pour des partenaires",
+  "url": "https://ordres-de-grandeur.com/collaboration",
+  "description": "Création de vidéos de vulgarisation pour des partenaires : mise en valeur de la recherche, de l'industrie ou de concepts à vulgariser. Nous proposons l'écriture, tournage et montage de vidéos et parfois aussi de publications sur nos réseaux sociaux.",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png",
+  "inLanguage": "fr",
+  "keywords": [
+   "réseaux sociaux",
+   "vidéos",
+   "collaboration"
+  ],
+  "@type": "WebPage"
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png"
+}

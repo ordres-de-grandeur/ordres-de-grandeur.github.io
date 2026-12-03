@@ -1,0 +1,68 @@
+{
+ "title": "Ordres de grandeur - vidéos de vulgarisation scientifique | Ordres de grandeur",
+ "description": "Découvrez des vidéos courtes scientifique sur les ordres de grandeur du monde qui nous entoure avec Arthur Gublin, Baptiste Arnaud et Niels Dutrievoz.",
+ "blocks": [
+  {
+   "id": "zIlYCy",
+   "cls": [
+    "block",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h1>On parle de nous</h1>",
+     "col": "1/2",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<ul><li><p><strong>La Recherche </strong>-<strong> </strong>avril-juin 2025 - Trimestriel 581 - Sur les réseaux</p><p>Extrait : \"<em>Niels Dutrievoz, Arthur Gublin et Baptiste Arnaud [...] sont trois doctorants passionnés de sciences, qui aiment apporter des chiffres clés éclairant notre quotidien.\"</em></p></li><li><p><strong>Bayard-Jeunesse</strong> - 18 septembre 2024 - L’agence Intello : des créateurs de contenus intelligents et utiles sur les réseaux sociaux</p><p>Extrait : \"<em>Niels, Arthur et Baptiste </em><em>vulgarisent la science</em><em> sur leur site Ordres.de.grandeur</em>\"</p><p><u><a href=\"https://www.bayard-jeunesse.com/infos/pour-apprendre-et-creer/agence-intello-contenus-utiles-pour-ados-reseaux-sociaux/\">article complet</a></u></p></li><li><p><strong>Phosphore</strong> - 1er septembre 2024 - La dream team pour ta rentrée</p><p>Magazine (<u><a href=\"https://www.phosphore.com/actu/decouvre-le-numero-du-1er-septembre-2024/\">lien</a></u>)</p></li><li><p><strong>Le Point</strong> - 2 mai 2024 - Lutte contre la désinformation</p><p>Extrait : \"<em>Les comptes comme [...] @ordresdegrandeur, où s'expriment des passionnés de mathématiques [...], devraient être davantage mis en avant.</em>\"</p><p> <u><a href=\"https://www.lepoint.fr/high-tech-internet/doit-on-couper-tiktok-a-son-milliard-d-utilisateurs-02-05-2024-2559229_47.php#11\">article complet</a></u></p></li><li><p><strong>Notre Temps</strong> - 1 novembre 2023 - Culture générale, sciences, langue française… 6 comptes TikTok à suivre pour réviser vos connaissances</p><p>Extrait : \"<em>Baptiste, Arthur et Niels sont étudiants et fascinés par les ordres de grandeur. Sur leur compte </em><em><u>@ordresdegrandeur</u></em><em>,</em><em> ils se sont donnés pour mission de nous faire comprendre les concepts complexes du monde qui nous entourent de façon ludique et imagée\"</em></p><p><em><u><a href=\"https://www.notretemps.com/high-tech/internet/sciences-langue-francaise-maths-comptes-tiktok-pour-reviser-ses-connaissances-en-video-80146\">article complet</a></u></em></p></li><li><p><strong>Allociné - </strong>2 Juin 2023 -Un sabre laser aussi puissant qu'une centrale nucléaire ? La science répond grâce à une scène de Star Wars</p><p>Extrait : \"<em>En analysant une séquence de la prélogie Star Wars, un étudiant en sciences a trouvé la réponse !</em><em> [...] D'après trois étudiants universitaires [...] sur leur compte [...] ordresdegrandeur, la réponse est oui !</em>\"</p><p><u><a href=\"https://www.allocine.fr/article/fichearticle_gen_carticle=1000026233.html\">article complet</a></u></p></li><li><p><strong>Intello </strong>- Ordres de grandeur</p><p>Extrait :<em> </em>\"<em>Niels, Arthur et Baptiste n’ont que des chiffres dans la tête.  Chaque phénomène est décrypté et résumé à travers un ordre de grandeur.\"</em></p><p><u><a href=\"https://intello.co/talent/ordres-de-grandeur/\">Lien</a></u></p></li></ul>",
+     "col": "1/3",
+     "row": "4/5"
+    }
+   ]
+  },
+  {
+   "id": "zuLUuq",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4>Suivez nous sur nos réseaux sociaux</h4>",
+     "col": "1/4",
+     "row": "2/3"
+    },
+    {
+     "type": "social",
+     "col": "2/3",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>contact : <u><a href=\"mailto:ordresdegrandeur@gmail.com\">ordresdegrandeur@gmail.com</a></u></h6>",
+     "col": "1/4",
+     "row": "6/7"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Ordres de grandeur - vidéos de vulgarisation scientifique",
+  "url": "https://ordres-de-grandeur.com/on-parle-de-nous",
+  "description": "Découvrez des vidéos courtes scientifique sur les ordres de grandeur du monde qui nous entoure avec Arthur Gublin, Baptiste Arnaud et Niels Dutrievoz.",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png",
+  "inLanguage": "fr",
+  "keywords": [
+   "réseaux sociaux",
+   "ordres de grandeur",
+   "vidéos"
+  ],
+  "@type": "WebPage"
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png"
+}

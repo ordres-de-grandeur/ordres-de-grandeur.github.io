@@ -1,0 +1,83 @@
+{
+ "title": "Ordres de grandeur - soutenir l'association | Ordres de grandeur",
+ "description": "L'association Ordres de Grandeur est jeune et a besoin de vous pour développer des projets de vulgarisation scientifique et continuer à produire des vidéos.",
+ "blocks": [
+  {
+   "id": "zXGsr7",
+   "cls": [
+    "block",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h1>Notre problème, c’est que produire du contenu ça coûte cher.</h1>",
+     "col": "2/3",
+     "row": "2/3"
+    }
+   ]
+  },
+  {
+   "id": "z2KpRK",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h3>Notre solution, c’est votre générosité !</h3><p>On fait tout de A à Z bénévolement, avec nos fonds et sur notre temps libre, et c’est là où vous intervenez.</p><p>Grâce à vos dons, on souhaite se procurer du matériel (micro, lumières, logiciel de montage…) et se faire aider sur la post production. Notre rêve c’est d’agrandir la chaîne en investissant notre temps dans la rédaction de nouveaux contenus et d'épisodes plus longs.</p><p>Nous sommes extrêmement reconnaissants pour le soutien que vous nous apportez. Même si vous ne pouvez pas nous accompagner financièrement, vous pouvez toujours nous aider en partageant notre contenu sur les réseaux sociaux. Merci encore !</p><p><strong><u>Catégories</u> :</strong></p><ol><li><p>Moins de 5€ : “Les petits ruisseaux font les grandes rivières\". Merci !</p></li><li><p>Entre 5€ et 20€ : On t'offre un énorme merci pour ton soutien.</p></li><li><p>Entre 20€ et 50€ : C'est une somme très généreuse et cela signifie beaucoup pour nous. Merci beaucoup !</p></li><li><p>Entre 50€ et 100€ : WOW Ta contribution est tout simplement incroyable et nous te sommes extrêmement reconnaissants. Milles merci !</p></li><li><p>Plus de 100€ : Tu nous laisses sans voix avec ta contribution énorme. Tu es une personne incroyablement généreuse et nous t'en remercions de tout cœur. On t’offre un voyage sur Mars (bon ok, on plaisante, mais merci infiniment !)</p></li></ol>",
+     "col": "2/5",
+     "row": "1/2"
+    },
+    {
+     "type": "button",
+     "text": "Soutenez-nous sur TIPEE",
+     "href": "https://fr.tipeee.com/ordres-de-grandeur",
+     "col": "3/4",
+     "row": "3/4"
+    }
+   ]
+  },
+  {
+   "id": "zp_b0J",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4>Suivez nous sur nos réseaux sociaux</h4>",
+     "col": "1/4",
+     "row": "2/3"
+    },
+    {
+     "type": "social",
+     "col": "2/3",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>contact : <u><a href=\"mailto:ordresdegrandeur@gmail.com\">ordresdegrandeur@gmail.com</a></u></h6>",
+     "col": "1/4",
+     "row": "6/7"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Ordres de grandeur - soutenir l'association",
+  "url": "https://ordres-de-grandeur.com/nous-soutenir",
+  "description": "L'association Ordres de Grandeur est jeune et a besoin de vous pour développer des projets de vulgarisation scientifique et continuer à produire des vidéos.",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png",
+  "inLanguage": "fr",
+  "keywords": [
+   "association Ordres de Grandeur",
+   "financer",
+   "vidéos"
+  ],
+  "@type": "WebPage"
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png"
+}

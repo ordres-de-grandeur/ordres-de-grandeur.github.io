@@ -1,0 +1,503 @@
+{
+ "title": "Quelques ODG du rapport du HCC | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zdnprw",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "raw_text": "Quelques ODG du rapport du HCC | CLIMAT | ÉNERGIE | ENVIRONNEMENT | Lorentz Dutrievoz | 10/31/2023 | 13 min read",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "zo4rQS",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/capture-daa-c-cran-2023-11-29-a-19.17.05-m2Wl8yX5GvsLWVQQ.png",
+     "alt": "",
+     "href": null,
+     "col": "10/16",
+     "row": "2/3"
+    },
+    {
+     "type": "text",
+     "html": "<p>Regroupant des experts scientifiques en lien avec le climat, le Haut conseil pour le climat (HCC) a pour but d'évaluer annuellement les trajectoires de baisses des émissions de gaz à effet de serre de la France. Le <u><a href=\"https://www.hautconseilclimat.fr/publications/rapport-annuel-2023-acter-lurgence-engager-les-moyens/\">rapport annuel du HCC</a></u> est sorti ce mois de juin 2023 (une version grand public est disponible <u><a href=\"https://www.hautconseilclimat.fr/publications/rapport-grand-public-2023/\">ici</a></u>). Destiné aux politiques du gouvernement français, il évalue l'action publique en matière de climat, et sa cohérence avec les engagements internationaux de la France, en particulier le respect des budgets carbone, et l'atteinte de la neutralité carbone en 2050. Nous avons décidé de mettre en avant quelques ordres de grandeur qui paraissent dans ce rapport.</p>",
+     "col": "2/22",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<p>⚠️ Cet article n'est pas une synthèse du rapport, ni une analyse, mais une présentation de quelques ordres de grandeur, présentés selon nos propres graphiques.</p>",
+     "col": "2/22",
+     "row": "6/7"
+    },
+    {
+     "type": "text",
+     "html": "<p>Nous listerons d’abord les émissions des secteurs les plus émetteurs, puis nous discuterons des conséquences du dérèglement climatique sur la France, avant de s'intéresser à la trajectoire actuelle au vu des politiques mises en place.</p><p>Les tableaux ci-dessous présentent les données <u>pour la France</u>. Les graphes se basent sur les données du rapport. Une explication des unités présentes dans l'article (TWh, Mt, Ha) se trouve en fin d'article.</p>",
+     "col": "2/22",
+     "row": "8/9"
+    },
+    {
+     "type": "text",
+     "html": "<h4>Les émissions territoriales françaises par secteur</h4>",
+     "col": "2/22",
+     "row": "9/10"
+    },
+    {
+     "type": "text",
+     "html": "<p><u><a href=\"https://unfccc.int/fr/a-propos-des-ndcs/l-accord-de-paris\">Les objectifs de l'Accord de Paris sur le climat de 2015</a></u>, signés par 193 pays, visent à limiter le réchauffement (planétaire) “bien en-dessous de 2.0° C”. Pour ce faire, tous les pays doivent réduire drastiquement leurs émissions de CO2e. Il est donc nécessaire de connaitre la répartition des émissions au sein d'une économie. Le tableau ci-dessous montre la répartition des émissions par secteur pour la France en 2022.</p>",
+     "col": "2/22",
+     "row": "11/12"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/capture-daa-c-cran-2023-10-31-a-11.31.49-dOq72JJDnRFWWyn1.png",
+     "alt": "",
+     "href": null,
+     "col": "6/19",
+     "row": "13/14"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Le secteur le plus émetteur est celui des transports</h6>",
+     "col": "2/14",
+     "row": "15/16"
+    },
+    {
+     "type": "text",
+     "html": "<p>Le graphique ci-dessous montre que le véhicule particulier est le grand responsable des émissions du secteur.</p>",
+     "col": "2/22",
+     "row": "17/18"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/capture-20d-e2-80-99-c3-a9cran-202023-10-28-20-c3-a0-2018.14.35-AoP6koVwvDhwEaZ2.png",
+     "alt": "",
+     "href": null,
+     "col": "8/18",
+     "row": "19/20"
+    },
+    {
+     "type": "text",
+     "html": "<p>*Les transports aériens et maritimes internationaux ne sont pas pris en compte dans le graphique.</p>",
+     "col": "2/22",
+     "row": "21/22"
+    },
+    {
+     "type": "text",
+     "html": "<h6>L'agriculture est le deuxième secteur le plus émetteur</h6>",
+     "col": "2/22",
+     "row": "23/24"
+    },
+    {
+     "type": "text",
+     "html": "<p>L'élevage (principalement bovin) est responsable de plus de la moitié des émissions du secteur.</p>",
+     "col": "2/22",
+     "row": "25/26"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/capture-daa-c-cran-2023-10-31-a-11.39.54-YD0DzLNg0xhnyabM.png",
+     "alt": "",
+     "href": null,
+     "col": "8/18",
+     "row": "27/28"
+    },
+    {
+     "type": "text",
+     "html": "<p>Les émissions du secteur bovin représentent 83% des émissions de l’élevage en 2021</p>",
+     "col": "3/21",
+     "row": "28/29"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Des émissions importantes et un puits de carbone qui s'affaiblit </h6>",
+     "col": "2/22",
+     "row": "30/31"
+    },
+    {
+     "type": "text",
+     "html": "<p>Grâce à un processus naturel d'absorption du CO2, les forêts, et la végétation herbacée peuvent stocker du carbone sous forme organique dans les écosystèmes forestiers et dans les sols. Les puits de carbone désignent donc les écosystèmes qui absorbent et stockent le carbone de l’atmosphère.</p>",
+     "col": "2/20",
+     "row": "32/33"
+    },
+    {
+     "type": "text",
+     "html": "<p><u><a href=\"https://inventaire-forestier.ign.fr/IMG/pdf/memento_2023.pdf\">Les puits de carbone français</a></u>, principalement constitués des forêts, stockent de moins en moins de carbone (-21% entre 2020 et 2021). Cette réduction est attribuable à</p>",
+     "col": "2/20",
+     "row": "34/35"
+    },
+    {
+     "type": "text",
+     "html": "<ul><li><p>l'augmentation de la mortalité* en forêt due aux périodes récurrentes d'épisodes de sécheresse, ainsi qu'à des conditions climatiques difficiles et propices aux insectes xylophages (qui rongent le bois).</p></li><li><p>la diminution de la croissance des arbres (pour les mêmes raisons que l'augmentation de la mortalité)</p></li><li><p>l’augmentation des prélèvements de bois (notamment due aux coupes sanitaires d'épicéas victimes des sécheresses ou d'insectes ravageurs). [1]</p></li></ul>",
+     "col": "2/20",
+     "row": "36/37"
+    },
+    {
+     "type": "text",
+     "html": "<p>*la mortalité des arbres représente la quantité (en volume) d'arbres morts sur un hectare. En France celle-ci a fortement augmenté (+54% sur cette dernière décennie). </p>",
+     "col": "2/20",
+     "row": "38/39"
+    },
+    {
+     "type": "text",
+     "html": "<p>Ainsi, le secteur UTCATF (utilisation des terres, du changement d’affectation des terres et de la foresterie) stocke 17.1 Mt CO2e. Pour bien se rendre compte, cela signifie que le secteur des transports émet presque 10x ce que les forêts françaises sont capables de stocker.</p>",
+     "col": "2/20",
+     "row": "40/41"
+    },
+    {
+     "type": "text",
+     "html": "<h4>Les conséquences d'un réchauffement </h4>",
+     "col": "2/22",
+     "row": "42/43"
+    },
+    {
+     "type": "text",
+     "html": "<p>La hausse des émissions entraine un réchauffement global qui perturbe les sphères biologiques, sociales, et économiques.</p>",
+     "col": "2/22",
+     "row": "44/45"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Le réchauffement est cause de canicules toujours plus violentes et fréquentes</h6>",
+     "col": "2/22",
+     "row": "46/47"
+    },
+    {
+     "type": "text",
+     "html": "<p>Notre corps transpire pour évacuer la chaleur grâce aux fines gouttelettes d'eau qui s'évaporent. Cependant, lorsque la température et le taux d'humidité sont trop élevés notre corps n'est plus en mesure de transpirer. Dès lors, il emmagasine toute la chaleur, ce qui devient extrêmement dangereux  (<u><a href=\"https://www.instagram.com/reel/CxDo03zoz_s/?utm_source=ig_web_copy_link&amp;igshid=MzRlODBiNWFlZA==\">vidéo ODG sur ce sujet</a></u>). Ces conditions ne sont plus rares et adviennent maintenant chaque année.</p>",
+     "col": "2/22",
+     "row": "48/49"
+    },
+    {
+     "type": "text",
+     "html": "<p> 🚨 Environ 7 000 français sont morts en 2022 à cause de la chaleur anormalement élevée*</p>",
+     "col": "2/22",
+     "row": "50/52"
+    },
+    {
+     "type": "text",
+     "html": "<p>*6 969 morts</p>",
+     "col": "2/13",
+     "row": "51/53"
+    },
+    {
+     "type": "text",
+     "html": "<p>Pour comparer, c'est 2x plus que le <u><a href=\"https://www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-definitif-de-laccidentalite-routiere-en-2022-mortalite.\">nombre de décès liés aux accidents de la route</a></u> en 2022 qui s'élèvent à 3 267 morts [2].</p>",
+     "col": "2/22",
+     "row": "54/55"
+    },
+    {
+     "type": "text",
+     "html": "<p>L'année 2022 était particulièrement chaude (avec de nouveaux records de température battus). Cependant, avec les trajectoires actuelles d'émissions et de hausse des températures, il est certain que ces périodes caniculaires se reproduiront plus intensément et plus longtemps. Le <a href=\"https://www.ipcc.ch/report/ar6/syr/\">rapport du GIEC</a> (groupe d'experts intergouvernemental sur l'évolution du climat) a mis en avant le nombre de jours par an <strong>où les conditions combinées de température et d'humidité présentent un risque de mortalité pour les individus. </strong>[3]</p><p>Selon le GIEC, si l’on continue sans rien changer et que nous suivons le scénario “Business as usual”, les températures pourront grimper jusqu’à 4.2-5.4°C d’ici 2100. Une grande partie des pays de la ceinture tropicale deviendra <strong>invivable sur toute l’année</strong><strong>.</strong></p>",
+     "col": "2/22",
+     "row": "56/57"
+    },
+    {
+     "type": "text",
+     "html": "<p>En France, une dizaine de jours chaque année seront létaux à cause des conditions climatiques.    </p>",
+     "col": "2/22",
+     "row": "58/59"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/capture-20d-e2-80-99-c3-a9cran-202023-10-29-20-c3-a0-2019.52.50-A3QPWLxRONug8xLM.png",
+     "alt": "",
+     "href": null,
+     "col": "2/22",
+     "row": "60/61"
+    },
+    {
+     "type": "text",
+     "html": "<p>En 2003, la France a subi une canicule extrêmement dévastatrice, du fait des conséquences de la chaleur sur la population, mais aussi du manque de préparation des autorités sanitaires qui se sont retrouvées débordées. 14 800 morts ont été recensés.</p><p>Pour en savoir plus, <u><a href=\"https://www.santepubliquefrance.fr/determinants-de-sante/climat/fortes-chaleurs-canicule/documents/rapport-synthese/estimation-de-la-fraction-de-la-mortalite-attribuable-a-l-exposition-de-la-population-generale-a-la-chaleur-en-france-metropolitaine.-application-a\">Santé Publique France</a></u> a publié une analyse sur ce sujet [4]</p>",
+     "col": "2/22",
+     "row": "62/63"
+    },
+    {
+     "type": "text",
+     "html": "<h6>La chaleur dérègle le cycle de l'eau, vital pour notre agriculture, et donc pour nous</h6>",
+     "col": "2/22",
+     "row": "64/65"
+    },
+    {
+     "type": "text",
+     "html": "<p>Notre terre, que l'on appelle la planète bleue, est majoritairement recouverte d'eau. Cependant, l'eau qui nous est utile et consommable provient de l'eau <strong>douce;</strong> <u>beaucoup moins abondante</u>. En réalité, c'est 0,025% de l'eau sur terre que l'on peut consommer <u><a href=\"https://www.cieau.com/connaitre-leau/leau-dans-la-nature/eau-douce-tout-savoir/#:~:text=Voyons comment se répartit l'eau sur Terre %3A&amp;text=L'homme ne peut utiliser,exploités pour la consommation humaine\">[5]</a></u>.</p>",
+     "col": "2/22",
+     "row": "66/67"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/capture-20d-e2-80-99-c3-a9cran-202023-10-29-20-c3-a0-2020.19.13-AQE4ML0LorHB13Ez.png",
+     "alt": "",
+     "href": null,
+     "col": "11/15",
+     "row": "68/69"
+    },
+    {
+     "type": "text",
+     "html": "<p>Cette image représente 1) la quantité d'eau salée, 2) la quantité d'eau douce, 3) la quantité d'eau douce utilisable (le minuscule point). <u><a href=\"https://www.usgs.gov/media/images/all-earths-water-a-single-sphere\">source</a></u></p>",
+     "col": "9/17",
+     "row": "69/70"
+    },
+    {
+     "type": "text",
+     "html": "<p>Un peu plus sur la disponibilité en eau:</p>",
+     "col": "2/12",
+     "row": "71/72"
+    },
+    {
+     "type": "text",
+     "html": "<p>Le cycle de l'eau est un phénomène important dans la compréhension des enjeux de l'eau. Lors de son cycle, l’eau s’évapore depuis la Terre vers l’atmosphère, condense dans l’atmosphère puis retombe sous forme de pluie/grêle/neige sur la Terre. Plus précisément, l'eau douce a deux origines : les rivières qui entrent sur le territoire, et la partie des précipitations rejoignant les cours d'eau et les nappes phréatiques (une autre partie se perd en rejoignant les océans) <u><a href=\"https://www.statistiques.developpement-durable.gouv.fr/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990-2018\">[6]</a></u>.</p><p>Un monde plus chaud signifie plus d’évaporation, donc moins d’eau douce liquide accessible sur Terre, auquel vient s’ajouter la distribution non-uniforme des précipitations. En France, les précipitations vont être réduites, ce qui va mécaniquement engendrer une baisse des quantités d'eau sur le territoire.</p><p>Cette <u>diminution des précipitations</u>, et cette <u>augmentation de l'évaporation</u> -entre autres celle par les végétaux (évapotranspiration)- réduisent les quantités d'eau douce sur le territoire.</p>",
+     "col": "2/22",
+     "row": "73/74"
+    },
+    {
+     "type": "text",
+     "html": "<p>💧 En France, la quantité d'eau douce qui entre sur le territoire a baissé de 14%.*</p>",
+     "col": "2/22",
+     "row": "75/76"
+    },
+    {
+     "type": "text",
+     "html": "<p>*14% c'est la baisse moyenne sur la période 2002-2018 comparée à la période 1990-2001.</p>",
+     "col": "2/22",
+     "row": "77/78"
+    },
+    {
+     "type": "text",
+     "html": "<p>Pour les curieux, 197 milliards de m3 d’eau sont disponibles sur la métropole française</p>",
+     "col": "2/22",
+     "row": "79/80"
+    },
+    {
+     "type": "text",
+     "html": "<p>Note à part sur le dessalement:</p>",
+     "col": "2/22",
+     "row": "81/83"
+    },
+    {
+     "type": "text",
+     "html": "<p>Il est tentant de penser pouvoir dépendre du dessalement pour répondre à la demande en eau. Une première réflexion sur le transport de l'eau, nécessaire pour les villes non côtières (comme Paris), souligne des problèmes de logistique, ainsi que de quantité.</p><p>Deuxièmement, le dessalement est un processus qui ne produit pas des quantités d'eau suffisamment importantes assez rapidement. Les productions <u>mondiales</u> d'eau provenant d'usines de dessalement représentent l'équivalent de 1/5 des ressources d'eau disponibles du territoire <u>Français</u>. <u><a href=\"https://www.connaissancedesenergies.org/tribune-actualite-energies/le-dessalement-des-eaux-quand-lutiliser-et-quel-prix#:~:text=En 2020%2C près de 100,%25 depuis 2010(3)](https://www.connaissancedesenergies.org/tribune-actualite-energies/le-dessalement-des-eaux-quand-lutiliser-et-quel-prix#:~:text=En%202020%2C%20pr%C3%A8s%20de%20100,%25%20depuis%202010(3))\">[7]</a></u></p><p>Troisièmement, l'eau traitée par les usines de dessalement est beaucoup plus chère que l'eau douce (notamment parce qu'elle requière des grandes quantités d'énergie). Cela rejoint un quatrième point sur le fort impact environnemental des usines de dessalement. Avec une estimation de consommation d'énergie de 100TWh, les usines de dessalement, à l'échelle mondiale, seraient responsables des émissions de 76 millions de tonnes de CO2e en 2014.</p><p>Malgré ces points, la montée des eaux va conduire à la contamination des rivières par l'eau de mer, ce qui réduira les quantité d'eau douce disponible. Le Vietnam est un des pays déjà touché par cette problématique. Le dessalement restera donc nécessaire.</p><p><strong>L'eau douce devient donc une ressource rare</strong>, qu'il est important de préserver.</p>",
+     "col": "2/22",
+     "row": "82/84"
+    },
+    {
+     "type": "text",
+     "html": "<p>L'agriculture</p>",
+     "col": "2/5",
+     "row": "85/87"
+    },
+    {
+     "type": "text",
+     "html": "<p>Premier consommateur d'eau en France, l'agriculture est la première victime collatérale de la baisse de la quantité d'eau sur le territoire. Une culture avec moins d'eau cause une réduction de la production (=du rendement).</p><p>Le rapport du HCC détaille les facteurs aggravant les productions agricoles comme : (1) les <strong>hivers plus doux</strong> qui entraînent une exposition au gel tardif (2) l’<strong>augmentation précoce de l’évapotranspiration</strong> qui entraîne une sécheresse printanière au moment de la levée des semis (germination des graines) (3) des <strong>événements composites</strong> comme des hiver doux ou des printemps humides affectant la floraison et favorisant les maladies (4) les<strong> vagues de chaleur et sécheresses estivales</strong>, et (5) l’<strong>intensification de la variabilité du cycle de l’eau</strong>”.</p><p>Cela a pour conséquence la réduction des rendements agricoles.</p>",
+     "col": "2/22",
+     "row": "86/88"
+    },
+    {
+     "type": "text",
+     "html": "<p>🌾 L'agriculture observe une baisse de rendement de 10 à 30% en 2022.*</p>",
+     "col": "2/22",
+     "row": "89/90"
+    },
+    {
+     "type": "text",
+     "html": "<p>*selon les types de culture, par rapport à la moyenne sur les 5 dernières années.</p>",
+     "col": "2/22",
+     "row": "91/92"
+    },
+    {
+     "type": "text",
+     "html": "<p>Par exemple, la production de maïs en 2022, est la plus faible depuis 1990, à cause des sécheresses. La production de fourrage (qui est un mélange de plantes destiné à l'alimentation des élevages) a subi une baisse de 30% par rapport à sa valeur moyenne sur les 5 dernières années.</p><p>Ces pertes sont importantes, remettent en question la dynamique des territoires européens, et soulèvent des enjeux quant à la souveraineté alimentaire de la France.</p>",
+     "col": "2/22",
+     "row": "93/94"
+    },
+    {
+     "type": "text",
+     "html": "<p>Les feux de foret</p>",
+     "col": "2/7",
+     "row": "95/96"
+    },
+    {
+     "type": "text",
+     "html": "<p>La diminution de l'eau sur le territoire augmente la sensibilité de la végétation au risque de feu.</p>",
+     "col": "2/22",
+     "row": "97/98"
+    },
+    {
+     "type": "text",
+     "html": "<p><em>L’année 2022 a été à la fois l’année la plus chaude et l’une des deux années les moins pluvieuses en France depuis 1959, ces facteurs combinés sont propices à la sécheresse des sols et à un stress hydrique intense et prolongé pour la végétation.</em></p>",
+     "col": "4/22",
+     "row": "99/100"
+    },
+    {
+     "type": "text",
+     "html": "<p>   🔥 72 000 hectares de forêt ont brulé en 2022 en France.</p>",
+     "col": "2/22",
+     "row": "101/102"
+    },
+    {
+     "type": "text",
+     "html": "<p>Cela représente 135 000 terrains de football. Ces feux sont aussi responsables des émissions de 2.5 Mt de CO2.</p>",
+     "col": "2/22",
+     "row": "103/104"
+    },
+    {
+     "type": "text",
+     "html": "<h4>Nous sommes en retard par rapport à nos objectifs </h4>",
+     "col": "2/22",
+     "row": "105/106"
+    },
+    {
+     "type": "text",
+     "html": "<p>Différents groupes d'experts ont élaboré des trajectoires nationales et européennes pour respecter nos objectifs des accords de Paris (limiter la hausse des températures bien en dessous de 2°C).</p><ul><li><p>La <strong><a href=\"https://www.ecologie.gouv.fr/sites/default/files/2020-03-25_MTES_SNBC2.pdf\">Stratégie National Bas Carbone (SNCB)</a></strong> donne des orientations pour mettre en œuvre la transition vers une “économie bas-carbone, circulaire et durable”, et fixe des objectifs sur différents horizons (2030, 2050). Elle a été révisée en 2018-2019 et on utilise l'abréviation SNBC 2. <u><a href=\"https://www.ecologie.gouv.fr/sites/default/files/2020-03-25_MTES_SNBC2.pdf\">[8]</a></u></p></li><li><p>Le <strong><u><a href=\"https://www.consilium.europa.eu/en/policies/green-deal/fit-for-55-the-eu-plan-for-a-green-transition/\">Fit for 55</a></u></strong> est un paquet de proposition de lois européen réévaluant les législations de l'UE pour réduire d'au moins 55% les émissions de gaz à effet de serre.</p></li></ul><p>Le HCC évalue la trajectoire de la France selon ces deux rapports.</p>",
+     "col": "2/22",
+     "row": "107/108"
+    },
+    {
+     "type": "text",
+     "html": "<p><u>Certains</u> des objectifs mis en avant dans le rapport sont répertoriés ci-dessous.</p>",
+     "col": "2/22",
+     "row": "109/110"
+    },
+    {
+     "type": "text",
+     "html": "<h6>La baisse des émissions n'est pas au rendez-vous  </h6>",
+     "col": "2/22",
+     "row": "111/112"
+    },
+    {
+     "type": "text",
+     "html": "<p>Les émissions de gaz à effet de serre de la France ont diminué de 2.7% entre 2021 et 2022.</p>",
+     "col": "2/22",
+     "row": "113/114"
+    },
+    {
+     "type": "text",
+     "html": "<p><em>“La baisse des émissions de GES en 2022 est le résultat de </em><em>fortes baisses dans les secteurs du bâtiment et de l’industrie</em><em>, partiellement compensées par des </em><em>hausses dans les secteurs de la transformation d’énergie et des transports.</em><em>”</em></p>",
+     "col": "4/22",
+     "row": "115/116"
+    },
+    {
+     "type": "text",
+     "html": "<p>Ces baisses sont notamment dues à un hiver plus doux (donc moins de chauffage), représentant deux tiers des baisses, et à des mesures de sobriété en réponse à la hausse des prix de l'énergie.</p><p>Cependant, la France est en retard quant aux objectifs définis.</p>",
+     "col": "2/22",
+     "row": "117/118"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong> 📉 “Le rythme de réduction d’émissions brutes* de la France doit </strong><strong>presque</strong><strong> doubler pour atteindre les objectifs du paquet législatif européen Fit for 55 en 2030”.</strong></p>",
+     "col": "2/22",
+     "row": "119/120"
+    },
+    {
+     "type": "text",
+     "html": "<p>Plus précisément, la baisse annuelle moyenne (2019-2022) est de 9,1 Mt CO2e. Les objectifs du paquet Fit for 55 requièrent une baisse de 17Mt CO2e par an sur la période 2023-2030.</p><p>*les émissions brutes représentent les émissions émises et ne prennent pas en compte les émissions captées pas les puits de carbone.</p>",
+     "col": "2/22",
+     "row": "121/122"
+    },
+    {
+     "type": "text",
+     "html": "<h6>L'augmentation de production d'électricité renouvelable est très insuffisante</h6><p>Pour répondre à la demande énergétique tout en diminuant nos émissions, il est indispensable de changer nos sources de production, notamment en minimisant l'utilisation d'énergie fossile, pour installer des sources dites bas carbone comme le solaire ou l'éolien. Cependant, les objectifs ne sont pas tenus :</p>",
+     "col": "2/22",
+     "row": "123/124"
+    },
+    {
+     "type": "text",
+     "html": "<p>   ⚡️ Le développement des énergies renouvelables est 3x plus lent que prévu par la SNBC 2.</p>",
+     "col": "2/22",
+     "row": "125/126"
+    },
+    {
+     "type": "text",
+     "html": "<p>L'augmentation de la production d'électricité renouvelable a augmenté de 2.8 TWh/an sur la période 2015-2022, alors que la SNBC 2 prévoyait une augmentation de 8.4 TWh/an. Le développement des parcs éoliens et solaires n'est pas suffisamment rapide.</p>",
+     "col": "2/22",
+     "row": "127/128"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Même si le secteur du bâtiment a vu ses émissions fortement baisser, le rythme de rénovation est très insuffisant.</h6><p>Le secteur du bâtiment est un pilier important dans la transition énergétique car il est responsable d'une partie significative des émissions françaises (15,9%). Il est possible de réduire drastiquement ces émissions seulement grâce aux technologies actuelles (pour la rénovation des logis ou pour l'installation de chauffage plus propre). En 2022, l’Observatoire national de la rénovation énergétique estime à <strong>5,2 millions de logements le nombre de passoires thermiques.</strong> En 2023, la France compte 37,8 millions de logements hors Mayotte <u><a href=\"https://www.insee.fr/fr/statistiques/7700305#:~:text=qu%27en%201983-,Le%20nombre%20de%20logements%20augmente%20moins%20vite%20depuis%202007,logements%20résulte%20de%20différents%20facteurs.\">[9]</a></u>.</p><p><strong>Le rythme actuel de rénovation énergétique du parc résidentiel est très insuffisant.</strong></p>",
+     "col": "2/22",
+     "row": "129/130"
+    },
+    {
+     "type": "text",
+     "html": "<p>   🏠  66 000. C'est le nombre de rénovations en 2022. La SNCB 2 en prévoyait 370 000, donc 6x plus.</p>",
+     "col": "2/22",
+     "row": "131/132"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Même à un petit rythme, nous avançons</h6><p>👮‍♀️Plus de <strong>3 145 lois climatiques sont en place au niveau mondial</strong>, qui ont permis d’éviter d’émettre <strong>plusieurs milliards de tonnes</strong> d'équivalent CO2 par an.</p><p>📄<strong>138 recommandations</strong> faites par le Haut conseil pour le climat (en 2022)</p><ul><li><p>🔜 59 sont en cours ou prévues</p></li><li><p>🟠 44 ont été reprises mais en partie seulement</p></li><li><p>🟢 21 ont été entièrement accomplies</p></li></ul>",
+     "col": "2/22",
+     "row": "133/134"
+    },
+    {
+     "type": "text",
+     "html": "<h4>Conclusion</h4><p>La France fait face à un changement climatique lourd de conséquences et se prépare à des scénarios extrêmes dont celui d'une augmentation des températures de +4°C sur le territoire <u><a href=\"https://www.lemonde.fr/idees/article/2023/06/20/changement-climatique-adapter-la-france-a-4-c-en-2100-suppose-un-grand-debat-democratique_6178452_3232.html#:~:text=Désormais%2C%20sous%20l%27impulsion%20du,mènent%20les%20politiques%20actuelles%20des\">[10]</a></u>. Face à une crise d'une telle ampleur, il est crucial d'entreprendre des actions de transformation, et d'anticiper une politique de rupture.</p>",
+     "col": "2/22",
+     "row": "135/136"
+    },
+    {
+     "type": "text",
+     "html": "<p>Voici 8 ODG à retenir</p>",
+     "col": "2/22",
+     "row": "137/138"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/capture-20d-e2-80-99-c3-a9cran-202023-11-11-20-c3-a0-2010.05.27-Aq261o4zKVIz20Ge.png",
+     "alt": "",
+     "href": null,
+     "col": "4/20",
+     "row": "139/140"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Quelques unités avec comparaison</h6><p><strong>TWh</strong>: Le Tera Watt hour est une unité d'énergie qui correspond à 10^12 Wh. Pour comparer l'homme consomme en moyenne l'équivalent de 2,4 kWh soit 2400 Wh par jour. Donc 1 TWh c'est égal à l'énergie journalière de plus de 400 millions d'humains. </p><p><strong>Mt</strong>: million de tonnes. 1Mt correspond donc à 12 500 humains de 80kg. </p><p><strong>Ha</strong>: hectare. 1 hectare c'est un terrain de 100m par 100m donc une superficie de 10 000 m^2. Pour comparer 1 terrain de foot c'est 0.7 ha.</p><p><strong>CO2e</strong> = CO2 équivalent (définition inspirée du GIEC) : L'émission en équivalent CO2 est la quantité émise de dioxyde de carbone (CO2) qui provoquerait les mêmes conséquences qu’une quantité émise d’un seul ou de plusieurs gaz à effet de serre (GES).</p>",
+     "col": "2/22",
+     "row": "141/142"
+    },
+    {
+     "type": "text",
+     "html": "<h4>Sources</h4><p>Le rapport en question: Haut Conseil pour le Climat. (2023). Acter l'urgence, engager les moyens. <br/>https://www.hautconseilclimat.fr </p><p>[1] : IGN. (2023). Inventaire Forestier National.<br/>https://inventaire-forestier.ign.fr/IMG/pdf/memento_2023.pdf</p><p>[2] : Ministère de l’Intérieur. (2022). Le bilan définitif de l’accidentalité routière en 2022 : La mortalité routière en France en 2022 avoisine celle d'avant la crise sanitaire. www.interieur.gouv.fr/actualites/communiques-de-presse/bilan-definitif-de-laccidentalite-routiere-en-2022-mortalite.</p><p>[3] : IPCC, 2023: Summary for Policymakers. In: Climate Change 2023: Synthesis Report. Contribution of Working Groups I, II and III to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change [Core Writing Team, H. Lee and J. Romero (eds.)]. IPCC, Geneva, Switzerland, pp. 1-34, doi: 10.59327/IPCC/AR6-9789291691647.001</p><p>[4] : Santé Publique France. (2023). Estimation de la fraction de la mortalité attribuable à l’exposition de la population générale à la chaleur en France métropolitaine. ://www.santepubliquefrance.fr/determinants-de-sante/climat/fortes-chaleurs-canicule/documents/rapport-synthese/estimation-de-la-fraction-de-la-mortalite-attribuable-a-l-exposition-de-la-population-generale-a-la-chaleur-en-france-metropolitaine.-application-a</p><p>[5] : Le centre d'information sur l'eau. L'eau douce: sa formation, ses réservoirs et les ressources disponibles.  <u><a href=\"https://www.cieau.com/connaitre-leau/leau-dans-la-nature/eau-douce-tout-savoir/#:~:text=Voyons comment se répartit l'eau sur Terre %3A&amp;text=L'homme ne peut utiliser,exploités pour la consommation humaine\">source</a></u></p><p>[6] : Ministère de la transition écologique et de la cohésion des territoires. (2022). Évolutions de la ressource en eau renouvelable en France métropolitaine de 1990 à 2018.”  [www.statistiques.developpement-durable.gouv.fr/evolutions-de-la-ressource-en-eau-renouvelable-en-france-metropolitaine-de-1990-2018]</p><p>[7] : Cabassud. C, (2023). Le dessalement des eaux, quand l’utiliser et à quel prix ? <u><a href=\"https://www.connaissancedesenergies.org/tribune-actualite-energies/le-dessalement-des-eaux-quand-lutiliser-et-quel-prix#:~:text=En 2020%2C près de 100,%25 depuis 2010(3)](https://www.connaissancedesenergies.org/tribune-actualite-energies/le-dessalement-des-eaux-quand-lutiliser-et-quel-prix#:~:text=En%202020%2C%20pr%C3%A8s%20de%20100,%25%20depuis%202010(3))\">source</a></u></p><p>[8] : Ministère de la transition écologique et solidaire. (2020). La Transition Écologique et Solidaire Vers La Neutralité Carbone.<br/>www.ecologie.gouv.fr/sites/default/files/2020-03-25_MTES_SNBC2.pdf.</p><p>[9] : Institut national de la statistique et des études économiques. (2023). <em>37,8 millions de logements en France au 1er janvier 2023. </em><u><a href=\"https://www.insee.fr/fr/statistiques/7700305#:~:text=qu%27en%201983-,Le%20nombre%20de%20logements%20augmente%20moins%20vite%20depuis%202007,logements%20résulte%20de%20différents%20facteurs\">source</a></u></p><p>[10] :  Garric, A. Le Monde. (2023) <em>Adapter la France à une hausse de 4 °C en 2100 suppose un grand débat démocratique. </em><u><a href=\"https://www.lemonde.fr/idees/article/2023/06/20/changement-climatique-adapter-la-france-a-4-c-en-2100-suppose-un-grand-debat-democratique_6178452_3232.html#:~:text=Désormais%2C%20sous%20l%27impulsion%20du,mènent%20les%20politiques%20actuelles%20des\">source</a></u></p><p>Pour aller plus loin sur le sujet de l'eau:<br/>Joassard, I., Bréjoux, E., Larrieu, C., Dequesne, J. « Eau et milieux aquatiques - les chiffres clés » , Édition 2020. <br/>https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2020-12/datalab_80_chiffres_cles_eau_edition_2020_decembre2020_1.pdf</p>",
+     "col": "2/22",
+     "row": "143/144"
+    }
+   ],
+   "background": ""
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Quelques ODG du rapport du HCC",
+  "url": "https://ordres-de-grandeur.com/quelques-odg-du-rapport-du-hcc",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/capture-daa-c-cran-2023-11-29-a-19.27.06-YD0Dl72y6OtV1EQb.png",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2023-10-31T10:21:30.044Z",
+  "dateModified": "2023-10-31T10:21:30.044Z",
+  "timeRequired": "PT13M",
+  "articleSection": [
+   "climat",
+   "énergie",
+   "environnement"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/capture-daa-c-cran-2023-11-29-a-19.27.06-YD0Dl72y6OtV1EQb.png"
+}

@@ -1,0 +1,127 @@
+{
+ "title": "Ordres de grandeur - le monde raconté par les nombres | Ordres de grandeur",
+ "description": "Bienvenu sur notre site de vulgarisation scientifique où nous publions vidéos et articles pour déchiffrer le monde par le prisme des ordres de grandeur. Par Arthur Gublin, Niels Dutrievoz et Baptiste Arnaud.",
+ "blocks": [
+  {
+   "id": "z18Ewb",
+   "cls": [
+    "block",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/teamodg-mP4OjE7k2Qh4wEMo.jpg",
+     "alt": "",
+     "href": null,
+     "col": "4/5",
+     "row": "2/4"
+    },
+    {
+     "type": "text",
+     "html": "<p>Nous sommes trois <strong>doctorants</strong> et vulgarisateurs passionnés de sciences. Depuis deux ans, nous réalisons des<strong> vidéos courtes</strong> sur les réseaux sociaux pour explorer les ordres de grandeur : ces écarts vertigineux entre l’infiniment petit et l’infiniment grand, qui éclairent notre perception du monde.</p><p>Du nombre de bactéries dans une goutte d’eau à la masse de l’univers, de l’énergie contenue dans un grain d’uranium à l’empreinte carbone d’un steak, nous explorons avec nos communautés<strong> les nombres </strong>qui nous entourent au quotidien.</p><p>À travers des exemples concrets, des comparaisons frappantes et l’histoire scientifique qui les accompagne, nous voulons éveiller la curiosité et offrir des clés pour mieux comprendre le monde : grâce aux ordres de grandeur, on peut distinguer ce qui est négligeable de ce qui est essentiel.</p><p>Notre objectif est simple :<strong> diffuser la science</strong> avec un mélange d’apprentissage et de divertissement. Nous cherchons à stimuler l’esprit critique et apporter un point de vue important sur des enjeux majeurs — énergie, santé, climat. </p>",
+     "col": "2/7",
+     "row": "5/6"
+    },
+    {
+     "type": "text",
+     "html": "<h1>Ordres de grandeur</h1>",
+     "col": "3/6",
+     "row": "1/3"
+    }
+   ]
+  },
+  {
+   "id": "zotc2L",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4><a href=\"https://ordres-de-grandeur.com/videos\">Vidéos</a></h4>",
+     "col": "1/2",
+     "row": "2/3"
+    },
+    {
+     "type": "other",
+     "comp": "instagram-feed layout-element__component layout-element__component--GridInstagramFeed",
+     "text": "",
+     "links": [],
+     "imgs": [],
+     "col": "1/2",
+     "row": "4/5"
+    }
+   ],
+   "background": ""
+  },
+  {
+   "id": "zKU0st",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4><a href=\"https://ordres-de-grandeur.com/articles\">Articles</a></h4>",
+     "col": "1/2",
+     "row": "2/3"
+    }
+   ]
+  },
+  {
+   "id": "zqugIt",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden"
+   ],
+   "items": [],
+   "raw_text": "1 | 2 | 3 | 4 | 5",
+   "links": [],
+   "imgs": []
+  },
+  {
+   "id": "ztrRAS",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "text",
+     "html": "<h4>Suivez nous sur nos réseaux sociaux</h4>",
+     "col": "1/4",
+     "row": "2/3"
+    },
+    {
+     "type": "social",
+     "col": "2/3",
+     "row": "4/5"
+    },
+    {
+     "type": "text",
+     "html": "<h6>contact : <u><a href=\"mailto:ordresdegrandeur@gmail.com\">ordresdegrandeur@gmail.com</a></u></h6>",
+     "col": "1/4",
+     "row": "6/7"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Ordres de grandeur - le monde raconté par les nombres",
+  "url": "https://ordres-de-grandeur.com",
+  "description": "Bienvenu sur notre site de vulgarisation scientifique où nous publions vidéos et articles pour déchiffrer le monde par le prisme des ordres de grandeur. Par Arthur Gublin, Niels Dutrievoz et Baptiste Arnaud.",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png",
+  "inLanguage": "fr",
+  "keywords": [
+   "ordres de grandeur",
+   "science",
+   "vulgarisation"
+  ],
+  "@type": "WebSite"
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/apercissu-site-YKbN0e1VKWFQQ9v6.png"
+}

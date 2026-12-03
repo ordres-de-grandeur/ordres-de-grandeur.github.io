@@ -1,0 +1,197 @@
+{
+ "title": "Les arbres sont-ils vraiment immortels ? | Ordres de grandeur",
+ "description": "",
+ "blocks": [
+  {
+   "id": "zAmKlB",
+   "cls": [
+    "block",
+    "transition",
+    "transition--slide",
+    "transition--root-hidden",
+    "block--desktop-first-visible",
+    "block--mobile-first-visible"
+   ],
+   "items": [],
+   "background": "",
+   "raw_text": "Les arbres sont-ils vraiment immortels ? | BIODIVERSITÉ | CLIMAT | ENVIRONNEMENT | Elliot Lopez & Marie Bouchet | 1/27/2024 | 13 min read",
+   "links": [],
+   "imgs": [
+    ""
+   ]
+  },
+  {
+   "id": "z6hBwK",
+   "cls": [
+    "block"
+   ],
+   "items": [
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/mathusalem-dWx0x8x55WclVKoG.JPG",
+     "alt": "Arbre Mathusalem vieux de 5000 ans",
+     "href": null,
+     "col": "2/9",
+     "row": "1/2"
+    },
+    {
+     "type": "text",
+     "html": "<p>L’arbre Mathusalem, un pin de Britlescone âgé de près de 4600 ans en Californie. Photo prise par Piriya Photography (Getty Images).</p>",
+     "col": "2/9",
+     "row": "3/4"
+    },
+    {
+     "type": "text",
+     "html": "<p>Les arbres nous fascinent, notamment grâce à leur grande longévité et leur architecture majestueuse et imposante. En Afrique francophone, les arbres à palabres permettaient aux gens de se rassembler à l’abri du soleil pour discuter des affaires du village et se raconter des histoires. Dans la mythologie nordique, Yggdrasil, - l’Arbre-Monde - porte les différents royaumes de la Création et offre aux plus chanceux des passages vers un monde nouveau. Dans le monde imaginé par Tolkien, les Ents sont des créatures à l’apparence d’arbres. Elles sont les plus anciennes habitantes de la Terre du Milieu et symbolisent la sagesse, la justice et la fécondité. Bref, cette <strong>figure de l’arbre vénérable</strong> <strong>est</strong> <strong>omniprésente dans nos mythes et coutumes</strong>, mais sur quoi se base-t-elle exactement ?</p>",
+     "col": "2/9",
+     "row": "5/7"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/arbres-centenaires-des-tresors-de-biodiversite-YX4z4DGPjrcZjjB4.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/9",
+     "row": "6/8"
+    },
+    {
+     "type": "text",
+     "html": "<p>Allée des baobabs à Madagascar, avec ses arbres de 30 m de haut et vieux de plus de 800 ans. Photo prise par Beth Moon et publiée dans son livre “Ancient trees, Portraits of Time”  [<u><a href=\"https://www.geo.fr/animaux/arbres-centenaires-des-tresors-de-biodiversite-159164\">1</a></u>].</p>",
+     "col": "2/9",
+     "row": "8/10"
+    },
+    {
+     "type": "text",
+     "html": "<h6>Qui sont les arbres ?</h6><p>Nous ne pouvons répondre à cette question de la même façon que nous répondrions à la question “qui sont les humains” ? Facile, les humains appartiennent à l’espèce Homo sapiens et ont une branche rien que pour eux dans la <strong><u>théorie de l’évolution*</u></strong>. Dans cette théorie, on crée des ramifications pour symboliser les différentes espèces, tous les être vivants font donc partie de la même branche initiale, qui se sépare ensuite en plus petites ramifications au fur et à mesure que chaque espèce se différencie. Le comble des arbres, c’est qu'<strong>ils ne sont pas une espèce</strong> en soi, <strong>ni même une famille d’espèces</strong>, ils ne sont donc pas rassemblés dans une branche en particulier.</p><p>Être un arbre c’est plutôt se reconnaître dans un mode de vie : se différencier des autres plantes et pousser lentement, de manière verticale, afin de chercher le plus de lumière possible [<u><a href=\"https://www.livescience.com/are-trees-real\">2</a></u>, <u><a href=\"https://knowablemagazine.org/content/article/living-world/2018/what-makes-tree-tree\">3</a></u>]. D'après la définition des botanistes, les arbres sont réunis par un objectif commun : celui d’être une plante pérenne, dont la vie s’étale sur plusieurs années [<u><a href=\"https://extension.usu.edu/forestry/trees-cities-towns/tree-selection/what-is-a-tree\">4</a></u>]. On est d'accord, c'est une définition très floue. Même s'ils nous entourent, les arbres, et en particulier les plus vieux, nous cachent encore beaucoup de secrets. Les plus anciens auraient vécu des milliers d’années. Parmi eux, <strong>l’arbre Prométhéus, un pin de Bristlecone</strong> recensé dans le Nevada, aurait été âgé d’au moins<strong> 4900 ans</strong> au moment de sa coupe [<u><a href=\"https://www.livescience.com/planet-earth/plants/the-oldest-tree-in-the-world-and-the-7-runner-ups\">5</a></u>]. Ces vieux arbres ont vu naître les premières civilisations en Mésopotamie (~ 3000 ans avant JC) et avaient déjà presque 3000 ans lorsque Cléopâtre VII régnait sur l’Égypte (de -51 à -30 avant JC, notre vidéo à son sujet <u><a href=\"https://www.instagram.com/p/CzLL39vojdS/\">ici</a></u>)</p>",
+     "col": "2/9",
+     "row": "9/11"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/photo-elliot-m2WrWL8WOMcMgEoA.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/4",
+     "row": "12/16"
+    },
+    {
+     "type": "text",
+     "html": "<p>La nature reprend ses droits à Angkor, Cambodge. Archive personnelle.</p>",
+     "col": "5/9",
+     "row": "14/15"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>Détiennent-ils le secret de l’immortalité ?</strong></h6><p>Le biologiste Francis Hallé explique qu’<strong>une centaine d’espèces d’arbres en théorie immortels </strong>ont été recensés [<u><a href=\"https://www.youtube.com/watch?v=ZPpYHN-hfDc&amp;t=2162s\">6</a></u>]. Ces arbres sont programmés pour se renouveler au cours du temps, ils ne vieillissent pas. De la même manière que la queue du lézard repousse lorsqu’on la coupe, les pommes repoussent chaque année sur les mêmes branches. Et plus globalement, tout l’arbre est capable de se renouveler pour garder sa première jeunesse ! Si ces arbres meurent, c’est à cause de facteurs extérieurs comme un incendie, la foudre ou un bûcheron. Donc ces arbres seraient en quelque sorte immortels.</p>",
+     "col": "5/9",
+     "row": "12/13"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong>Cette caractéristique les oppose à nous, les humains</strong>, qui, au contraire, vieillissons et finissons par nous éteindre sans qu’aucun facteur extérieur ne soit nécessairement impliqué. La responsable, elle est à l’intérieur : une substance appelée <strong><u>méthylase*</u></strong> qui est présente chez la plupart des animaux. Son travail, c’est de venir sélectionner les gènes utiles au bon fonctionnement de notre corps, et “d’éteindre” les autres, ceux qui sont inutiles. Le problème, c’est qu’<strong>à mesure que nous vieillissons, la méthylase se trompe, et éteint des gènes utiles de manière irréversible </strong><u><a href=\"https://www.medecinesciences.org/en/articles/medsci/full_html/2023/08/msc230101/msc230101.html\">[7]</a></u>. Plus notre âge avance, et plus ces erreurs sont nombreuses. Notre ouïe se détériore, nos réflexes s’amenuisent, nous digérons moins bien les aliments. En bref notre corps montre des signes de fatigue qui traduisent notre vieillissement.</p><p>Au début, les scientifiques pensaient que c’était pareil pour les arbres, mais l’équipe du chercheur Mario F. Fraga de l’université d’Oviedo en Espagne, qui s’est penchée de longues années sur ce sujet, a suggéré que ce n’était pas le cas ! D’après leurs travaux, <strong>les arbres secrètent une autre substance, la déméthylase</strong>, qui fait exactement l’inverse. Elle <strong>réveille les gènes éteints</strong> et permet donc aux arbres de <strong>constamment se renouveler </strong>[<u><a href=\"https://link.springer.com/article/10.1007/s10535-016-0638-y\">8</a></u>] ! La déméthylase s’activerait lors de l’ouverture des bourgeons, réveillant les gènes des arbres, qui entameraient alors chaque nouveau printemps avec une collection de gènes toute neuve. C’est là que résiderait le <strong>secret de leur immortalité.</strong></p><h6><strong>Les arbres témoignent de l’histoire ancienne de la planète</strong></h6><p>Au fur et à mesure qu’ils prennent de l’âge, les arbres ne cessent de croître. Au cours d’une année, ils empilent des fines couches de matière, juste derrière la couche protectrice de l’écorce. La matière accumulée constitue un anneau de bois appelé <strong>cerne</strong>. Puis, l’arbre rentre dans une phase de repos pendant l’hiver, qui est repérable par une trace plus foncée qui sépare chacun de ces cernes. Pour regarder ces cernes de plus près sans couper l’arbre, les scientifiques prélèvent des petits échantillons cylindriques (voir schéma). Il suffit alors de compter les cernes de l’arbre pour connaître son âge. Cette méthode s’appelle la <strong>dendrochronologie</strong>. En pratique il y a parfois des complications, par exemple lorsque les cernes sont extrêmement fins (imaginez le pauvre scientifique qui a du compter les 4862 cernes de l’arbre Prometheus dans les années 50), ou lorsque le bois n’est pas assez bien conservé. Les scientifiques utilisent alors d’autres méthodes comme la <strong>datation au carbone 14 </strong><u><a href=\"https://www.nature.com/articles/34325\">[9]</a></u>.</p>",
+     "col": "2/9",
+     "row": "17/18"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/hdymi-tree-infographic-final_french-AQEVEK56MGtR5e3D.png",
+     "alt": "",
+     "href": null,
+     "col": "2/7",
+     "row": "19/20"
+    },
+    {
+     "type": "text",
+     "html": "<p>Prélèvement d’échantillons sur un arbre permettant d’observer l’empilement des cernes au fil des ans <u><a href=\"https://www.nist.gov/image/tree-ring-hdymi-infographic\">[12]</a></u>.</p>",
+     "col": "3/6",
+     "row": "21/23"
+    },
+    {
+     "type": "text",
+     "html": "<p>Au cours d’une année, <strong>les conditions météorologiques</strong> (température, humidité, vent) <strong>affectent la croissance de chaque cerne</strong> et modulent son épaisseur, sa couleur, sa texture, et sa composition chimique. Par exemple, des températures plus chaudes donnent des cernes plus épais. L’étude de ces variations observables d’un cerne à l’autre permet aux scientifiques de repérer les années les plus humides ou les plus chaudes par exemple. Cette étude est appelée <strong>dendroclimatologie</strong> et permet de reconstruire les conditions climatiques du passé <u><a href=\"https://www.youtube.com/watch?v=zqMmRdsK5WM\">[10]</a></u>.</p><p>Plus les arbres sont anciens, plus<strong> ils fournissent des informations précieuses sur les variations du climat sur une longue période de temps</strong>. C’est avec cette idée en tête, que le jeune chercheur Donald R. Currey a prélevé de nombreux échantillons sur le vieux pin Prométhéus <u><a href=\"https://esajournals.onlinelibrary.wiley.com/doi/10.2307/1934900\">[11]</a></u>. Le climatologue espérait trouver dans ces échantillons des traces témoignant d’épisodes de froid intense ayant marqué l’histoire du climat local. Notamment, le petit <u><a href=\"/a-quand-la-prochaine-ere-glaciaire-\">âge glaciaire</a></u>, qui a affecté la région de l’Atlantique Nord du XIVème au XIXème siècle.</p>",
+     "col": "8/9",
+     "row": "19/22"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/gross-removal-m2WrkDjMvvun26PE.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/9",
+     "row": "26/27"
+    },
+    {
+     "type": "text",
+     "html": "<h6>L<strong>es arbres sont de formidables alliés pour la lutte contre le changement climatique</strong></h6><p>Ces arbres ont aussi d’autres propriétés uniques. Comme nous, ils sont capables de respirer, notamment la nuit ou l’hiver. Mais ce qui fait leur particularité, c’est la <strong><u>photosynthèse*</u></strong>. Cette propriété leur permet de capter le CO2 de l’air [<u><a href=\"https://extension.psu.edu/how-forests-store-carbon\">1</a>3</u>] et de l’absorber afin de le transformer en oxygène et en nutriments, en utilisant de l’eau, du soleil, et une molécule très connue : la <strong><u>chlorophylle*</u></strong>. Cette molécule donne aussi aux feuilles leur couleur verte caractéristique. Les arbres respirent toute l’année, mais ce qui leur permet de grandir au printemps et en été, c’est bien la photosynthèse. En automne, la photosynthèse ralentit, la chlorophylle diminue, les feuilles deviennent oranges, et tombent pour l’hiver. Ce cycle permet aux arbres d’absorber de grandes quantités de CO2, pour un total de près de <strong>16 milliards de tonnes chaque année </strong>[<u><a href=\"https://www.nature.com/articles/s41558-020-00976-6\">1</a>4]</u>. Cette capacité de stockage leur permettrait d’absorber facilement <strong>les émissions annuelles des États-Unis </strong>par exemple [<u><a href=\"https://ourworldindata.org/co2/country/united-states\">1</a>5</u>].</p><p>Les arbres forment une gigantesque armée de près de <strong>3000 milliards d’individus </strong>(voir notre vidéo dédiée à l'estimation du nombre d'arbres sur Terre <u><a href=\"https://www.instagram.com/p/C2kkKJII4mZ/\">ici</a></u>), mais chacun ne contribue pas autant à l’effort collectif. En effet, les vieux arbres sont les plus performants pour capter du CO2. Ainsi,<strong> 75% du carbone capturé par un arbre le sera dans la deuxième moitié de sa vie</strong>, et près de <strong>45% pendant le dernier quart</strong> <u><a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181187\">[16]</a></u>. La capture de CO2 augmente donc avec l’âge de l’arbre, ce qui montre l’importance des vieilles forêts, qu’on appelle les <strong>forêts primaires</strong> (voir notre vidéo sur l'absorption de GES par les forêts <u><a href=\"https://www.instagram.com/reel/Cm7AWppLBuy/?utm_source=ig_web_copy_link&amp;igsh=MzRlODBiNWFlZA==\">ici</a></u>). Ceci pourrait notamment s’expliquer par le fait que les plus vieux arbres sont souvent les plus hauts, et ont donc un accès privilégié au soleil pour booster leur photosynthèse. Une autre explication serait que la sélection naturelle amène les arbres les plus performants dans leur photosynthèse à survivre, et donc les vieux arbres sont déjà sélectionnés depuis des générations et sont super efficaces. Enfin, certains articles montrent que les vieux arbres sont moins sensibles aux petites variations environnementales que les jeunes, ce qui favorise aussi leur pérennité.</p>",
+     "col": "2/9",
+     "row": "24/25"
+    },
+    {
+     "type": "text",
+     "html": "<p>Capture de gaz à effets de serre (GES) par les forêts entre 2001 et 2019, en megatonnes de CO2e par an. L’absorption de GES est différente selon le type de forêt concernée, mais toutes les forêts absorbent du CO2, et les plus vieilles sont les plus efficaces. <u><a href=\"https://www.nature.com/articles/s41558-020-00976-6\">[14]</a></u></p>",
+     "col": "2/9",
+     "row": "28/29"
+    },
+    {
+     "type": "text",
+     "html": "<p>Avec le changement climatique, les arbres sont exposés à des variations environnementales plus fréquentes, et à une augmentation globale de la température. Pour la plupart des espèces d’arbres connues, cette augmentation de température accélère leur croissance. Des chercheurs ont donc étudié l’effet de cette accélération sur la capacité des arbres à capter du CO2 pour grandir <u><a href=\"https://www.nature.com/articles/s41467-019-10174-4\">[17]</a></u>. Par analogie avec les animaux, les arbres au métabolisme le plus rapide sont généralement ceux qui vivent le moins longtemps, et les vieux arbres fonctionnent avec un rythme ralenti. Trois hypothèses sont alors possibles, la réalité étant probablement un mélange entre ces situations :</p><ul><li><p>Les arbres grandissent plus vite et atteignent plus vite leur taille finale. Puis ils se mettent en “dormance”, c’est-à-dire qu’ils conservent leur taille finale jusqu’à leur mort. Ils meurent donc à la même taille et au même âge qu’avant : hypothèse “âge fixe”.</p></li><li><p>Les arbres grandissent plus vite tout au long de leur vie et vivent aussi longtemps, ils atteignent donc des tailles plus hautes, et captent davantage de C02 pour grandir. Ils meurent au même âge, mais plus haut qu’avant : hypothèse “plus haut”.</p></li><li><p>Les arbres grandissent plus vite et atteignent plus vite leur taille finale avant de mourir. Ils meurent donc plus tôt qu’avant, mais à la même taille : hypothèse “plus vite”.</p></li></ul>",
+     "col": "2/9",
+     "row": "29/30"
+    },
+    {
+     "type": "text",
+     "html": "<p>Ce que cette équipe de chercheurs a montré, c’est que les données récoltées favorisent la troisième option, conduisant à des rythmes de vie accélérés pour les arbres sous l’influence du changement climatique. Ils supposent que le rythme de renouvellement des arbres dans les forêts va augmenter, sans pour autant augmenter la quantité totale de carbone stockée par les arbres. Les arbres sont donc nos alliés dans la lutte contre le changement climatique, mais attention à ce qu’ils ne souffrent pas trop de ce combat acharné, ce qui réduirait leur efficacité !</p>",
+     "col": "2/9",
+     "row": "30/31"
+    },
+    {
+     "type": "image",
+     "src": "https://assets.zyrosite.com/meP3a61oBWIyQl9p/hypotheses-Aq2NXrn18oul03Dk.jpg",
+     "alt": "",
+     "href": null,
+     "col": "2/9",
+     "row": "32/33"
+    },
+    {
+     "type": "text",
+     "html": "<p>Différentes hypothèses pour décrire l’adaptation de la croissance des arbres au changement climatique, et notamment au réchauffement. Avec des températures moyennes qui augmentent, les arbres vont globalement grandir plus vite. <u><a href=\"https://www.nature.com/articles/s41467-019-10174-4\">[17]</a></u></p>",
+     "col": "2/9",
+     "row": "33/34"
+    },
+    {
+     "type": "text",
+     "html": "<h6><strong>Conclusion : protégeons nos arbres !</strong></h6><p>En conclusion, les arbres sont des êtres vivants durs à définir car ils se caractérisent par une incroyable diversité. Ils en tous en commun une capacité à prospérer dans le temps et à croître de manière ralentie, ce qui en fait des témoins exceptionnels de tous les évènements climatiques qu’ils traversent. Notamment, une étude de leurs cernes permet de remonter à des informations sur la température ou les précipitations ayant eu lieu il y a plusieurs centaines d’années. Les vieux arbres sont aussi des témoins uniques de l’adaptation naturelle, puisque de multiples espèces animales et végétales sont venues coloniser leur tronc, leur écorce, et leurs branches, pour créer un écosystème irremplaçable. Ils sont les garants du patrimoine génétique de leur espèce qu’il est vital de préserver, et sont enfin de formidables acteurs dans la lutte contre le changement climatique grâce à leur capacité à capter du CO2 et à l’utiliser pour grandir. Préserver et restaurer les arbres anciens partout dans le monde, au cœur des forêts anciennes comme dans les minuscules îlots de nature ou encore le long des routes, est un objectif urgent pour un avenir durable. <strong>Le mot d’ordre semble clair, il faut protéger nos forêts, et tout particulièrement les vieux arbres.</strong> Il faut aussi faire des efforts pour mieux comprendre leur fonctionnement, et leur contribution à la capacité d’adaptation des forêts au changement climatique <u><a href=\"https://www.nature.com/articles/s41477-021-01088-5\">[18]</a></u>.</p>",
+     "col": "2/9",
+     "row": "35/36"
+    },
+    {
+     "type": "text",
+     "html": "<p><strong>Les ordres de grandeur à retenir, c’est que </strong><strong>les arbres les plus vieux du monde ont environ 5000 ans, et que ce sont eux qui capturent le plus de CO2, puisque près de 75% du carbone est capturé dans la deuxième moitié de vie d’un arbre, et même 45% dans le dernier quart !</strong></p><p><em>Marie, doctorante en paléoclimatologie et glaciologie</em></p><p><em>Elliot, doctorant en interface chimie-biologie</em></p><p><u>Glossaire</u> :</p><p><u>Théorie de l'évolution</u> : Théorie amorcée au cours du XIXème siècle par Charles Darwin qui soutient que les êtres vivants évoluent du fait de mutations aléatoires du génome qui leurs permettent de se différencier en espèces différentes lorsque de nouvelles caractéristiques phénotypiques sont obtenues ou perdues.</p><p><strong><u>Méthylase</u></strong> : Protéine présente naturellement chez chaque animal qui a pour fonction d'inactiver certains gènes inutiles dans un groupe de cellules, via l'ajout de fonction \"méthyle\" sur les brins d'ADN. Cette action irréversible peut aussi être effectuée à tort, la quantité d'ADN méthylé augmente donc constamment au cours de la vie et permet de faire une estimation approximative de l'âge de l'individu concerné en regardant son taux de méthylation.</p><p><strong><u>Photosynthèse</u></strong> : Phénomène biologique ayant lieu en parallèle de la respiration chez les plantes, qui leur permet de produire de la matière organique pour grandir à l'aide de CO2 et d'eau, en utilisant l'énergie solaire grâce à une protéine qui convertit cette énergie en énergie chimique, la chlorophylle.</p><p><u>Chlorophylle</u> : Molécule (ou famille de molécule) contenue dans les cellules des plantes et impliquée dans la photosynthèse. Cette molécule est capable de déclencher une réaction chimique lorsqu'elle capte de l'énergie solaire. Elle est également responsable de la teinte verte des plantes.</p><p><u>Sources :</u></p><p><u><a href=\"https://www.geo.fr/animaux/arbres-centenaires-des-tresors-de-biodiversite-159164\">[1]</a></u> Rombier, J. (<strong>2016</strong>) Arbres centenaires : des trésors de biodiversité. <u><a href=\"https://www.geo.fr/animaux/arbres-centenaires-des-tresors-de-biodiversite-159164\">Geo.fr</a></u></p><p><u><a href=\"https://www.livescience.com/are-trees-real\">[2]</a></u> Hamer, A. (<strong>2022</strong>) Do trees exist (scientifically speaking)? <a href=\"http://Livescience.com\">Livescience.com</a></p><p><u><a href=\"https://knowablemagazine.org/content/article/living-world/2018/what-makes-tree-tree\">[3]</a></u><a href=\"https://knowablemagazine.org/content/article/living-world/2018/what-makes-tree-tree\"> </a>Ehrenberg, R. (<strong>2018</strong>) What makes a tree a tree? <a href=\"http://Knowablemagazine.org\">Knowablemagazine.org</a></p><p><u><a href=\"https://extension.usu.edu/forestry/trees-cities-towns/tree-selection/what-is-a-tree\">[4]</a></u> Kuhns, M. (<strong>2021</strong>) What is a tree? Utah State University, Forest State Extension. <u><a href=\"https://extension.usu.edu/forestry/trees-cities-towns/tree-selection/what-is-a-tree#\">extension.usu.edu</a></u></p><p><u><a href=\"https://www.livescience.com/planet-earth/plants/the-oldest-tree-in-the-world-and-the-7-runner-ups\">[5]</a></u> Ofgang, E. (<strong>2023</strong>) The oldest tree in the world (and the 7 runner-ups) <u><a href=\"https://www.livescience.com/planet-earth/plants/the-oldest-tree-in-the-world-and-the-7-runner-ups\">Livescience.com</a></u></p><p><u><a href=\"https://www.youtube.com/watch?v=ZPpYHN-hfDc&amp;t=2162s\">[6]</a></u> Hallé, F. (<strong>2013</strong>) Un playdoyer pour l'arbre. <a href=\"https://www.youtube.com/watch?v=ZPpYHN-hfDc&amp;t=2162s\">https://www.youtube.com/watch?v=ZPpYHN-hfDc&amp;t=2162s</a></p><p><u><a href=\"https://www.medecinesciences.org/en/articles/medsci/full_html/2023/08/msc230101/msc230101.html\">[7]</a></u> Henry, JP. (<strong>2023</strong>) Epigénétique et vieillissement. Med. Sci. (Paris) 39, 732-737. </p><p><u><a href=\"https://link.springer.com/article/10.1007/s10535-016-0638-y#citeas\">[8]</a></u> Ogneva, Z.V., Dubrovina, A.S. and Kiselev, K.V. (<strong>2016</strong>) Age-associated alterations in DNA methylation and expression of methyltransferase and demethylase genes in <em>Arabidopsis thaliana. </em> Biol. Plant. 60, 628-634, doi : 10.1007/s10535-016-0638-y.</p><p><u><a href=\"https://httpshttps://www.nature.com/articles/34325://laviedesidees.fr/Mesurer-l-environnement\">[9]</a></u> Chambers, J.Q., Higuchi, N., and Schimel, J.P. (1998) Ancient trees in Amazonia. Nature 391, 135-136, doi : 10.1038/34325.</p><p><u><a href=\"https://www.statistiques.developpement-durable.gouv.fr/sites/default/files/2023-03/datalab_100_bilan_environnemental_ed2021_mars2022_modifie_21mars2023.pdf\">[10]</a></u> Carassou, S. (<strong>2019</strong>) Le Mystère de l'Expansion des Tropiques, <a href=\"https://www.youtube.com/watch?v=zqMmRdsK5WM\">https://www.youtube.com/watch?v=zqMmRdsK5WM</a></p><p><u><a href=\"https://hal.science/hal-01072342/\">[11]</a></u> Carrey, D.R. (<strong>1965</strong>) An Ancient Bristlecone Pine Stand in Eastern Nevada. Ecol S America, doi : 10.2307/1934900.</p><p><u><a href=\"https://www.nist.gov/how-do-you-measure-it/how-do-you-measure-age-tree\">[12]</a> </u>Hanacek, N. (<strong>2023</strong>) How do you measure the age of a tree? nist.gov.</p><p><u><a href=\"https://extension.psu.edu/how-forests-store-carbon\">[13</a>]</u> Norman, C. and Kreye, M. (<strong>2023</strong>) How forests store carbon? PennState Extension. extension.psu.edu</p><p><u><a href=\"https://www.nature.com/articles/s41558-020-00976-6\">[14]</a></u> Harris, N.L., Gibbs, D.A., Baccini, A., et al. (<strong>2021</strong>) Global maps of twenty-first century forest carbon fluxes. Nat. Clim. Chang. 11, 234-240, doi : 10.1038/s41558-020-00976-6</p><p><u><a href=\"https://ourworldindata.org/co2/country/united-states\">[15]</a></u> Ritchie, H. and Roser, M. Our World in Data: <a href=\"https://ourworldindata.org/co2/country/united-states\">https://ourworldindata.org/co2/country/united-states</a></p><p><u><a href=\"https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0181187\">[16]</a></u> Köhl, M., Neupane, P.R., and Lotfiomran, N. (<strong>2017</strong>) The impact of tree age on biomass growth and carbon accumulation capacity: A retrospective analysis using tree ring data of three tropical tree species grown in natural forests of Suriname. PLoS ONE 12(8): e0181187 doi : 10.1371/journal.pone.0181187.</p><p><u><a href=\"https://www.nature.com/articles/s41467-019-10174-4\">[17]</a></u> Büntgen, U., Krusic, P.J, Piermattei, A., et al. (2019) Limited capacity of tree growth to mitigate the global greenhouse effect under predicted warming. Nat. Commun. 10, 2171, doi : 10.1038/s41467-019-10174-4.</p><p><u><a href=\"https://www.nature.com/articles/s41477-021-01088-5\">[18]</a></u> Cannon, C.H., Piovesan, G., and Munné-Bosch S.  (2022) Old and ancient trees are life history lottery winners and vital evolutionary resources for long-term adaptive capacity Nat. Plants 8, 136-145,<u><a href=\"https://doi.org/10.1038/s41477-021-01088-5\">https://doi.org/10.1038/s41477-021-01088-5</a></u></p>",
+     "col": "2/9",
+     "row": "37/38"
+    }
+   ]
+  }
+ ],
+ "ld": {
+  "@context": "https://schema.org/",
+  "name": "Les arbres sont-ils vraiment immortels ?",
+  "url": "https://ordres-de-grandeur.com/les-arbres-sont-ils-vraiment-immortels-",
+  "image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/mathusalem.jpg-mP4NLaDJXli4R5NO.jpg",
+  "inLanguage": "fr",
+  "@type": "Article",
+  "author": {
+   "@type": "Organization",
+   "name": "Ordres de grandeur"
+  },
+  "datePublished": "2024-01-27T00:00:00.000Z",
+  "dateModified": "2024-01-27T00:00:00.000Z",
+  "timeRequired": "PT13M",
+  "articleSection": [
+   "biodiversité",
+   "climat",
+   "environnement"
+  ]
+ },
+ "og_image": "https://assets.zyrosite.com/cdn-cgi/image/format=auto,w=1440,h=756,fit=crop,f=jpeg/meP3a61oBWIyQl9p/mathusalem.jpg-mP4NLaDJXli4R5NO.jpg"
+}
