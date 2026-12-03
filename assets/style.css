@@ -200,3 +200,6 @@ section { margin: 0 auto 72px; }
 .chapters li { counter-increment: ch; display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .chapters li span::before { content: counter(ch) ". "; color: var(--green); font-weight: 700; }
 .chapters small { color: var(--ink-soft); white-space: nowrap; }
+
+/* instagram widget */
+.insta-feed { margin: 28px auto 8px; max-width: var(--max); }

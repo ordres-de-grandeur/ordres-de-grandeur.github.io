@@ -43,6 +43,16 @@ BOOK = {
                  ('Énergie et ressources', 10), ("Du système solaire à l'Univers", 11),
                  ("La science de l'imaginaire", 7)],
 }
+# --- Flux Instagram : coller ici le code d'intégration fourni par le widget (Behold, LightWidget...) ---
+INSTAGRAM_EMBED = None
+
+
+def insta_feed():
+    if INSTAGRAM_EMBED:
+        return f'<div class="insta-feed">{INSTAGRAM_EMBED}</div>'
+    return ''
+
+
 SCALE = [('10⁻⁶ m', 'une bactérie'), ('10⁰ m', 'un humain'), ('10⁷ m', 'la Terre'),
          ('10¹¹ m', 'Terre - Soleil'), ('10²⁶ m', "l'univers observable")]
 PRESS = ['La Recherche', 'Le Point', 'Bayard Jeunesse', 'Phosphore', 'Notre Temps', 'Allociné']
@@ -401,10 +411,11 @@ def main():
 <section class="videos-cta wide">
   <h2>Nos vidéos</h2>
   <p>Des formats courts pour explorer, en une minute, l'infiniment petit et l'infiniment grand.</p>
+  {insta_feed()}
   <p class="cta">{socials_btns}</p>
 </section>'''
         elif n == 'videos':
-            body = render_block(blocks[0]) + f'<p class="btn-row"><a class="btn" href="{INSTAGRAM}" target="_blank" rel="noopener">Voir nos vidéos sur Instagram</a></p>'
+            body = render_block(blocks[0]) + insta_feed() + f'<p class="btn-row"><a class="btn" href="{INSTAGRAM}" target="_blank" rel="noopener">Voir nos vidéos sur Instagram</a></p>'
         elif n == 'articles':
             intro = [i for i in blocks[0]['items'] if i['type'] == 'text']
             chips = ''.join(f'<a class="chip" href="/{s}/">{l}</a>' for s, l in CATEGORIES)
