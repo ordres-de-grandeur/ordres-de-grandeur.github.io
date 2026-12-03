@@ -461,7 +461,7 @@ def collab_page():
   <h1>{t("Collaboration", "Work with us")}</h1>
   <p class="lead">{t("Institutions, médias, laboratoires, entreprises : nous créons avec vous des contenus scientifiques rigoureux, chiffrés et accessibles au plus grand nombre.",
                      "Institutions, media, research labs, companies: we create rigorous, number-driven science content with you, accessible to everyone.")}</p>
-  <p class="cta"><a class="btn" href="mailto:{EMAIL}">{t("Nous écrire", "Email us")}</a><a class="btn btn-ghost" href="{INSTAGRAM}" target="_blank" rel="noopener">{t("Nous contacter sur Instagram", "Message us on Instagram")}</a></p>
+  <p class="cta"><a class="btn" href="mailto:{EMAIL}">{t("Nous écrire", "Email us")}</a></p>
 </section>
 <section class="collab-facts wide">
   <div><b>80</b><span>{t("vidéos réalisées pour Lumni (France TV)", "videos made for Lumni (France TV)")}</span></div>
@@ -482,6 +482,12 @@ def collab_page():
       <h3>{t("Diffusion sur nos réseaux", "Sharing on our channels")}</h3>
       <p>{t("Selon les projets, nous pouvons publier sur nos comptes (Instagram, TikTok, Facebook, YouTube) ou co-publier avec le partenaire.",
             "Depending on the project, we can publish on our accounts (Instagram, TikTok, Facebook, YouTube) or co-publish with the partner.")}</p>
+    </article>
+    <article class="offer">
+      <span class="offer-num">03</span>
+      <h3>{t("Accompagnement de projets de recherche", "Support for research projects")}</h3>
+      <p>{t("Vous menez un projet de recherche et souhaitez le faire connaître au grand public ? Nous vous accompagnons dans la création de son volet vulgarisation : choix des messages et des formats, écriture, réalisation des contenus et stratégie de diffusion.",
+            "Running a research project and want to share it with the general public? We help you build its outreach side: choosing the key messages and formats, writing, producing the content and planning how to share it.")}</p>
     </article>
   </div>
 </section>
