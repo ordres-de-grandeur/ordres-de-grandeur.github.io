@@ -31,7 +31,6 @@
 <li><a href="/articles/">Articles</a></li>
 <li><a href="/sources/">Sources</a></li>
 <li><a href="/on-parle-de-nous/">On parle de nous</a></li>
-<li><a href="/nous-soutenir/">Nous soutenir</a></li>
   </ul></nav>
   </div>
 </header>
@@ -43,12 +42,12 @@
     <div class="lead"><p>Nous sommes trois <strong>doctorants</strong> et vulgarisateurs passionnés de sciences. Depuis deux ans, nous réalisons des<strong> vidéos courtes</strong> sur les réseaux sociaux pour explorer les ordres de grandeur : ces écarts vertigineux entre l’infiniment petit et l’infiniment grand, qui éclairent notre perception du monde.</p></div>
     <p class="cta"><a class="btn" href="/livre/">Découvrir le livre</a><a class="btn btn-ghost" href="/articles/">Lire nos articles</a></p>
   </div>
-  <figure class="hero-img"><img src="/assets/img/teamodg-mp4oje7k2qh4wemo.jpg" alt="Baptiste, Niels et Arthur, l'équipe d'Ordres de grandeur"><figcaption>10<sup>n</sup></figcaption></figure>
+  <figure class="hero-img"><img src="/assets/img/teamodg-mp4oje7k2qh4wemo.jpg" alt="Baptiste, Niels et Arthur, l'équipe d'Ordres de grandeur"></figure>
 </section>
 <section class="scale wide" aria-label="Échelle des ordres de grandeur"><ol><li><b>10⁻⁶ m</b><span>une bactérie</span></li><li><b>10⁰ m</b><span>un humain</span></li><li><b>10⁷ m</b><span>la Terre</span></li><li><b>10¹¹ m</b><span>Terre - Soleil</span></li><li><b>10²⁶ m</b><span>l'univers observable</span></li></ol></section>
 <section class="book-feature">
   <div class="book-inner">
-    <img class="book-cover" src="/assets/livre-couverture.jpg" alt="Couverture du livre">
+    <img class="book-cover zoomable" src="/assets/livre-couverture.jpg" alt="Couverture du livre De la fourmi à la galaxie" tabindex="0" role="button" aria-label="Agrandir la couverture">
     <div>
       <p class="eyebrow">Nouveau · Le livre</p>
       <h2>De la fourmi à la galaxie</h2>
@@ -140,7 +139,7 @@
       <p class="foot-brand">Ordres de grandeur</p>
       <p>Le monde raconté par les nombres. Vulgarisation scientifique, en vidéos, en articles et en livre.</p>
     </div>
-    <nav aria-label="Pied de page"><ul><li><a href="/">Accueil</a></li><li><a href="/livre/">Le livre</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/videos/">Vidéos</a></li><li><a href="/collaboration/">Collaboration</a></li><li><a href="/articles/">Articles</a></li><li><a href="/sources/">Sources</a></li><li><a href="/on-parle-de-nous/">On parle de nous</a></li><li><a href="/nous-soutenir/">Nous soutenir</a></li></ul></nav>
+    <nav aria-label="Pied de page"><ul><li><a href="/">Accueil</a></li><li><a href="/livre/">Le livre</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/videos/">Vidéos</a></li><li><a href="/collaboration/">Collaboration</a></li><li><a href="/articles/">Articles</a></li><li><a href="/sources/">Sources</a></li><li><a href="/on-parle-de-nous/">On parle de nous</a></li></ul></nav>
     <div>
       <p class="foot-title">Nous suivre</p>
       <div class="socials">
@@ -155,5 +154,19 @@
   </div>
   <p class="copy">© 2026 Ordres de grandeur</p>
 </footer>
+<div class="lightbox" hidden><button class="lightbox-close" aria-label="Fermer">&times;</button><img alt=""></div>
+<script>
+(() => {
+  const box = document.querySelector('.lightbox'), big = box.querySelector('img');
+  const open = img => { big.src = img.currentSrc || img.src; big.alt = img.alt; box.hidden = false; document.body.style.overflow = 'hidden'; };
+  const close = () => { box.hidden = true; document.body.style.overflow = ''; };
+  document.querySelectorAll('img.zoomable').forEach(img => {
+    img.addEventListener('click', () => open(img));
+    img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
+  });
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+})();
+</script>
 </body>
 </html>

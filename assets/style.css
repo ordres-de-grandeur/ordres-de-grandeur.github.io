@@ -191,7 +191,7 @@ section { margin: 0 auto 72px; }
   .videos-cta { padding: 32px 20px; }
   .post-body { font-size: 18px; }
   .foot { grid-template-columns: 1fr; gap: 28px; }
-  .hero-img figcaption { left: 12px; }
+  
 }
 
 /* chapters list on /livre/ */
@@ -203,3 +203,32 @@ section { margin: 0 auto 72px; }
 
 /* instagram widget */
 .insta-feed { margin: 28px auto 8px; max-width: var(--max); }
+
+/* lightbox */
+.zoomable { cursor: zoom-in; }
+.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(10,12,16,.88); display: flex; align-items: center; justify-content: center; padding: 24px; cursor: zoom-out; }
+.lightbox[hidden] { display: none; }
+.lightbox img { max-width: min(92vw, 900px); max-height: 92vh; width: auto; border-radius: 8px; box-shadow: 0 30px 80px rgba(0,0,0,.6); }
+.lightbox-close { position: absolute; top: 14px; right: 18px; background: none; border: 0; color: #fff; font-size: 42px; line-height: 1; cursor: pointer; }
+
+/* about: link row */
+.card .links a { font-weight: 600; }
+
+/* press page */
+.press-hero { max-width: var(--read); }
+.press-hero h1 { margin-top: 0; }
+.press-hero .lead { font-size: 21px; color: #2c3038; }
+.press-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+.press-card { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; display: flex; flex-direction: column; gap: 10px; transition: box-shadow .2s, transform .2s; }
+.press-card:hover { transform: translateY(-3px); box-shadow: 0 20px 40px -24px rgba(22,24,29,.35); }
+.press-card header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.press-media { font-size: 22px; font-weight: 700; font-style: italic; }
+.press-date { font-size: 14px; color: var(--ink-soft); white-space: nowrap; }
+.press-card h3 { font-size: 18px; font-weight: 600; margin: 0; color: #2c3038; }
+.press-card blockquote { margin: 4px 0; padding: 0 0 0 14px; border-left: 3px solid var(--green); color: var(--ink-soft); font-size: 17px; font-style: italic; }
+.press-link { margin-top: auto; font-weight: 600; text-decoration: none; padding-top: 6px; }
+.press-link--off { color: var(--ink-soft); font-weight: 500; }
+
+/* avoid double underline when the old content wraps links in <u> */
+u:has(a) { text-decoration: none; }
+a u { text-decoration: none; }

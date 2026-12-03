@@ -31,7 +31,6 @@
 <li><a href="/articles/">Articles</a></li>
 <li><a href="/sources/" aria-current="page">Sources</a></li>
 <li><a href="/on-parle-de-nous/">On parle de nous</a></li>
-<li><a href="/nous-soutenir/">Nous soutenir</a></li>
   </ul></nav>
   </div>
 </header>
@@ -45,7 +44,7 @@
       <p class="foot-brand">Ordres de grandeur</p>
       <p>Le monde raconté par les nombres. Vulgarisation scientifique, en vidéos, en articles et en livre.</p>
     </div>
-    <nav aria-label="Pied de page"><ul><li><a href="/">Accueil</a></li><li><a href="/livre/">Le livre</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/videos/">Vidéos</a></li><li><a href="/collaboration/">Collaboration</a></li><li><a href="/articles/">Articles</a></li><li><a href="/sources/">Sources</a></li><li><a href="/on-parle-de-nous/">On parle de nous</a></li><li><a href="/nous-soutenir/">Nous soutenir</a></li></ul></nav>
+    <nav aria-label="Pied de page"><ul><li><a href="/">Accueil</a></li><li><a href="/livre/">Le livre</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/videos/">Vidéos</a></li><li><a href="/collaboration/">Collaboration</a></li><li><a href="/articles/">Articles</a></li><li><a href="/sources/">Sources</a></li><li><a href="/on-parle-de-nous/">On parle de nous</a></li></ul></nav>
     <div>
       <p class="foot-title">Nous suivre</p>
       <div class="socials">
@@ -60,5 +59,19 @@
   </div>
   <p class="copy">© 2026 Ordres de grandeur</p>
 </footer>
+<div class="lightbox" hidden><button class="lightbox-close" aria-label="Fermer">&times;</button><img alt=""></div>
+<script>
+(() => {
+  const box = document.querySelector('.lightbox'), big = box.querySelector('img');
+  const open = img => { big.src = img.currentSrc || img.src; big.alt = img.alt; box.hidden = false; document.body.style.overflow = 'hidden'; };
+  const close = () => { box.hidden = true; document.body.style.overflow = ''; };
+  document.querySelectorAll('img.zoomable').forEach(img => {
+    img.addEventListener('click', () => open(img));
+    img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
+  });
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+})();
+</script>
 </body>
 </html>

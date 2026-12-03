@@ -10,8 +10,7 @@ IMG_DIR = os.path.join(ROOT, 'assets', 'img')
 SITE = 'https://ordres-de-grandeur.com'
 
 NAV = [('', 'Accueil'), ('livre', 'Le livre'), ('a-propos', 'À propos'), ('videos', 'Vidéos'), ('collaboration', 'Collaboration'),
-       ('articles', 'Articles'), ('sources', 'Sources'), ('on-parle-de-nous', 'On parle de nous'),
-       ('nous-soutenir', 'Nous soutenir')]
+       ('articles', 'Articles'), ('sources', 'Sources'), ('on-parle-de-nous', 'On parle de nous')]
 CATEGORIES = [('biodiversite', 'Biodiversité'), ('climat', 'Climat'), ('economie', 'Économie'), ('energie', 'Énergie'),
               ('environnement', 'Environnement'), ('physique', 'Physique'), ('sante', 'Santé'), ('sociologie', 'Sociologie')]
 CAT_BY_LABEL = {re.sub(r'[^A-Z]', '', l.upper().replace('É', 'E')): s for s, l in CATEGORIES}
@@ -91,6 +90,7 @@ def local_img(url):
 
 
 def fix_links(h):
+    h = re.sub(r'<u>\s*(<a [^>]*>.*?</a>)\s*</u>', r'\1', h, flags=re.S)
     h = re.sub(r'href="https?://(?:www\.)?ordres-de-grandeur\.com/?([^"#?]*)', lambda m: 'href="/' + (m.group(1).strip('/') + '/' if m.group(1).strip('/') else ''), h)
     h = re.sub(r'<a href="(https?://[^"]+)"', r'<a href="\1" target="_blank" rel="noopener"', h)
     h = re.sub(r'src="(https://assets\.zyrosite\.com/[^"]+)"', lambda m: 'src="' + local_img(m.group(1)) + '"', h)
@@ -155,6 +155,20 @@ def page(slug, title, description, body, image=None, active=None):
   </div>
   <p class="copy">© {datetime.date.today().year} Ordres de grandeur</p>
 </footer>
+<div class="lightbox" hidden><button class="lightbox-close" aria-label="Fermer">&times;</button><img alt=""></div>
+<script>
+(() => {{
+  const box = document.querySelector('.lightbox'), big = box.querySelector('img');
+  const open = img => {{ big.src = img.currentSrc || img.src; big.alt = img.alt; box.hidden = false; document.body.style.overflow = 'hidden'; }};
+  const close = () => {{ box.hidden = true; document.body.style.overflow = ''; }};
+  document.querySelectorAll('img.zoomable').forEach(img => {{
+    img.addEventListener('click', () => open(img));
+    img.addEventListener('keydown', e => {{ if (e.key === 'Enter' || e.key === ' ') {{ e.preventDefault(); open(img); }} }});
+  }});
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', e => {{ if (e.key === 'Escape') close(); }});
+}})();
+</script>
 </body>
 </html>
 '''
@@ -282,7 +296,6 @@ def render_article(a, latest):
     aside = ''.join(
         f'<div class="author-card">{f"<img src=\"{x["img"]}\" alt=\"\">" if x["img"] else ""}{"".join(x["text"])}</div>'
         for x in authors)
-    aside += f'<a class="btn" href="/nous-soutenir/">Soutenir ODG</a>'
     main = [i for i in a['main'] if not (i['type'] == 'button' and 'Soutenir' in i.get('text', ''))]
     cats = ' · '.join(f'<a href="/{CAT_BY_LABEL[re.sub(r"[^A-Z]", "", c.upper().replace("É", "E"))]}/">{c}</a>' for c in a['cats'])
     body = f'''<article class="post">
@@ -305,6 +318,31 @@ def render_article(a, latest):
     return page(a['slug'], f'{a["title"]} | Ordres de grandeur', a['description'], body, local_img(a['cover']), 'articles')
 
 
+# ---------------------------------------------------------------- press
+def press_page():
+    with open(os.path.join(CONTENT, 'presse.json'), encoding='utf-8') as f:
+        items = json.load(f)
+    cards = []
+    for it in items:
+        meta = ' · '.join(x for x in (it.get('date'), ) if x)
+        quote = f'<blockquote>« {html.escape(it["extrait"])} »</blockquote>' if it.get('extrait') else ''
+        link = (f'<a class="press-link" href="{it["lien"]}" target="_blank" rel="noopener">Lire l\'article &rarr;</a>'
+                if it.get('lien') else '<span class="press-link press-link--off">Article papier</span>')
+        cards.append(f'''<article class="press-card">
+  <header><span class="press-media">{html.escape(it["media"])}</span><span class="press-date">{html.escape(meta)}</span></header>
+  <h3>{html.escape(it.get("titre") or "")}</h3>
+  {quote}
+  {link}
+</article>''')
+    return f'''<section class="press-hero">
+  <p class="eyebrow">Revue de presse</p>
+  <h1>On parle de nous</h1>
+  <p class="lead">Magazines, médias jeunesse et sites d'actualité ont parlé d'Ordres de grandeur. Merci à eux !</p>
+  <p>Journaliste ? Écrivez-nous à <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+</section>
+<section class="press-grid">{''.join(cards)}</section>'''
+
+
 # ---------------------------------------------------------------- book
 def book_val(key, placeholder):
     v = BOOK.get(key)
@@ -313,7 +351,7 @@ def book_val(key, placeholder):
 
 def book_cover():
     if BOOK.get('cover'):
-        return f'<img class="book-cover" src="{BOOK["cover"]}" alt="Couverture du livre">'
+        return f'<img class="book-cover zoomable" src="{BOOK["cover"]}" alt="Couverture du livre De la fourmi à la galaxie" tabindex="0" role="button" aria-label="Agrandir la couverture">'
     return '<div class="book-cover book-cover--placeholder"><span>De la fourmi<br>à la galaxie</span><small>couverture à venir</small></div>'
 
 
@@ -366,6 +404,7 @@ def livre_page():
 # ---------------------------------------------------------------- main
 def main():
     names = [os.path.basename(f)[:-5] for f in glob.glob(os.path.join(CONTENT, '*.json'))]
+    names = [n for n in names if n != 'presse']
     data = {n: load(n) for n in names}
     arts = sorted(filter(None, (parse_article(n, d) for n, d in data.items())), key=lambda a: a['date'], reverse=True)
     art_slugs = {a['slug'] for a in arts}
@@ -376,7 +415,7 @@ def main():
 
     cat_slugs = {s for s, _ in CATEGORIES}
     for n, d in data.items():
-        if n in art_slugs:
+        if n in art_slugs or n == 'nous-soutenir':
             continue
         slug = '' if n == 'index' else n
         blocks = [b for b in d['blocks'] if b['items'] and not is_footer_block(b)]
@@ -397,7 +436,7 @@ def main():
     <div class="lead">{paras[0] if paras else ""}</div>
     <p class="cta"><a class="btn" href="/livre/">Découvrir le livre</a><a class="btn btn-ghost" href="/articles/">Lire nos articles</a></p>
   </div>
-  <figure class="hero-img"><img src="{local_img(img["src"])}" alt="Baptiste, Niels et Arthur, l'équipe d'Ordres de grandeur"><figcaption>10<sup>n</sup></figcaption></figure>
+  <figure class="hero-img"><img src="{local_img(img["src"])}" alt="Baptiste, Niels et Arthur, l'équipe d'Ordres de grandeur"></figure>
 </section>
 <section class="scale wide" aria-label="Échelle des ordres de grandeur"><ol>{scale}</ol></section>
 {book_feature()}
@@ -433,6 +472,8 @@ def main():
             sel = [a for a in arts if any(re.sub(r'[^A-Z]', '', c.upper().replace('É', 'E')) == key for c in a['cats'])]
             chips = ''.join(f'<a class="chip"{" aria-current=\"page\"" if s == n else ""} href="/{s}/">{l}</a>' for s, l in CATEGORIES)
             body = ''.join(render_block(b) for b in blocks) + f'<nav class="chips">{chips}</nav>' + card_list(sel)
+        elif n == 'on-parle-de-nous':
+            body = press_page()
         elif n == 'sources':
             body = ''.join(render_block(b) for b in blocks) + f'<div class="doc-embed"><iframe src="{SOURCES_DOC}" title="Nos sources" loading="lazy"></iframe></div>'
         else:
@@ -444,7 +485,7 @@ def main():
     livre_page()
     # 404 + sitemap
     write_404()
-    urls = ['', 'livre'] + [n for n in names if n != 'index']
+    urls = ['', 'livre'] + [n for n in names if n not in ('index', 'nous-soutenir')]
     with open(os.path.join(ROOT, 'sitemap.xml'), 'w') as f:
         f.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n')
         f.write(''.join(f'<url><loc>{SITE}/{u + "/" if u else ""}</loc></url>\n' for u in sorted(urls)))

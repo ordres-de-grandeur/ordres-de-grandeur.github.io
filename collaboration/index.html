@@ -31,13 +31,12 @@
 <li><a href="/articles/">Articles</a></li>
 <li><a href="/sources/">Sources</a></li>
 <li><a href="/on-parle-de-nous/">On parle de nous</a></li>
-<li><a href="/nous-soutenir/">Nous soutenir</a></li>
   </ul></nav>
   </div>
 </header>
 <main>
 <section class="flow"><div class="text "><h1>Collaboration</h1></div>
-<div class="text "><p>Nous sommes ouvert à des collaborations : Contactez nous de préférence par mail à <u><a href="mailto:ordresdegrandeur@gmail.com">ordresdegrandeur@gmail.com</a></u> ou sur Instagram <u>Lien</u></p><ul><li><p><strong>Création de vidéo</strong> </p><p>Nous créons des vidéos de vulgarisation scientifique, mise en valeur de la science, la recherche, l'industrie et vulgarisation de concepts. Nous proposons la production intégrale de vidéos pour les réseaux sociaux : Ecriture, tournage, montage, sous-titrage et animation si besoin. </p></li><li><p><strong>Partage sur nos réseaux </strong></p><p>Nous sommes parfois ouverts à la publication sur nos réseaux (Insta, Tiktok, Facebook, Youtube) ou co-publication avec le partenaire.</p></li><li><p><strong>Voici des exemples de nos collaborations :</strong></p><p>Lumni (France TV) :<strong> 80 vidéos</strong> pour vulgariser la sciences aux plus jeunes, en voici quelques exemples :</p><ul><li><p><u>La force de traînée : explication (Tiktok)</u></p></li><li><p><u><a href="https://www.tiktok.com/@lumnifr/video/7382602879338663201" target="_blank" rel="noopener">Une super Terre découverte par le télescope James Webb</a> (Tiktok)</u></p></li><li><p><u>La taille du noyau atomique (Tiktok)</u></p></li></ul><p>CEA : Commissariat à l'Énergie Atomique et aux Énergies Alternatives</p><ul><li><p><u>Les panneaux solaire à haut rendement (Instagram)</u></p></li></ul></li></ul></div></section>
+<div class="text "><p>Nous sommes ouvert à des collaborations : Contactez nous de préférence par mail à <a href="mailto:ordresdegrandeur@gmail.com">ordresdegrandeur@gmail.com</a> ou sur Instagram <u>Lien</u></p><ul><li><p><strong>Création de vidéo</strong> </p><p>Nous créons des vidéos de vulgarisation scientifique, mise en valeur de la science, la recherche, l'industrie et vulgarisation de concepts. Nous proposons la production intégrale de vidéos pour les réseaux sociaux : Ecriture, tournage, montage, sous-titrage et animation si besoin. </p></li><li><p><strong>Partage sur nos réseaux </strong></p><p>Nous sommes parfois ouverts à la publication sur nos réseaux (Insta, Tiktok, Facebook, Youtube) ou co-publication avec le partenaire.</p></li><li><p><strong>Voici des exemples de nos collaborations :</strong></p><p>Lumni (France TV) :<strong> 80 vidéos</strong> pour vulgariser la sciences aux plus jeunes, en voici quelques exemples :</p><ul><li><p><u>La force de traînée : explication (Tiktok)</u></p></li><li><p><u><a href="https://www.tiktok.com/@lumnifr/video/7382602879338663201" target="_blank" rel="noopener">Une super Terre découverte par le télescope James Webb</a> (Tiktok)</u></p></li><li><p><u>La taille du noyau atomique (Tiktok)</u></p></li></ul><p>CEA : Commissariat à l'Énergie Atomique et aux Énergies Alternatives</p><ul><li><p><u>Les panneaux solaire à haut rendement (Instagram)</u></p></li></ul></li></ul></div></section>
 </main>
 <footer class="site-footer">
   <div class="foot">
@@ -45,7 +44,7 @@
       <p class="foot-brand">Ordres de grandeur</p>
       <p>Le monde raconté par les nombres. Vulgarisation scientifique, en vidéos, en articles et en livre.</p>
     </div>
-    <nav aria-label="Pied de page"><ul><li><a href="/">Accueil</a></li><li><a href="/livre/">Le livre</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/videos/">Vidéos</a></li><li><a href="/collaboration/">Collaboration</a></li><li><a href="/articles/">Articles</a></li><li><a href="/sources/">Sources</a></li><li><a href="/on-parle-de-nous/">On parle de nous</a></li><li><a href="/nous-soutenir/">Nous soutenir</a></li></ul></nav>
+    <nav aria-label="Pied de page"><ul><li><a href="/">Accueil</a></li><li><a href="/livre/">Le livre</a></li><li><a href="/a-propos/">À propos</a></li><li><a href="/videos/">Vidéos</a></li><li><a href="/collaboration/">Collaboration</a></li><li><a href="/articles/">Articles</a></li><li><a href="/sources/">Sources</a></li><li><a href="/on-parle-de-nous/">On parle de nous</a></li></ul></nav>
     <div>
       <p class="foot-title">Nous suivre</p>
       <div class="socials">
@@ -60,5 +59,19 @@
   </div>
   <p class="copy">© 2026 Ordres de grandeur</p>
 </footer>
+<div class="lightbox" hidden><button class="lightbox-close" aria-label="Fermer">&times;</button><img alt=""></div>
+<script>
+(() => {
+  const box = document.querySelector('.lightbox'), big = box.querySelector('img');
+  const open = img => { big.src = img.currentSrc || img.src; big.alt = img.alt; box.hidden = false; document.body.style.overflow = 'hidden'; };
+  const close = () => { box.hidden = true; document.body.style.overflow = ''; };
+  document.querySelectorAll('img.zoomable').forEach(img => {
+    img.addEventListener('click', () => open(img));
+    img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(img); } });
+  });
+  box.addEventListener('click', close);
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+})();
+</script>
 </body>
 </html>
